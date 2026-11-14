@@ -857,5 +857,25 @@
         "hook_type": "question"
       }
     }
+  },
+  {
+    "ts": "2026-11-14T18:41:40+00:00",
+    "topic": "How does vapor chamber cooling dissipate extreme heat in modern gaming GPUs?",
+    "title": "Why a fan can hurt your GPU cooling",
+    "run_id": "2026-11-14_how-does-vapor-chamber-cooling-dissipate-extreme-h",
+    "youtube_id": "Epg0JImGzvI",
+    "publish_at": null,
+    "features": {
+      "hook": "What keeps your graphics card from melting?",
+      "hook_type": "question",
+      "trend_source": "youtube",
+      "words": 131,
+      "duration_s": 52.2,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "hook_type": "question"
+      }
+    }
   }
 ]
