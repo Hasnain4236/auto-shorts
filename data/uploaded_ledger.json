@@ -877,5 +877,25 @@
         "hook_type": "question"
       }
     }
+  },
+  {
+    "ts": "2026-11-14T19:38:46+00:00",
+    "topic": "Why does a knuckleball shot in soccer wobble unpredictably in mid-air?",
+    "title": "Why This Soccer Shot Dances in Mid-Air",
+    "run_id": "2026-11-14_why-does-a-knuckleball-shot-in-soccer-wobble-unpre",
+    "youtube_id": "mnMpcb7PKfg",
+    "publish_at": null,
+    "features": {
+      "hook": "Why does this shot dance in air?",
+      "hook_type": "question",
+      "trend_source": "google_trends",
+      "words": 136,
+      "duration_s": 54.55,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "hook_type": "question"
+      }
+    }
   }
 ]
