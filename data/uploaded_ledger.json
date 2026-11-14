@@ -897,5 +897,25 @@
         "hook_type": "question"
       }
     }
+  },
+  {
+    "ts": "2026-11-14T21:05:32+00:00",
+    "topic": "How do VR displays create immersive 3D worlds?",
+    "title": "How VR Headsets Turn Phones Into 3D Worlds",
+    "run_id": "2026-11-14_how-do-vr-displays-create-immersive-3d-worlds",
+    "youtube_id": "P53JUVdO3mI",
+    "publish_at": null,
+    "features": {
+      "hook": "How does a headset make 3D feel real?",
+      "hook_type": "question",
+      "trend_source": "youtube",
+      "words": 132,
+      "duration_s": 49.66,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "hook_type": "question"
+      }
+    }
   }
 ]
