@@ -917,5 +917,25 @@
         "hook_type": "question"
       }
     }
+  },
+  {
+    "ts": "2026-11-15T10:06:48+00:00",
+    "topic": "Why do banana leaves instantly shed water droplets without getting wet at all?",
+    "title": "Why some leaves repel water",
+    "run_id": "2026-11-15_why-do-banana-leaves-instantly-shed-water-droplets",
+    "youtube_id": "TeJA6ELg5pA",
+    "publish_at": null,
+    "features": {
+      "hook": "Water rolls off this leaf now.",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 132,
+      "duration_s": 47.6,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "hook_type": "stakes"
+      }
+    }
   }
 ]

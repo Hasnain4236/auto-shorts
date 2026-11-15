@@ -2,39 +2,43 @@
   "arms": {
     "hook_type": {
       "stakes": {
-        "n": 7,
-        "mean": 0.622
+        "n": 8,
+        "mean": 0.619
       },
       "counterintuitive": {
-        "n": 9,
-        "mean": 0.405
+        "n": 11,
+        "mean": 0.477
+      },
+      "question": {
+        "n": 3,
+        "mean": 0.269
       }
     }
   },
-  "updated": "2026-11-14T09:28:30+00:00",
-  "videos_analysed": 16,
+  "updated": "2026-11-15T09:58:18+00:00",
+  "videos_analysed": 22,
   "guidance": {
-    "summary": "Top-performing videos focus on visible everyday phenomena, nature curiosities, and mainstream hardware, maintaining retention up to 57.87%. In contrast, bottom-performing videos struggle with abstract backend software operations, niche game mechanics, and vehicle engineering specs.",
+    "summary": "Top performing Shorts focus on tangible real-world phenomena and bold statement hooks, while bottom performers rely on weak question-based hooks and abstract backend game/software mechanics. Because overall view counts across the channel are currently very low, these findings carry high statistical noise.",
     "do": [
-      "Focus scripts on tangible visual phenomena viewers can easily visualize, such as sunset light distortion or firework chemistry.",
-      "Frame hooks around direct, active stakes or startling visual claims (e.g., PS5 Pro lying to your eyes).",
-      "Keep explainers anchored to real-world impact rather than invisible background algorithms."
+      "Ground topics in tangible everyday objects or observable physical phenomena like gold, fireworks, and sunset optics.",
+      "Start scripts with declarative, high-stakes, or counterintuitive assertions instead of questions.",
+      "Keep overall script duration trimmed close to 45-47 seconds for optimal retention."
     ],
     "avoid": [
-      "Avoid covering back-end software architecture like game pre-loads, physics collision optimization, or open-source AI data processing.",
-      "Stop selecting abstract automotive spec topics like sedan fuel efficiency tricks or truck exoskeleton chassis design.",
-      "Avoid vague hooks about data streams that lack immediate personal relevance."
+      "Avoid starting hooks with open questions (e.g., 'How does GTA load...?' or 'How does AI turn...?').",
+      "Avoid abstract software concepts, data analysis methods, or backend rendering mechanics.",
+      "Avoid niche automotive topics without a strong visual angle."
     ],
     "hook_guidance": [
-      "Pair counterintuitive hooks with concrete, everyday sights (e.g., 'The sun you see is already set') rather than invisible tech processes.",
-      "Deliver the core stakes or curiosity gap within the first 5% to maintain initial viewer hold."
+      "Frame hooks as direct bold claims that challenge immediate perception (e.g., 'Your console is secretly lying to your eyes').",
+      "Eliminate question-based hooks entirely, as they correlate with zero-view and low-engagement outcomes."
     ],
     "pacing_guidance": [
-      "Target script length between 47 and 52 seconds, delivering the primary reveal early before the mid-point drop-off."
+      "Target a crisp script length of 45–47 seconds, which delivered the highest watch percentages and top overall scores."
     ],
     "topic_guidance": [
-      "Pick topics covering natural phenomena, weather mechanics, sports physics, and high-profile consumer hardware.",
-      "Skip niche game developer mechanics like asset modding, pre-load storage bloat, or haptic controller motors."
+      "Prioritize real-world materials, physics of sports, and visible nature/weather science.",
+      "Deprioritize backend game development mechanics (pre-loading, mesh rendering, map streaming) and abstract AI data processing topics."
     ],
     "confidence": "low"
   }
