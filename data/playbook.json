@@ -2,44 +2,46 @@
   "arms": {
     "hook_type": {
       "stakes": {
-        "n": 8,
-        "mean": 0.619
+        "n": 9,
+        "mean": 0.582
       },
       "counterintuitive": {
-        "n": 11,
-        "mean": 0.477
+        "n": 14,
+        "mean": 0.385
       },
       "question": {
-        "n": 3,
-        "mean": 0.269
+        "n": 24,
+        "mean": 0.537
       }
     }
   },
-  "updated": "2026-11-15T09:58:18+00:00",
-  "videos_analysed": 22,
+  "updated": "2026-12-01T17:59:04+00:00",
+  "videos_analysed": 47,
   "guidance": {
-    "summary": "Top performing Shorts focus on tangible real-world phenomena and bold statement hooks, while bottom performers rely on weak question-based hooks and abstract backend game/software mechanics. Because overall view counts across the channel are currently very low, these findings carry high statistical noise.",
+    "summary": "Top-performing videos consistently engage viewers immediately with relatable, surprising topics, while low-performers fail at the very first hurdle, often due to niche subjects and ineffective initial hooks.",
     "do": [
-      "Ground topics in tangible everyday objects or observable physical phenomena like gold, fireworks, and sunset optics.",
-      "Start scripts with declarative, high-stakes, or counterintuitive assertions instead of questions.",
-      "Keep overall script duration trimmed close to 45-47 seconds for optimal retention."
+      "Prioritize topics that explain surprising aspects of common, everyday objects, phenomena, or widely used technology (e.g., gold, fireworks, PS5, weather, sports physics, general AI performance).",
+      "Craft hooks that are either counterintuitive, pose a direct, relatable question, or clearly state the stakes for the viewer, ensuring they immediately grasp the 'why care'.",
+      "Ensure the script immediately delivers on the hook's promise or sets up a clear, intriguing problem to be solved within the first 5-10 seconds.",
+      "Aim for a high average view percentage by keeping the explanation concise and engaging throughout, especially in the first quarter of the video."
     ],
     "avoid": [
-      "Avoid starting hooks with open questions (e.g., 'How does GTA load...?' or 'How does AI turn...?').",
-      "Avoid abstract software concepts, data analysis methods, or backend rendering mechanics.",
-      "Avoid niche automotive topics without a strong visual angle."
+      "Topics heavily focused on niche aspects of game development, game mechanics, or highly specific technical components (e.g., tire grip physics in games, game pre-loads, server CPU chiplets).",
+      "Topics about abstract AI concepts or very specific hardware designs that lack immediate, broad user relevance (e.g., AI video generators, Cybertruck exoskeleton, brain headsets).",
+      "Hooks that are too abstract, vague, or don't immediately connect to a relatable experience, as indicated by the complete absence of initial engagement data for low-performing videos."
     ],
     "hook_guidance": [
-      "Frame hooks as direct bold claims that challenge immediate perception (e.g., 'Your console is secretly lying to your eyes').",
-      "Eliminate question-based hooks entirely, as they correlate with zero-view and low-engagement outcomes."
+      "Prioritize hooks that are immediately surprising, ask a direct question about a common experience, or clearly articulate a personal stake.",
+      "The content immediately following the hook must be compelling enough to retain viewers, as the absence of 'hook_hold' data for low-performing videos suggests a complete failure at this stage."
     ],
     "pacing_guidance": [
-      "Target a crisp script length of 45–47 seconds, which delivered the highest watch percentages and top overall scores."
+      "Maintain video lengths between 45-52 seconds, as this range is consistent across both high and low-performing content.",
+      "Focus intensely on the first 5-10 seconds of the video to prevent immediate viewer drop-off, as indicated by the 'biggest_drop_at' data for top videos."
     ],
     "topic_guidance": [
-      "Prioritize real-world materials, physics of sports, and visible nature/weather science.",
-      "Deprioritize backend game development mechanics (pre-loading, mesh rendering, map streaming) and abstract AI data processing topics."
+      "Works: Explanations of everyday science/tech (e.g., gold, firecrackers, PS5, petrol, AI speed), natural phenomena (e.g., weather, leaves), and relatable sports physics (e.g., Magnus effect, cricket swing).",
+      "Doesn't work: Niche game development mechanics (e.g., tire grip, crash physics, mods), highly specific hardware (e.g., server CPUs, brain headsets), or abstract AI applications (e.g., AI video generators, AI data analysis) that lack broad, immediate relevance."
     ],
-    "confidence": "low"
+    "confidence": "medium"
   }
 }

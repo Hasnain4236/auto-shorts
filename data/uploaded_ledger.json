@@ -937,5 +937,25 @@
         "hook_type": "stakes"
       }
     }
+  },
+  {
+    "ts": "2026-12-01T18:07:24+00:00",
+    "topic": "How do giant inflatable aircraft evacuation slides inflate completely within six seconds of deployment?",
+    "title": "The Hidden System That Empties Planes in Ninety Seconds",
+    "run_id": "2026-12-01_how-do-giant-inflatable-aircraft-evacuation-slides",
+    "youtube_id": "LeVNvSmRstQ",
+    "publish_at": null,
+    "features": {
+      "hook": "Ninety seconds to escape a burning plane",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 138,
+      "duration_s": 50.36,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "hook_type": "stakes"
+      }
+    }
   }
 ]
