@@ -957,5 +957,25 @@
         "hook_type": "stakes"
       }
     }
+  },
+  {
+    "ts": "2026-12-01T20:22:38+00:00",
+    "topic": "How does AI de-age actors realistically for movies?",
+    "title": "How Deep Learning Helps De-Age Movie Stars",
+    "run_id": "2026-12-01_how-does-ai-de-age-actors-realistically-for-movies",
+    "youtube_id": "ZTVKnmYoY7w",
+    "publish_at": null,
+    "features": {
+      "hook": "Your favourite movie star might be a lie.",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 131,
+      "duration_s": 57.05,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "hook_type": "stakes"
+      }
+    }
   }
 ]
