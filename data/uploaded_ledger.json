@@ -977,5 +977,25 @@
         "hook_type": "stakes"
       }
     }
+  },
+  {
+    "ts": "2026-12-01T23:16:09+00:00",
+    "topic": "Why do cricket pitches change so much over five days?",
+    "title": "Why cricket pitches change over five days",
+    "run_id": "2026-12-01_why-do-cricket-pitches-change-so-much-over-five-da",
+    "youtube_id": "_taYb9T7g1g",
+    "publish_at": null,
+    "features": {
+      "hook": "Your favorite batter hates day five.",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 134,
+      "duration_s": 47.84,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "hook_type": "stakes"
+      }
+    }
   }
 ]
