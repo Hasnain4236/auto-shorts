@@ -92,6 +92,20 @@ jobs:
                 -printf '%T@ %h\n' 2>/dev/null | sort -n | tail -1 | cut -d' ' -f2-)
           echo "RUN_DIR=${dir:-runs/none}" >> "$GITHUB_ENV"
 
+      # A failed slot is otherwise silent (it once went unnoticed for two weeks), so say so on
+      # Telegram. A dead YouTube login gets its own message, since only the owner can fix it.
+      - name: Tell Telegram the run failed
+        if: failure() && env.TELEGRAM_BOT_TOKEN != ''
+        run: |
+          link="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          if grep -qs "invalid_grant" "$RUN_DIR/run.log"; then
+            msg="CrazyFindings: upload FAILED - the YouTube login expired. On your PC run get_youtube_token.py then push_secrets.py. $link"
+          else
+            msg="CrazyFindings: a Short failed. Details: $link"
+          fi
+          curl -s -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text=${msg}"
+
       - name: Prune old runs
         if: always()
         run: python main.py prune --keep-days 3
