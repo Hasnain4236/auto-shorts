@@ -1057,5 +1057,25 @@
         "hook_type": "counterintuitive"
       }
     }
+  },
+  {
+    "ts": "2026-12-02T12:53:35+00:00",
+    "topic": "How do aging Earth observation satellites safely burn up in the atmosphere?",
+    "title": "How NASA Decommissions a Satellite",
+    "run_id": "2026-12-02_how-do-aging-earth-observation-satellites-safely-b",
+    "youtube_id": "Co4_3Olq95k",
+    "publish_at": null,
+    "features": {
+      "hook": "NASA's 24-year Earth watcher retires.",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 142,
+      "duration_s": 53.45,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "hook_type": "stakes"
+      }
+    }
   }
 ]
