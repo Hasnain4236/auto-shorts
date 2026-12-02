@@ -112,7 +112,11 @@ video:
 
 upload:
   youtube: true
-  instagram: false
+  # Same video as an Instagram Reel (pipeline/instagram.py). Needs IG_ACCESS_TOKEN (set up with
+  # scripts/instagram_token.py); skipped with a warning while it's missing. A failed Reel never
+  # fails the run, since YouTube already has the video.
+  instagram: true
+  instagram_ai_label: true   # Instagram's "AI info" label: the voice and script are AI-made
   # private   = upload privately; you publish it in Studio
   # scheduled = upload privately with a go-live time; YouTube publishes it automatically,
   #             and you can stop it in Studio before then (review window)

@@ -162,6 +162,35 @@ def upload_youtube(ctx: StageContext, script: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def upload_instagram(ctx: StageContext, script: dict[str, Any]) -> dict[str, Any] | None:
+    """Same video as a Reel. Never fails the run (YouTube already has it): a problem is logged
+    and sent to Telegram, and the run carries on. Remembered in state so a resume won't repost."""
+    from pipeline import instagram, notify
+    from pipeline.config import env
+
+    done = ctx.state.data.get("instagram")
+    if done:
+        return done
+    if not env("IG_ACCESS_TOKEN", required=False):
+        log.warning("upload: Instagram is on but IG_ACCESS_TOKEN is not set; skipping")
+        return None
+    try:
+        res = instagram.publish_reel(ctx.path("final.mp4"),
+                                     instagram.caption_for(script, build_description(ctx, script)),
+                                     ai_generated=bool(ctx.config.get("upload.instagram_ai_label", True)))
+    except Exception as e:
+        log.error("upload: Instagram failed: %s", e)
+        try:
+            notify.send_alert(ctx.config, ctx.state, f"Instagram upload failed (YouTube is fine): {e}")
+        except Exception:
+            pass
+        return None
+    ctx.state.data["instagram"] = res
+    ctx.state.save()
+    log.info("upload: Instagram Reel %s", res["url"])
+    return res
+
+
 def run(ctx: StageContext) -> list[Path]:
     cfg = ctx.config
     out = ctx.path("upload.json")
@@ -183,7 +212,9 @@ def run(ctx: StageContext) -> list[Path]:
     if cfg.get("upload.youtube", True):
         uploads.append(upload_youtube(ctx, script))
     if cfg.get("upload.instagram", False):
-        log.warning("upload: Instagram is enabled in config but not built yet (Phase 6); skipping")
+        ig = upload_instagram(ctx, script)
+        if ig:
+            uploads.append(ig)
 
     # Everything the learning loop needs to relate performance back to choices made.
     ledger.append({
@@ -191,6 +222,7 @@ def run(ctx: StageContext) -> list[Path]:
         "title": script["title"],
         "run_id": ctx.state.run_id,
         "youtube_id": next((u["id"] for u in uploads if u["platform"] == "youtube"), None),
+        "instagram_id": next((u["id"] for u in uploads if u["platform"] == "instagram"), None),
         "publish_at": next((u.get("publish_at") for u in uploads if u["platform"] == "youtube"), None),
         "features": {
             "hook": script.get("hook"),

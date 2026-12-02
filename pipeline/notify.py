@@ -54,6 +54,9 @@ def build_message(script: dict[str, Any], facts: dict[str, Any], uploads: list[d
              f"{' (DRY RUN — not uploaded)' if dry_run else ''}",
              f"<b>{e(script['title'])}</b>", ""]
     for u in uploads:
+        if u.get("platform") == "instagram":
+            lines.append(f"\U0001f4f8 Instagram Reel: {e(u['url'])}")
+            continue
         if u.get("problem"):
             when = f"\u26a0\ufe0f {e(u['problem'])}. Publish it yourself in Studio."
         elif u.get("publish_at_local"):

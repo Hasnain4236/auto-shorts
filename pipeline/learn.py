@@ -340,7 +340,26 @@ def report(playbook: dict[str, Any], rows: list[dict[str, Any]]) -> str:
     g = playbook.get("guidance") or {}
     if g.get("summary"):
         lines.append(f"Takeaway: {g['summary']}")
+    if (warn := instagram_token_warning()):
+        lines.append(warn)
     return "\n".join(lines)
+
+
+def instagram_token_warning(today: date | None = None) -> str | None:
+    """Instagram tokens last 60 days; remind from day 50 (IG_TOKEN_SET is set by the token script)."""
+    import os
+
+    set_on = os.environ.get("IG_TOKEN_SET", "").strip()
+    if not (os.environ.get("IG_ACCESS_TOKEN") and set_on):
+        return None
+    try:
+        age = ((today or date.today()) - date.fromisoformat(set_on)).days
+    except ValueError:
+        return None
+    if age < 50:
+        return None
+    return (f"Instagram token is {age} days old (expires at 60). On your PC run: "
+            ".venv\\Scripts\\python scripts\\instagram_token.py Hasnain4236/auto-shorts")
 
 
 def learned_recently(config: Config, now: datetime | None = None) -> str | None:
