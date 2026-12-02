@@ -194,11 +194,15 @@ class FakeProvider:
 # Wrapper
 # ---------------------------------------------------------------------------
 
+BENCH_S = 20 * 60
+
+
 @dataclass
 class _Slot:
     provider: Provider
     min_interval_s: float
     last_call: float = 0.0
+    benched_until: float = 0.0   # monotonic time; a model that kept failing is skipped until then
 
 
 def extract_json(text: str) -> Any:
@@ -287,7 +291,7 @@ class LLM:
         for slot in self._slots:
             p = slot.provider
             key = f"{p.name}/{p.model}"
-            if key in self._exhausted:
+            if key in self._exhausted or time.monotonic() < slot.benched_until:
                 continue
             for attempt in range(self.max_retries + 1):
                 self._throttle(slot)
@@ -306,7 +310,11 @@ class LLM:
                         self._on_call(f"llm.{key}")
                     if attempt == self.max_retries:
                         errors.append(f"{p.name}: {e}")
-                        log.warning("%s exhausted retries; trying next provider", p.name)
+                        # An overloaded model tends to stay overloaded: without this, every later
+                        # call retried it again and one run burned its whole hour on a 503ing model.
+                        slot.benched_until = time.monotonic() + BENCH_S
+                        log.warning("%s exhausted retries; benched for %d min, trying next provider",
+                                    key, BENCH_S // 60)
                         break
                     delay = e.retry_after or min(self.max_backoff_s, self.base_backoff_s * 2**attempt)
                     delay += random.uniform(0, delay * 0.25)

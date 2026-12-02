@@ -40,6 +40,16 @@ def test_falls_back_to_next_provider():
     assert calls == ["llm.gemini/fake"] * 3 + ["llm.groq/fake"]
 
 
+def test_overloaded_provider_is_benched_for_later_calls():
+    bad = FakeProvider([RetryableLLMError("503 overloaded")] * 3, name="openrouter")
+    good = FakeProvider(["one", "two"], name="groq")
+    calls: list[str] = []
+    llm, _ = _llm(bad, good, max_retries=2, on_call=calls.append)
+    assert llm.complete("a") == "one"
+    assert llm.complete("b") == "two"   # goes straight to groq, no more retries on the 503ing model
+    assert calls == ["llm.openrouter/fake"] * 3 + ["llm.groq/fake"] * 2
+
+
 def test_non_retryable_error_skips_to_next_provider_immediately():
     bad = FakeProvider([LLMError("401 bad key")], name="gemini")
     good = FakeProvider(["ok"], name="groq")
