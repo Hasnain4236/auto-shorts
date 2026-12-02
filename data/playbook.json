@@ -15,33 +15,33 @@
       }
     }
   },
-  "updated": "2026-12-01T17:59:04+00:00",
+  "updated": "2026-12-02T14:11:56+00:00",
   "videos_analysed": 47,
   "guidance": {
-    "summary": "Top-performing videos consistently engage viewers immediately with relatable, surprising topics, while low-performers fail at the very first hurdle, often due to niche subjects and ineffective initial hooks.",
+    "summary": "Videos explaining observable physical phenomena, sports science, and specific everyday technology dramatically outperform abstract backend game development and software architecture topics. Shorter, punchier scripts around 45 to 47 seconds achieve significantly higher watch time percentages and completion rates.",
     "do": [
-      "Prioritize topics that explain surprising aspects of common, everyday objects, phenomena, or widely used technology (e.g., gold, fireworks, PS5, weather, sports physics, general AI performance).",
-      "Craft hooks that are either counterintuitive, pose a direct, relatable question, or clearly state the stakes for the viewer, ensuring they immediately grasp the 'why care'.",
-      "Ensure the script immediately delivers on the hook's promise or sets up a clear, intriguing problem to be solved within the first 5-10 seconds.",
-      "Aim for a high average view percentage by keeping the explanation concise and engaging throughout, especially in the first quarter of the video."
+      "Focus explanations on tangible, visually observable real-world physics and materials (e.g., gold softness, firework colors, water-repellent leaves).",
+      "Explain specific consumer tech or local infrastructure systems that viewers directly encounter (e.g., PS5 Pro AI, train waitlist algorithms, E20 petrol).",
+      "Use concrete, vivid physical analogies early in the script (e.g., Achilles tendon working like a rubber band, pure gold bending like a paperclip).",
+      "Keep scripts tightly structured to finish under 48 seconds to maximize replay potential."
     ],
     "avoid": [
-      "Topics heavily focused on niche aspects of game development, game mechanics, or highly specific technical components (e.g., tire grip physics in games, game pre-loads, server CPU chiplets).",
-      "Topics about abstract AI concepts or very specific hardware designs that lack immediate, broad user relevance (e.g., AI video generators, Cybertruck exoskeleton, brain headsets).",
-      "Hooks that are too abstract, vague, or don't immediately connect to a relatable experience, as indicated by the complete absence of initial engagement data for low-performing videos."
+      "Stop picking backend game engine topics (e.g., GTA traffic code, open-world loading, pre-load storage, physics collision code).",
+      "Avoid abstract computing architecture topics with low visual impact (e.g., server CPU chiplets, OSINT data analysis).",
+      "Avoid passive or textbook-style open-ended question hooks like 'How do game engines render massive worlds?'."
     ],
     "hook_guidance": [
-      "Prioritize hooks that are immediately surprising, ask a direct question about a common experience, or clearly articulate a personal stake.",
-      "The content immediately following the hook must be compelling enough to retain viewers, as the absence of 'hook_hold' data for low-performing videos suggests a complete failure at this stage."
+      "Lead with visual or tactile counterintuitive statements grounded in reality (e.g., 'Pure gold bends like a paperclip' or 'Tilt a lamp, the flame stays stubborn').",
+      "Frame tech hooks around immediate sensory experiences or viewer stakes (e.g., 'Your console is secretly lying to your eyes')."
     ],
     "pacing_guidance": [
-      "Maintain video lengths between 45-52 seconds, as this range is consistent across both high and low-performing content.",
-      "Focus intensely on the first 5-10 seconds of the video to prevent immediate viewer drop-off, as indicated by the 'biggest_drop_at' data for top videos."
+      "Target script lengths strictly between 45.5s and 47.5s, as this length cluster delivered the highest average view percentages (up to 116%).",
+      "Eliminate long intros and deliver the main visual payoff within the first 10 seconds to avoid early drops."
     ],
     "topic_guidance": [
-      "Works: Explanations of everyday science/tech (e.g., gold, firecrackers, PS5, petrol, AI speed), natural phenomena (e.g., weather, leaves), and relatable sports physics (e.g., Magnus effect, cricket swing).",
-      "Doesn't work: Niche game development mechanics (e.g., tire grip, crash physics, mods), highly specific hardware (e.g., server CPUs, brain headsets), or abstract AI applications (e.g., AI video generators, AI data analysis) that lack broad, immediate relevance."
+      "WINNERS: Real-world physics/materials (gold, fireworks, oil lamps), sports biomechanics & ball physics (sprinter tendons, Magnus effect, cricket swing), and relatable tech/system breakdowns.",
+      "LOSERS: Game development mechanics, software engineering concepts, abstract AI processing, and automotive backend physics."
     ],
-    "confidence": "medium"
+    "confidence": "high"
   }
 }

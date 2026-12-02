@@ -1077,5 +1077,25 @@
         "hook_type": "stakes"
       }
     }
+  },
+  {
+    "ts": "2026-12-02T14:38:34+00:00",
+    "topic": "How can sound actually cancel out other sound using more sound?",
+    "title": "Why Your Headphones Can Make Noise Louder",
+    "run_id": "2026-12-02_how-can-sound-actually-cancel-out-other-sound-usin",
+    "youtube_id": "bIlWuIV4pOo",
+    "publish_at": null,
+    "features": {
+      "hook": "Your headphones can actually make noise louder",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 141,
+      "duration_s": 53.28,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "hook_type": "stakes"
+      }
+    }
   }
 ]
