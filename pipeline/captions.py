@@ -16,6 +16,7 @@ import re
 from pathlib import Path
 from typing import Any
 
+from pipeline import hinglish
 from pipeline.media import font_family, font_path
 from pipeline.stages import StageContext
 from pipeline.state import read_json
@@ -130,9 +131,13 @@ def run(ctx: StageContext) -> list[Path]:
     cfg = ctx.config
     timing = read_json(ctx.path("timing.json"))
     footage = read_json(ctx.path("footage.json"))
-    words = timing.get("words") or whisper_words(ctx.path("voice.mp3"), cfg.get("channel.language", "en"))
+    spoken_lang = "hi" if hinglish.is_hinglish(cfg) else cfg.get("channel.language", "en")
+    words = timing.get("words") or whisper_words(ctx.path("voice.mp3"), spoken_lang)
     if not words:
         raise RuntimeError("No word timings available for captions")
+    if hinglish.is_hinglish(cfg):
+        mapping = hinglish.romanise_words(ctx.llm, [w["text"] for w in words])
+        words = hinglish.romanise_timing_words(words, mapping)
 
     family = font_family(font_path(cfg))
     out = ctx.path("captions.ass")

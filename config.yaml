@@ -3,7 +3,10 @@ channel:
     Science & technology explained simply: surprising 'how does it work / why does
     it happen' explainers about everyday tech, AI, space, physics, the human body,
     engineering, and new discoveries.
-  language: "en"            # en | hi | te ...
+  language: "en"            # research language (English sources are far richer)
+  # hinglish = Hindi narration (Devanagari, English words kept) with Roman-letter captions,
+  # titles and on-screen text (pipeline/hinglish.py). Leave empty for plain English videos.
+  script_language: "hinglish"
   audience: >-
     Broad, curious general audience aged 16–35, mostly in India, no science
     background, watching on a phone and deciding within 1–2 seconds whether to keep
@@ -17,8 +20,10 @@ channel:
   videos_per_day: 8
 
 content:
-  target_words: [130, 160]   # spoken words across hook + beats + cta (~2.7 words/s)
-  hook_max_words: 8          # the hook must land within ~2 s
+  # Hindi needs more (shorter) words than English for the same idea: है, के, में...
+  target_words: [140, 185]   # spoken words across hook + beats + cta
+  hook_max_words: 10         # the hook must land within ~2 s
+  cta_max_words: 10
   beats: [5, 7]              # one idea per beat, ~6–9 s each
   on_screen_text_max_words: 5
   max_script_attempts: 3     # format-validation retries for the script writer
@@ -93,7 +98,9 @@ video:
   duration_s: [45, 60]
   resolution: [1080, 1920]
   fps: 30
-  voice: "en-IN-NeerjaNeural"   # edge-tts voice
+  # edge-tts voice, or a list: each video gets one of them (the analytics record which).
+  # English: "en-IN-NeerjaNeural"
+  voice: ["hi-IN-MadhurNeural", "hi-IN-SwaraNeural"]
   voice_rate_pct: 25            # starting speed; auto-adjusted to fit duration_s
   music_dir: "assets/music"     # royalty-free tracks I add
   font: "assets/fonts/Inter-Bold.ttf"

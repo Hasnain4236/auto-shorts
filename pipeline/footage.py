@@ -187,6 +187,28 @@ def search_wikimedia(query: str) -> list[dict[str, Any]]:
     return out
 
 
+def search_pixabay_photos(query: str) -> list[dict[str, Any]]:
+    """Pixabay's photo library (same free key as its videos): polished, often vertical shots."""
+    key = env("PIXABAY_API_KEY", required=False)
+    if not key:
+        return []
+    data = http.get_json("https://pixabay.com/api/", {
+        "key": key, "q": query[:100], "image_type": "photo", "per_page": 12, "safesearch": "true",
+        "min_width": 1080})
+    out = []
+    for h in data.get("hits", []):
+        w, hh = h.get("imageWidth", 0), h.get("imageHeight", 0)
+        if not h.get("largeImageURL"):
+            continue
+        # largeImageURL is at most 1280 px on its long side
+        scale = min(1.0, 1280 / max(w, hh, 1))
+        out.append({"id": f"pixabayphoto_{h['id']}_img", "provider": "pixabay", "kind": "photo",
+                    "url": h["largeImageURL"], "width": round(w * scale), "height": round(hh * scale),
+                    "duration": 999, "page_url": h.get("pageURL", ""), "licence": "Pixabay Content License",
+                    "author": h.get("user", ""), "tags": h.get("tags", ""), "thumb": h.get("webformatURL", "")})
+    return out
+
+
 def search_nasa(query: str) -> list[dict[str, Any]]:
     """NASA's image library: no key, and NASA's own photos are public domain."""
     data = http.get_json("https://images-api.nasa.gov/search", {"q": query, "media_type": "image", "page_size": 12})
@@ -277,7 +299,11 @@ moment, literally or as an obvious visual metaphor. Images marked (photo) are re
 photos (shown with slow movement); when the narrator names a specific real thing (a
 satellite, an animal, a machine, a place), a photo of that exact thing beats a loosely
 related video. Diagrams, maps, charts, scanned pages and dull documentary snapshots are
-poor picks. Reject images that are unrelated, mostly
+poor picks. Score high only when the image shows the video's actual subject (from the
+title) or exactly what the narrator describes; an image that merely matches a side word
+("balcony", "scientist", "clock") while the video is about something else scores 5 or less.
+Reject close-ups of people's bodies, generic lab/office stock and staged lifestyle shots.
+Reject images that are unrelated, mostly
 text/logos/watermarks, nearly black or blank, show a recognisable real person or celebrity,
 or are distressing. Do not pick the same image for two shots.
 
@@ -297,7 +323,8 @@ def gather_pool(ctx: StageContext, queries: list[str], used: set[str], need: flo
                 photos: bool = True) -> list[dict[str, Any]]:
     pool: list[dict[str, Any]] = []
     seen: set[str] = set()
-    searches = (search_pexels, search_pixabay) + ((search_wikimedia, search_nasa) if photos else ())
+    searches = (search_pexels, search_pixabay) + (
+        (search_pixabay_photos, search_wikimedia, search_nasa) if photos else ())
     for kw in queries:
         for search in searches:
             try:
@@ -428,7 +455,10 @@ def run(ctx: StageContext) -> list[Path]:
     shots = build_shots(script, timing, graphics=bool(cfg.get("video.graphics", False)))
     # graphics are drawn, not searched: only the other shots go to the stock search
     stock = [n for n, s in enumerate(shots) if not s.get("graphic")]
-    found = select_footage(ctx, [shots[n] for n in stock], timing.get("words", []), script["title"]) if stock else {}
+    facts_path = ctx.path("facts.json")
+    topic = read_json(facts_path).get("topic", "") if facts_path.exists() else ""
+    title = f"{script['title']} (topic: {topic})" if topic else script["title"]
+    found = select_footage(ctx, [shots[n] for n in stock], timing.get("words", []), title) if stock else {}
     chosen = {n: found.get(k) for k, n in enumerate(stock)}
     for n, shot in enumerate(shots):
         need = shot["end"] - shot["start"]

@@ -23,6 +23,7 @@ from pathlib import Path
 from typing import Any
 
 from pipeline import graphics as gfx
+from pipeline import hinglish
 from pipeline.config import Config
 from pipeline.learn import HOOK_TYPES, choose_arm, playbook_prompt
 from pipeline.llm import LLMError
@@ -72,7 +73,7 @@ RETENTION STRUCTURE (follow it):
 4. Around the middle, one "rehook" beat raises the stakes or flips expectations
    ("but here's the catch...").
 5. The final beat pays off the loop with the most counter-intuitive fact.
-6. cta: max 8 words, and its last words should flow naturally back into the hook so a
+6. cta: max {cta_words} words, and its last words should flow naturally back into the hook so a
    replay feels seamless. Example pattern: "...and that's exactly why" -> (hook replays).
 
 PLAIN LANGUAGE:
@@ -89,7 +90,13 @@ FORMAT RULES:
 - {min_b}–{max_b} beats. Total spoken words (hook + all narration + cta): {min_w}–{max_w}.
 - Short sentences, spoken style, second person ("you"). No filler, no hype words.
 - on_screen_text: max {ost_words} words per beat; punchy keyword or number, not a copy of narration.
-- visual_keywords: 2–3 search terms per beat for FREE STOCK VIDEO sites (Pexels/Pixabay).
+- visual_keywords: SHOW THE ACTUAL SUBJECT. The viewer must see the thing the video is
+  about (an eclipse video shows eclipses, the moon, the sun's corona; a gecko video shows
+  geckos). In the hook and in at least half the beats, the FIRST keyword names the main
+  subject itself ("solar eclipse", "total eclipse corona", "moon shadow earth"), not a
+  side-thing the sentence mentions ("balcony view", "scientist calculating", "old scroll").
+  Never people's bodies, offices or generic "scientist" shots.
+  2–3 search terms per beat for FREE STOCK VIDEO and photo sites (Pexels/Pixabay/Wikimedia).
   Use common, filmable subjects those sites actually have: "fireworks night sky",
   "hands holding smartphone", "scientist laboratory", "city traffic night", "ocean waves".
   2–3 words each, concrete nouns, no abstract ideas ("energy states", "regulations"),
@@ -97,7 +104,7 @@ FORMAT RULES:
 - fact_ids: the fact ids each beat relies on. Every factual statement needs one.
 {graphics}- title: max 70 characters, curiosity-driven but literally true. No ALL CAPS, no "SHOCKING".
 - Never use: {banned}.
-
+{language_rules}
 Return JSON:
 {{"hook_options": [{{"text": "...", "type": "counterintuitive|stakes|question"}}],
   "hook": "...",
@@ -172,7 +179,8 @@ def _drop_graphics_unless_enabled(draft: dict[str, Any], config: Config) -> dict
 
 
 def word_count(text: str) -> int:
-    return len(re.findall(r"[\w'’%-]+", text))
+    # Devanagari vowel signs aren't \w, so the range keeps a Hindi word in one piece
+    return len(re.findall(r"[\wऀ-ॣ०-ॿ'’%-]+", text))
 
 
 def numbers_in(text: str) -> set[str]:
@@ -193,6 +201,25 @@ def stated_numbers(facts: list[dict[str, Any]]) -> set[str]:
 def spoken_text(script: dict[str, Any]) -> str:
     return " ".join([script.get("hook", "")] + [b.get("narration", "") for b in script.get("beats", [])]
                     + [script.get("cta", "")]).strip()
+
+
+def _hinglish_issues(script: dict[str, Any]) -> list[str]:
+    """Spoken parts in Devanagari (the Hindi voice reads it); drawn parts in Roman letters
+    (the video font has no Devanagari, and viewers read Roman Hinglish faster)."""
+    p = []
+    spoken = [script.get("hook", "")] + [b.get("narration", "") for b in script.get("beats") or [] if isinstance(b, dict)]
+    if sum(hinglish.has_devanagari(str(s)) for s in spoken) < len(spoken) * 0.8:
+        p.append("hook and narration must be spoken Hindi written in Devanagari (English words may stay in English)")
+    drawn = {"title": script.get("title", "")}
+    for i, b in enumerate(script.get("beats") or [], start=1):
+        if isinstance(b, dict):
+            drawn[f"beat {i} on_screen_text"] = b.get("on_screen_text", "")
+            if b.get("graphic") is not None:
+                drawn[f"beat {i} graphic"] = json.dumps(b["graphic"], ensure_ascii=False)
+    bad = [k for k, v in drawn.items() if hinglish.has_devanagari(str(v))]
+    if bad:
+        p.append(f"{', '.join(bad)} must be Roman Hinglish (English letters), no Devanagari")
+    return p
 
 
 def validate(script: dict[str, Any], config: Config, fact_ids: set[str],
@@ -216,10 +243,13 @@ def validate(script: dict[str, Any], config: Config, fact_ids: set[str],
     total = word_count(spoken_text(script))
     if not (min_w <= total <= max_w):
         p.append(f"total spoken words = {total}; need {min_w}–{max_w}")
+    cta_max = int(config.get("content.cta_max_words", 8))
     if not str(script.get("cta", "")).strip():
         p.append("cta is missing")
-    elif word_count(script["cta"]) > 8:
-        p.append("cta is longer than 8 words")
+    elif word_count(script["cta"]) > cta_max:
+        p.append(f"cta is longer than {cta_max} words")
+    if hinglish.is_hinglish(config):
+        p += _hinglish_issues(script)
 
     title = str(script.get("title", "")).strip()
     if not title:
@@ -307,7 +337,7 @@ Return the same JSON object, changing ONLY the flagged lines:
 - Copy every other field exactly as it is (hook, the other beats, roles, visual_keywords,
   graphics, title, tags, cta) unless a problem names it. Don't add new teasers, claims or numbers.
 - If you change a beat, update its fact_ids.
-- Hard limits, whatever you change: hook max {hook_words} words, cta max 8 words, on_screen_text
+- Hard limits, whatever you change: hook max {hook_words} words, cta max {cta_words} words, on_screen_text
   max {ost_words} words, title max 70 characters, total spoken words (hook + narration + cta)
   {min_w}-{max_w}. To soften a claim inside a limit, swap words rather than add them.{retry}"""
 
@@ -386,6 +416,7 @@ def patch_script(ctx: StageContext, facts_doc: dict[str, Any], script: dict[str,
         prompt = PATCH_PROMPT.format(
             problems="\n".join(f"- {p}" for p in problems), facts=_facts_block(facts), script=editable,
             min_w=min_w, max_w=max_w, hook_words=cfg.get("content.hook_max_words", 8),
+            cta_words=cfg.get("content.cta_max_words", 8),
             ost_words=cfg.get("content.on_screen_text_max_words", 5), retry=retry)
         try:
             draft = ctx.llm_for("writer").complete_json(prompt, system=SYSTEM, temperature=0.3)
@@ -448,6 +479,8 @@ def write_script(
             audience=cfg.get("channel.audience"), tone=cfg.get("channel.tone"),
             language=cfg.get("channel.language", "en"), facts=_facts_block(facts),
             hook_words=cfg.get("content.hook_max_words", 8), min_b=min_b, max_b=max_b,
+            cta_words=cfg.get("content.cta_max_words", 8),
+            language_rules=hinglish.SCRIPT_RULES if hinglish.is_hinglish(cfg) else "",
             min_w=min_w, max_w=max_w, ost_words=cfg.get("content.on_screen_text_max_words", 5),
             banned=", ".join(f'"{b}"' for b in BANNED_PHRASES), feedback=feedback,
             hook_type=hook_type, playbook=playbook_prompt(cfg, "script"),

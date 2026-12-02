@@ -26,6 +26,7 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
+from pipeline import hinglish
 from pipeline.stages import AbortRun, StageContext
 from pipeline.state import Ledger, atomic_write_json, read_json
 
@@ -101,7 +102,7 @@ def upload_youtube(ctx: StageContext, script: dict[str, Any]) -> dict[str, Any]:
     cfg = ctx.config
     plan = publish_plan(cfg)
     privacy = plan["privacy"]
-    lang = cfg.get("channel.language", "en")
+    lang = "hi" if hinglish.is_hinglish(cfg) else cfg.get("channel.language", "en")
     body = {
         "snippet": {
             "title": _title(script),

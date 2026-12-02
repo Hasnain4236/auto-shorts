@@ -12,6 +12,7 @@ Outputs: voice.mp3 (loudness-normalised to -16 LUFS), timing.json
 from __future__ import annotations
 
 import asyncio
+import hashlib
 import logging
 import os
 import shutil
@@ -118,10 +119,18 @@ def assemble(segs: list[dict[str, str]], seg_words: list[list[dict[str, Any]]], 
     return {"segments": timeline, "words": words, "duration": round(probe(out).duration, 3)}
 
 
+def pick_voice(voice: str | list[str], run_id: str) -> str:
+    """video.voice may list several voices: each video gets one (fixed per run, so a resumed
+    run keeps its voice), and the analytics record which voice each video used."""
+    if isinstance(voice, str):
+        return voice
+    return voice[int(hashlib.sha1(run_id.encode()).hexdigest(), 16) % len(voice)]
+
+
 def run(ctx: StageContext) -> list[Path]:
     cfg = ctx.config
     script = read_json(ctx.path("script.json"))
-    voice = cfg.get("video.voice", "en-IN-NeerjaNeural")
+    voice = pick_voice(cfg.get("video.voice", "en-IN-NeerjaNeural"), ctx.run_dir.name)
     rate = int(cfg.get("video.voice_rate_pct", 8))
     min_s, max_s = cfg.get("video.duration_s", [45, 60])
     target = (min_s + max_s) / 2

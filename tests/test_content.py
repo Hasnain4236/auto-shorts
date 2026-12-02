@@ -84,10 +84,17 @@ SUPPORTED = {"claims": [{"where": "beat 2", "claim": "blue scatters more", "fact
 UNSUPPORTED = {"claims": [{"where": "hook", "claim": "sky is violet", "fact_ids": [], "verdict": "unsupported", "note": "soften"}]}
 
 
+def english(cfg):
+    """These tests use English scripts, whatever language the live channel is set to."""
+    cfg.raw["channel"]["script_language"] = ""
+    cfg.raw["content"].update(target_words=[130, 160], hook_max_words=8, cta_max_words=8)
+    return cfg
+
+
 @pytest.fixture
 def ctx(tmp_path: Path, monkeypatch):
     monkeypatch.setenv("RUNS_DIR", str(tmp_path / "runs"))
-    cfg = load_config()
+    cfg = english(load_config())
     cfg.ledger_path = tmp_path / "ledger.json"
     state = RunState.create(cfg.runs_dir)
 
