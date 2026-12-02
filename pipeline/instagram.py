@@ -24,6 +24,14 @@ from pipeline.config import env
 log = logging.getLogger(__name__)
 
 GRAPH = "https://graph.instagram.com"
+FB_GRAPH = "https://graph.facebook.com"
+
+
+def host(token: str) -> str:
+    """Instagram-login tokens ("IG...") use graph.instagram.com; Facebook-login tokens ("EAA...",
+    which reach Instagram through a linked Facebook Page) use graph.facebook.com. The publishing
+    calls are the same on both."""
+    return FB_GRAPH if token.startswith("EAA") else GRAPH
 
 
 class InstagramError(Exception):
@@ -42,10 +50,23 @@ def _check(r: Any) -> dict[str, Any]:
     return data
 
 
-def user_id(token: str) -> str:
+def account(token: str) -> dict[str, str]:
+    """{"id", "username"} of the Instagram account the token posts to."""
     s = http.session()
-    return str(_check(s.get(f"{GRAPH}/me", params={"fields": "user_id,username", "access_token": token},
-                            timeout=30))["user_id"])
+    if host(token) == GRAPH:
+        me = _check(s.get(f"{GRAPH}/me", params={"fields": "user_id,username", "access_token": token}, timeout=30))
+        return {"id": str(me["user_id"]), "username": me.get("username", "")}
+    pages = _check(s.get(f"{FB_GRAPH}/me/accounts", timeout=30, params={
+        "fields": "name,instagram_business_account{id,username}", "access_token": token})).get("data", [])
+    linked = [p["instagram_business_account"] for p in pages if p.get("instagram_business_account")]
+    if not linked:
+        raise InstagramError("this Facebook-type token sees no Instagram account: link the Instagram account "
+                             "to a Facebook Page (Page settings -> Linked accounts), then make a new token")
+    return {"id": str(linked[0]["id"]), "username": linked[0].get("username", "")}
+
+
+def user_id(token: str) -> str:
+    return account(token)["id"]
 
 
 def publish_reel(video: Path, caption: str, token: str | None = None, ig_user: str | None = None,
@@ -53,7 +74,8 @@ def publish_reel(video: Path, caption: str, token: str | None = None, ig_user: s
     token = token or env("IG_ACCESS_TOKEN")
     ig_user = ig_user or env("IG_USER_ID", required=False) or user_id(token)
     s = http.session()
-    created = _check(s.post(f"{GRAPH}/{ig_user}/media", timeout=60, data={
+    base = host(token)
+    created = _check(s.post(f"{base}/{ig_user}/media", timeout=60, data={
         "media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200],
         "share_to_feed": "true", "is_ai_generated": "true" if ai_generated else "false",
         "access_token": token}))
@@ -67,7 +89,7 @@ def publish_reel(video: Path, caption: str, token: str | None = None, ig_user: s
 
     deadline = time.monotonic() + timeout_s
     while True:
-        st = _check(s.get(f"{GRAPH}/{container}", timeout=30,
+        st = _check(s.get(f"{base}/{container}", timeout=30,
                           params={"fields": "status_code,status", "access_token": token}))
         code = st.get("status_code")
         if code == "FINISHED":
@@ -78,10 +100,10 @@ def publish_reel(video: Path, caption: str, token: str | None = None, ig_user: s
             raise InstagramError("Instagram processing timed out")
         time.sleep(poll_s)
 
-    media_id = _check(s.post(f"{GRAPH}/{ig_user}/media_publish", timeout=60,
+    media_id = _check(s.post(f"{base}/{ig_user}/media_publish", timeout=60,
                              data={"creation_id": container, "access_token": token}))["id"]
     try:
-        link = _check(s.get(f"{GRAPH}/{media_id}", timeout=30,
+        link = _check(s.get(f"{base}/{media_id}", timeout=30,
                             params={"fields": "permalink", "access_token": token})).get("permalink")
     except InstagramError:
         link = None
