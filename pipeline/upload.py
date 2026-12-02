@@ -46,7 +46,22 @@ def build_description(ctx: StageContext, script: dict[str, Any]) -> str:
     meta = read_json(ctx.path("compose.json")) if ctx.path("compose.json").exists() else {}
     if meta.get("music_attribution"):
         desc += "\n\n" + meta["music_attribution"]
+    credits = photo_credits(read_json(ctx.path("footage.json"))["shots"]) if ctx.path("footage.json").exists() else []
+    if credits:
+        desc += "\n\nPhotos: " + "; ".join(credits)
     return desc[:5000]
+
+
+def photo_credits(shots: list[dict[str, Any]]) -> list[str]:
+    """CC BY / BY-SA photos must credit author, licence and source."""
+    out = []
+    for s in shots:
+        a = s.get("attribution") or {}
+        if s.get("kind") == "photo" and a:
+            line = f"{a.get('author') or 'Unknown'} ({a.get('licence', '')}) {a.get('page_url', '')}".strip()
+            if line not in out:
+                out.append(line)
+    return out
 
 
 def compute_publish_at(now_utc: datetime, publish_time: str, tz_name: str, min_review_hours: float) -> datetime:

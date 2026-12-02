@@ -43,13 +43,14 @@ def run(ctx: StageContext) -> list[Path]:
         {"name": "file_size", "ok": 1 <= size_mb <= 200, "value": f"{size_mb:.1f} MB"},
         {"name": "no_black_frames", "ok": not (black := black_segments(final)), "value": black},
         {"name": "captions", "ok": ctx.path("captions.ass").stat().st_size > 500},
-        {"name": "attribution", "ok": all(s.get("attribution") for s in shots if s["kind"] == "stock")},
+        {"name": "attribution", "ok": all(s.get("attribution") for s in shots if s["kind"] in ("stock", "photo"))},
     ]
     passed = all(c["ok"] for c in checks)
     out = ctx.path("qa.json")
     atomic_write_json(out, {"passed": passed, "checks": checks,
                             "text_card_shots": sum(1 for s in shots if s["kind"] == "card"),
-                            "graphic_shots": sum(1 for s in shots if s["kind"] == "graphic")})
+                            "graphic_shots": sum(1 for s in shots if s["kind"] == "graphic"),
+                            "photo_shots": sum(1 for s in shots if s["kind"] == "photo")})
     for c in checks:
         log.info("qa: %-15s %s %s", c["name"], "PASS" if c["ok"] else "FAIL", c.get("value", ""))
     if not passed:

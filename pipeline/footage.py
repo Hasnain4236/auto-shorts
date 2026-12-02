@@ -147,6 +147,64 @@ def search_pixabay(query: str) -> list[dict[str, Any]]:
     return out
 
 
+# Still photos of the exact thing being named (a real satellite, a real gecko foot), shown with
+# slow motion in compose. Stock video sites have almost none of these, which is why shots of
+# named things used to get a loosely related clip or a plain text card.
+# Only licences that allow reuse on a monetised channel; NC / ND and unclear ones are skipped.
+_FREE_LICENCE = re.compile(r"^(cc0( [\d.]+)?|cc[ -]by(-sa)?( [\d.]+)?|public domain|pdm(-owner)?|pd)$", re.I)
+PHOTO_MIN_PX = 1000
+_NOT_A_PHOTO = re.compile(r"diagram|chart|graph|map\b|scheme|schema|plot|logo|illustration|drawing|"
+                          r"infographic|figure|fig\.|table|poster|cover|page|stamp|coat of arms", re.I)
+
+
+def _plain(html: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).strip()
+
+
+def search_wikimedia(query: str) -> list[dict[str, Any]]:
+    data = http.get_json("https://commons.wikimedia.org/w/api.php", {
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 12,
+        "gsrsearch": f"filetype:bitmap {query}", "prop": "imageinfo",
+        "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
+    out = []
+    for page in ((data or {}).get("query") or {}).get("pages", {}).values():
+        info = (page.get("imageinfo") or [{}])[0]
+        meta = info.get("extmetadata") or {}
+        licence = _plain((meta.get("LicenseShortName") or {}).get("value", ""))
+        w, h = info.get("width", 0), info.get("height", 0)
+        name = page.get("title", "").removeprefix("File:").rsplit(".", 1)[0]
+        # Photographs only: PNG/GIF on Commons are mostly diagrams, charts and maps, which
+        # look like a textbook page on a phone.
+        if (not _FREE_LICENCE.match(licence) or max(w, h) < PHOTO_MIN_PX or not info.get("thumburl")
+                or info.get("mime") != "image/jpeg" or _NOT_A_PHOTO.search(name)):
+            continue
+        desc = _plain((meta.get("ImageDescription") or {}).get("value", ""))[:200]
+        out.append({"id": f"wikimedia_{page.get('pageid')}_{w}x{h}", "provider": "wikimedia", "kind": "photo",
+                    "url": info["thumburl"], "width": w, "height": h, "duration": 999,
+                    "page_url": info.get("descriptionurl", ""), "licence": licence,
+                    "author": _plain((meta.get("Artist") or {}).get("value", ""))[:80] or "Wikimedia Commons",
+                    "tags": f"{name} {desc}", "thumb": info["thumburl"].replace("/1600px-", "/400px-")})
+    return out
+
+
+def search_nasa(query: str) -> list[dict[str, Any]]:
+    """NASA's image library: no key, and NASA's own photos are public domain."""
+    data = http.get_json("https://images-api.nasa.gov/search", {"q": query, "media_type": "image", "page_size": 12})
+    out = []
+    for item in ((data or {}).get("collection") or {}).get("items", [])[:12]:
+        d = (item.get("data") or [{}])[0]
+        thumb = next((l.get("href", "") for l in item.get("links", []) if l.get("render") == "image"), "")
+        if not thumb or "~thumb" not in thumb:
+            continue
+        nid = d.get("nasa_id", "")
+        out.append({"id": f"nasa_{nid}_img", "provider": "nasa", "kind": "photo",
+                    "url": thumb.replace("~thumb", "~large"), "width": 1600, "height": 1200, "duration": 999,
+                    "page_url": f"https://images.nasa.gov/details/{nid}", "licence": "Public domain (NASA)",
+                    "author": "NASA", "tags": f"{d.get('title', '')} {' '.join(d.get('keywords') or [])}",
+                    "thumb": thumb})
+    return out
+
+
 _STOP = {"a", "an", "the", "of", "in", "on", "and", "with", "for", "to", "at", "by", "close", "up", "shot", "view"}
 
 
@@ -180,6 +238,18 @@ def choose(cands: list[dict[str, Any]], query: str, need_s: float, used: set[str
     return max(fresh, key=score) if fresh else None
 
 
+def check_photo(path: Path) -> tuple[int, int]:
+    """Real size of a downloaded photo; raises if it is too small or too dark to use."""
+    from PIL import Image, ImageStat
+    with Image.open(path) as im:
+        w, h = im.size
+        if max(w, h) < 900:
+            raise ValueError(f"photo too small ({w}x{h})")
+        if ImageStat.Stat(im.convert("L").resize((64, 64))).mean[0] < 25:
+            raise ValueError("photo is nearly black")
+    return w, h
+
+
 def download(url: str, dest: Path) -> Path:
     if dest.exists() and dest.stat().st_size > 0:
         return dest
@@ -203,7 +273,11 @@ The attached images are thumbnails of candidate stock videos, in the order liste
 {shots}
 
 For EACH shot, pick the one image that best illustrates what the narrator says at that
-moment, literally or as an obvious visual metaphor. Reject images that are unrelated, mostly
+moment, literally or as an obvious visual metaphor. Images marked (photo) are real still
+photos (shown with slow movement); when the narrator names a specific real thing (a
+satellite, an animal, a machine, a place), a photo of that exact thing beats a loosely
+related video. Diagrams, maps, charts, scanned pages and dull documentary snapshots are
+poor picks. Reject images that are unrelated, mostly
 text/logos/watermarks, nearly black or blank, show a recognisable real person or celebrity,
 or are distressing. Do not pick the same image for two shots.
 
@@ -219,11 +293,13 @@ def shot_narration(shot: dict[str, Any], words: list[dict[str, Any]]) -> str:
     return " ".join(w["text"] for w in words if shot["start"] - 0.05 <= w["start"] < shot["end"])
 
 
-def gather_pool(ctx: StageContext, queries: list[str], used: set[str], need: float) -> list[dict[str, Any]]:
+def gather_pool(ctx: StageContext, queries: list[str], used: set[str], need: float,
+                photos: bool = True) -> list[dict[str, Any]]:
     pool: list[dict[str, Any]] = []
     seen: set[str] = set()
+    searches = (search_pexels, search_pixabay) + ((search_wikimedia, search_nasa) if photos else ())
     for kw in queries:
-        for search in (search_pexels, search_pixabay):
+        for search in searches:
             try:
                 results = search(kw)
                 ctx.state.add_quota(f"footage.{search.__name__.removeprefix('search_')}")
@@ -238,7 +314,16 @@ def gather_pool(ctx: StageContext, queries: list[str], used: set[str], need: flo
                 c["query"], c["relevance"] = kw, relevance(kw, c)
                 pool.append(c)
     pool.sort(key=lambda c: (-c["relevance"], -(c["height"] > c["width"]), -(c["duration"] >= need)))
-    return pool
+    return mix_shortlist(pool)
+
+
+def mix_shortlist(pool: list[dict[str, Any]], photos: int = 2) -> list[dict[str, Any]]:
+    """Make sure the vision model sees up to `photos` matching photos among the first SHORTLIST
+    candidates, so a real photo of the named thing can win over a loosely related video."""
+    pics = [c for c in pool if c.get("kind") == "photo" and c["relevance"] > 0][:photos]
+    vids = [c for c in pool if c not in pics]
+    head = vids[: SHORTLIST - len(pics)] + pics
+    return head + [c for c in pool if c not in head]
 
 
 def _fetch_thumb(url: str) -> bytes | None:
@@ -264,11 +349,11 @@ def vision_pick_batch(ctx: StageContext, items: list[dict[str, Any]], title: str
             for c in it["cands"][:SHORTLIST]:
                 data = _fetch_thumb(c.get("thumb", "")) if c.get("thumb") else None
                 if data:
-                    nums.append(len(images))
+                    nums.append(f"{len(images)} (photo)" if c.get("kind") == "photo" else str(len(images)))
                     images.append(data)
                     owners.append((it["idx"], c))
             lines.append(f'Shot {it["idx"]}: narrator says "{it["narration"]}" (headline: "{it["headline"]}"). '
-                         f'Candidate images: {", ".join(map(str, nums)) or "none"}')
+                         f'Candidate images: {", ".join(nums) or "none"}')
         if not images:
             raise LLMError("no candidate thumbnails could be fetched")
         assigned: set[int] = set()
@@ -308,7 +393,9 @@ def select_footage(ctx: StageContext, shots: list[dict[str, Any]], words: list[d
                 continue
             kws = list(shot["keywords"])
             queries = kws[:2] if rnd == 0 else [" ".join(k.split()[-2:]) for k in kws if len(k.split()) > 2] + kws[2:]
-            pool = gather_pool(ctx, list(dict.fromkeys(q for q in queries if q)), used, shot["end"] - shot["start"])
+            # The first second decides the swipe: the hook always gets moving video.
+            pool = gather_pool(ctx, list(dict.fromkeys(q for q in queries if q)), used, shot["end"] - shot["start"],
+                               photos=shot.get("slot") != "hook")
             if pool:
                 items.append({"idx": i, "narration": shot_narration(shot, words) or shot["on_screen_text"],
                               "headline": shot["on_screen_text"], "cands": pool, "need": shot["end"] - shot["start"]})
@@ -360,16 +447,21 @@ def run(ctx: StageContext) -> list[Path]:
         picked = chosen.get(n)
         if picked:
             try:
-                cached = download(picked["url"], cache / f"{picked['id']}.mp4")
+                photo = picked.get("kind") == "photo"
+                ext = ".jpg" if photo else ".mp4"
+                cached = download(picked["url"], cache / f"{picked['id']}{ext}")
+                if photo:
+                    picked["width"], picked["height"] = check_photo(cached)
                 # Specks on black, a starless night, a long fade-in: on a phone that reads as a dead
                 # screen (and QA rejects the whole video for it), so a text card goes there instead.
-                if black_segments(cached, seconds=need + 1.0):
+                elif black_segments(cached, seconds=need + 1.0):
                     raise ValueError("clip is mostly black where it would be shown")
-                dest = clips_dir / f"{n:02d}_{shot['slot']}.mp4"
+                dest = clips_dir / f"{n:02d}_{shot['slot']}{ext}"
                 shutil.copyfile(cached, dest)
-                shot.update(kind="stock", file=dest.name, query=picked["query"], width=picked["width"],
-                            height=picked["height"], clip_duration=picked["duration"], vision=picked.get("vision"),
-                            attribution={k: picked[k] for k in ("provider", "author", "page_url")})
+                shot.update(kind="photo" if photo else "stock", file=dest.name, query=picked["query"],
+                            width=picked["width"], height=picked["height"], clip_duration=picked["duration"],
+                            vision=picked.get("vision"),
+                            attribution={k: picked.get(k, "") for k in ("provider", "author", "page_url", "licence")})
                 log.info("footage: %-7s %.1fs '%s' -> %s %sx%s %s", shot["slot"], need, picked["query"],
                          picked["provider"], picked["width"], picked["height"],
                          (picked.get("vision") or {}).get("reason", ""))

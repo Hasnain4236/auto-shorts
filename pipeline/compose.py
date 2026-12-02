@@ -52,15 +52,43 @@ def pick_music(music_dir: Path, run_id: str) -> Path | None:
 def render_shot(shot: dict[str, Any], src: Path, frames: int, fps: int, out: Path) -> None:
     common = ["-frames:v", str(frames), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
               "-pix_fmt", "yuv420p", "-r", str(fps), str(out)]
-    if shot["kind"] == "card":
-        vf = f"{SCALE_CROP},zoompan=z='min(zoom+0.0009,1.15)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps},format=yuv420p"
-        run_ffmpeg(["-loop", "1", "-i", str(src), "-vf", vf, *common], desc=f"card {shot['slot']}")
-        return
     need = frames / fps
+    tall = shot.get("height", 0) >= 1.25 * shot.get("width", 1)
+    if shot["kind"] == "card" or (shot["kind"] == "photo" and tall):
+        vf = f"{SCALE_CROP},zoompan=z='min(zoom+0.0009,1.15)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps},format=yuv420p"
+        run_ffmpeg(["-loop", "1", "-i", str(src), "-vf", vf, *common], desc=f"{shot['kind']} {shot['slot']}")
+        return
+    if shot["kind"] == "photo":
+        run_ffmpeg(["-loop", "1", "-framerate", str(fps), "-i", str(src), "-filter_complex",
+                    photo_filter(need, pan_right=sum(map(ord, shot["slot"])) % 2 == 0,
+                                 band=photo_band(shot.get("width", 0), shot.get("height", 0))), *common],
+                   desc=f"photo {shot['slot']}")
+        return
     clip_len = probe(src).duration
     skip = 0.4 if clip_len > need + 1.0 else 0.0  # skip fade-ins at the very start of stock clips
-    vf = f"{SCALE_CROP},fps={fps},format=yuv420p"
+    # A slow push-in (to 108%) keeps even a static stock shot moving.
+    vf = (f"{SCALE_CROP},fps={fps},scale=w='trunc(1080*(1+0.08*t/{need:.2f})/2)*2':h=-2:eval=frame,"
+          f"crop=1080:1920,setsar=1,format=yuv420p")
     run_ffmpeg(["-stream_loop", "-1", "-ss", f"{skip}", "-i", str(src), "-vf", vf, *common], desc=f"shot {shot['slot']}")
+
+
+PHOTO_H = 1180   # least height of the photo band; it sits on a blurred copy of itself
+
+
+def photo_band(width: int, height: int) -> int:
+    """Band height: at least PHOTO_H, and tall enough that a near-square photo fills the width."""
+    need = -(-1080 * height // width) if width else PHOTO_H
+    return min(1600, max(PHOTO_H, need + need % 2))
+
+
+def photo_filter(seconds: float, pan_right: bool = True, band: int = PHOTO_H) -> str:
+    """A wide photo on a vertical screen: a blurred, darkened copy fills the frame and the photo
+    itself (cropped to the screen width) pans slowly across, so the whole picture gets seen."""
+    progress = f"min(t/{seconds:.2f},1)"
+    x = f"(iw-ow)*{progress}" if pan_right else f"(iw-ow)*(1-{progress})"
+    return (f"[0]{SCALE_CROP},gblur=sigma=40,eq=brightness=-0.15[bg];"
+            f"[0]scale=-2:{band},crop=w='min(iw,1080)':h={band}:x='{x}':y=0[fg];"
+            f"[bg][fg]overlay=x=(W-w)/2:y=(H-h)/2-80,setsar=1,format=yuv420p")
 
 
 def run(ctx: StageContext) -> list[Path]:
