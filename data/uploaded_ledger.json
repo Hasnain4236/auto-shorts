@@ -1017,5 +1017,25 @@
         "hook_type": "stakes"
       }
     }
+  },
+  {
+    "ts": "2026-12-02T08:24:40+00:00",
+    "topic": "Why does capsaicin in spicy food trick your brain into feeling actual physical heat?",
+    "title": "Why Spicy Food Feels Like Real Fire",
+    "run_id": "2026-12-02_why-does-capsaicin-in-spicy-food-trick-your-brain",
+    "youtube_id": "4FJ0qfrNyb0",
+    "publish_at": null,
+    "features": {
+      "hook": "One bite feels like scalding heat.",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 131,
+      "duration_s": 52.99,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "hook_type": "stakes"
+      }
+    }
   }
 ]
