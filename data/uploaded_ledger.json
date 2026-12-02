@@ -997,5 +997,25 @@
         "hook_type": "stakes"
       }
     }
+  },
+  {
+    "ts": "2026-12-02T06:26:25+00:00",
+    "topic": "How do meteorologists measure runway visibility during dense winter fog?",
+    "title": "How Airports Measure Runway Fog With Lasers",
+    "run_id": "2026-12-02_how-do-meteorologists-measure-runway-visibility-du",
+    "youtube_id": "qKKRXe0rcC0",
+    "publish_at": null,
+    "features": {
+      "hook": "Airports measure visibility with laser beams.",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 134,
+      "duration_s": 51.35,
+      "voice": "en-IN-NeerjaNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "hook_type": "stakes"
+      }
+    }
   }
 ]
