@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from pipeline.media import black_segments, probe, silences
+from pipeline import experiment
 from pipeline.stages import AbortRun, StageContext
 from pipeline.state import atomic_write_json, read_json
 
@@ -26,7 +27,7 @@ def run(ctx: StageContext) -> list[Path]:
     cfg = ctx.config
     final = ctx.path("final.mp4")
     info = probe(final)
-    min_s, max_s = cfg.get("video.duration_s", [45, 60])
+    min_s, max_s = experiment.length_settings(ctx)["duration_s"]
     w, h = cfg.get("video.resolution", [1080, 1920])
     fps = int(cfg.get("video.fps", 30))
     size_mb = final.stat().st_size / 1e6

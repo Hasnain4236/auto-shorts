@@ -3,45 +3,123 @@
     "hook_type": {
       "stakes": {
         "n": 9,
-        "mean": 0.582
+        "mean": 0.575,
+        "avg_views": 41.9
       },
       "counterintuitive": {
         "n": 14,
-        "mean": 0.385
+        "mean": 0.407,
+        "avg_views": 24.1
       },
       "question": {
         "n": 24,
-        "mean": 0.537
+        "mean": 0.526,
+        "avg_views": 63.8
+      }
+    },
+    "voice": {
+      "en-IN-NeerjaNeural": {
+        "n": 47,
+        "mean": 0.5,
+        "avg_views": 47.8
+      }
+    },
+    "length": {
+      "standard": {
+        "n": 47,
+        "mean": 0.5,
+        "avg_views": 47.8
+      }
+    },
+    "category": {
+      "food_chemistry": {
+        "n": 2,
+        "mean": 0.818,
+        "avg_views": 82.5
+      },
+      "ai_software": {
+        "n": 6,
+        "mean": 0.468,
+        "avg_views": 22.7
+      },
+      "games": {
+        "n": 12,
+        "mean": 0.346,
+        "avg_views": 17.8
+      },
+      "earth_weather": {
+        "n": 5,
+        "mean": 0.567,
+        "avg_views": 15.6
+      },
+      "sports": {
+        "n": 5,
+        "mean": 0.735,
+        "avg_views": 259.0
+      },
+      "vehicles_machines": {
+        "n": 5,
+        "mean": 0.528,
+        "avg_views": 44.2
+      },
+      "everyday_objects": {
+        "n": 1,
+        "mean": 0.69,
+        "avg_views": 28.0
+      },
+      "phones_gadgets": {
+        "n": 7,
+        "mean": 0.48,
+        "avg_views": 10.7
+      },
+      "human_body": {
+        "n": 2,
+        "mean": 0.282,
+        "avg_views": 3.5
+      },
+      "animals_nature": {
+        "n": 2,
+        "mean": 0.57,
+        "avg_views": 13.0
+      }
+    },
+    "language": {
+      "english": {
+        "n": 47,
+        "mean": 0.5,
+        "avg_views": 47.8
       }
     }
   },
-  "updated": "2026-12-02T14:11:56+00:00",
+  "updated": "2026-12-02T16:24:12+00:00",
   "videos_analysed": 47,
   "guidance": {
-    "summary": "Videos explaining observable physical phenomena, sports science, and specific everyday technology dramatically outperform abstract backend game development and software architecture topics. Shorter, punchier scripts around 45 to 47 seconds achieve significantly higher watch time percentages and completion rates.",
+    "summary": "With under 50 videos tested, performance heavily favors specific high-action niches like sports and food chemistry over gaming and technical software. Simple question and stakes-based hooks consistently outperform counterintuitive framings in driving initial views.",
     "do": [
-      "Focus explanations on tangible, visually observable real-world physics and materials (e.g., gold softness, firework colors, water-repellent leaves).",
-      "Explain specific consumer tech or local infrastructure systems that viewers directly encounter (e.g., PS5 Pro AI, train waitlist algorithms, E20 petrol).",
-      "Use concrete, vivid physical analogies early in the script (e.g., Achilles tendon working like a rubber band, pure gold bending like a paperclip).",
-      "Keep scripts tightly structured to finish under 48 seconds to maximize replay potential."
+      "Focus topic selection on sports physics and food chemistry where visual curiosity is highest",
+      "Use direct questions or high-stakes scenarios for the opening hook",
+      "Keep video durations strictly under 47 seconds to maintain higher average view percentages",
+      "Target everyday physical phenomena that viewers can easily picture in real life"
     ],
     "avoid": [
-      "Stop picking backend game engine topics (e.g., GTA traffic code, open-world loading, pre-load storage, physics collision code).",
-      "Avoid abstract computing architecture topics with low visual impact (e.g., server CPU chiplets, OSINT data analysis).",
-      "Avoid passive or textbook-style open-ended question hooks like 'How do game engines render massive worlds?'."
+      "Stop producing heavy gaming engine or AI software deep-dives which score significantly lower",
+      "Avoid counterintuitive hook formulations since they yield the lowest average views",
+      "Do not let video run past the 52-second mark where viewer drop-off spikes drastically"
     ],
     "hook_guidance": [
-      "Lead with visual or tactile counterintuitive statements grounded in reality (e.g., 'Pure gold bends like a paperclip' or 'Tilt a lamp, the flame stays stubborn').",
-      "Frame tech hooks around immediate sensory experiences or viewer stakes (e.g., 'Your console is secretly lying to your eyes')."
+      "Prioritize question and stakes hooks which average over double the views of counterintuitive angles",
+      "Deliver the hook within the first 3 to 5 seconds to preserve hook hold above 1.0",
+      "Frame the opening around an immediate everyday problem or curiosity gap"
     ],
     "pacing_guidance": [
-      "Target script lengths strictly between 45.5s and 47.5s, as this length cluster delivered the highest average view percentages (up to 116%).",
-      "Eliminate long intros and deliver the main visual payoff within the first 10 seconds to avoid early drops."
+      "Aim for runtimes around 45 to 47 seconds to boost completion rates and average view percentages",
+      "Cut early fluff to prevent the major drop-off points occurring before the 15% mark"
     ],
     "topic_guidance": [
-      "WINNERS: Real-world physics/materials (gold, fireworks, oil lamps), sports biomechanics & ball physics (sprinter tendons, Magnus effect, cricket swing), and relatable tech/system breakdowns.",
-      "LOSERS: Game development mechanics, software engineering concepts, abstract AI processing, and automotive backend physics."
+      "Double down on sports mechanics like soccer and tennis physics, which dominate top view counts",
+      "Explore food chemistry and everyday objects as they show high engagement efficiency",
+      "Deprioritize human body and gaming topics until baseline performance improves"
     ],
-    "confidence": "high"
+    "confidence": "medium"
   }
 }

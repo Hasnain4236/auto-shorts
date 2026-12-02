@@ -120,6 +120,13 @@ def run(ctx: StageContext) -> list[Path]:
     return [out]
 
 
+def send_report(message: str) -> None:
+    """Plain informational message (the daily learning summary)."""
+    creds = _creds()
+    if creds:
+        send_text(creds[0], creds[1], f"📈 <b>CrazyFindings</b>\n{html.escape(message)}")
+
+
 def send_alert(config: Config, state: RunState, message: str) -> None:
     """Out-of-band alert (run aborted / failed)."""
     creds = _creds()

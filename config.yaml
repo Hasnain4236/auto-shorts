@@ -130,6 +130,12 @@ learning:
   min_videos: 6          # public videos needed before the LLM writes a playbook
   explore_rate: 0.3      # share of videos that try a non-best hook style
   every_hours: 20        # analytics change daily, so later runs on the same day skip `learn`
+  # The goal is VIEWS (views in a video's first 3 days, so old and new videos compare fairly).
+  # Each video tests hook style, voice and length (pipeline/experiment.py); topic categories
+  # that earn more views rank higher in trends. A summary goes to Telegram after each pull.
+  test_length: true      # alternate ~30-40 s "short" videos with standard ones
+  category_weight: 0.4   # how strongly past views per category steer topic choice
+  telegram_report: true
 
 paths:
   runs_dir: "runs"                       # overridden by RUNS_DIR env var (e.g. Google Drive in Colab)

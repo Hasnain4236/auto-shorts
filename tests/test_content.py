@@ -88,6 +88,7 @@ def english(cfg):
     """These tests use English scripts, whatever language the live channel is set to."""
     cfg.raw["channel"]["script_language"] = ""
     cfg.raw["content"].update(target_words=[130, 160], hook_max_words=8, cta_max_words=8)
+    cfg.raw.setdefault("learning", {})["test_length"] = False   # no random "short" arm in tests
     return cfg
 
 

@@ -63,3 +63,53 @@ def test_learn_runs_once_a_day(tmp_path, monkeypatch):
                       {"updated": (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat(timespec="seconds")})
     monkeypatch.setattr("pipeline.youtube_api.data_api", lambda: (_ for _ in ()).throw(AssertionError("called")))
     assert learn.run_learning(cfg) == {}
+
+
+def test_views_are_the_goal():
+    # more early views beats better retention
+    rows = [{"views_3d": 900, "views": 950, "averageViewPercentage": 20, "subscribersGained": 0},
+            {"views_3d": 40, "views": 3000, "averageViewPercentage": 90, "subscribersGained": 1}]
+    learn.score_videos(rows)
+    assert rows[0]["score"] > rows[1]["score"]   # 3000 lifetime views of an old video don't count
+
+
+def test_old_videos_get_language_and_length_from_features():
+    old = {"features": {"voice": "en-IN-NeerjaNeural", "duration_s": 50}}
+    new = {"features": {"voice": "hi-IN-SwaraNeural", "duration_s": 34}}
+    assert learn.feature(old, "language") == "english" and learn.feature(new, "language") == "hinglish"
+    assert learn.feature(old, "length") == "standard" and learn.feature(new, "length") == "short"
+
+
+def test_category_bonus_follows_views(tmp_path):
+    from pipeline import experiment
+
+    cfg = _cfg(tmp_path)
+    assert experiment.category_bonus(cfg, "sports") == 0.0          # no data yet
+    atomic_write_json(tmp_path / "playbook.json", {"arms": {"category": {
+        "sports": {"n": 4, "mean": 0.8}, "ai_software": {"n": 6, "mean": 0.2}, "space": {"n": 1, "mean": 0.9}}}})
+    assert experiment.category_bonus(cfg, "sports") > 0 > experiment.category_bonus(cfg, "ai_software")
+    assert experiment.category_bonus(cfg, "space") == 0.05          # barely tried: explore a bit
+    assert experiment.category_bonus(cfg, "games") == 0.05          # never tried
+
+
+def test_length_arm_sets_duration_and_words(tmp_path):
+    from pipeline import experiment
+    from pipeline.state import RunState
+    from pipeline.stages import StageContext
+
+    cfg = _cfg(tmp_path)
+    state = RunState.create(tmp_path / "runs")
+    ctx = StageContext(run_dir=state.run_dir, config=cfg, state=state)
+    state.data["experiment"] = {"length": "short"}
+    short = experiment.length_settings(ctx)
+    assert short["duration_s"] == [30, 40] and short["target_words"][1] < cfg.get("content.target_words")[1]
+    state.data["experiment"] = {"length": "standard"}
+    assert experiment.length_settings(ctx)["duration_s"] == cfg.get("video.duration_s")
+
+
+def test_report_names_best_and_worst():
+    pb = {"arms": {"category": {"sports": {"n": 3, "mean": 0.9, "avg_views": 400},
+                                "ai_software": {"n": 5, "mean": 0.1, "avg_views": 3}}},
+          "guidance": {"summary": "Sports physics wins."}}
+    text = learn.report(pb, [{"title": "Curving ball", "views_3d": 900, "age_days": 4}])
+    assert "best sports" in text and "worst ai_software" in text and "Curving ball" in text

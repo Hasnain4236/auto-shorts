@@ -19,6 +19,7 @@ from typing import Any
 
 from pipeline import http
 from pipeline.config import Config, env
+from pipeline import experiment
 from pipeline.learn import playbook_prompt
 from pipeline.stages import AbortRun, StageContext
 from pipeline.state import ABORTED, Ledger, RunState, atomic_write_json, read_json, similarity
@@ -39,6 +40,7 @@ class Candidate:
     hook_potential: float = 0.0
     score: float = 0.0
     angle: str = ""                  # the explainer question the video would answer
+    category: str = ""               # what it's about (experiment.CATEGORIES); learn compares their views
     search_queries: list[str] = field(default_factory=list)
 
 
@@ -220,7 +222,8 @@ Return JSON: {{"items": [{{
   "angle": "<the single question the video answers, max 15 words>",
   "search_queries": ["<2–3 Wikipedia-style search terms for researching the angle>"],
   "avoid": <true if it touches the avoid list or is about a specific real private person>,
-  "covered": <true if the best angle basically repeats an already-covered question>
+  "covered": <true if the best angle basically repeats an already-covered question>,
+  "category": "<one of: {categories}>"
 }}]}}
 Include every item.
 {playbook}
@@ -247,6 +250,7 @@ def score_candidates(ctx: StageContext, cands: list[Candidate], covered: str = "
             niche=cfg.get("channel.niche"), audience=cfg.get("channel.audience"),
             avoid=", ".join(cfg.get("content.avoid", [])), items=lines,
             playbook=playbook_prompt(cfg, "topics"), covered=covered,
+            categories=", ".join(experiment.CATEGORIES),
         ),
         system=SCORE_SYSTEM, temperature=0.2,
     )
@@ -263,7 +267,10 @@ def score_candidates(ctx: StageContext, cands: list[Candidate], covered: str = "
         c.hook_potential = float(r.get("hook_potential", 0))
         c.angle = str(r.get("angle", "")).strip()
         c.search_queries = [str(q) for q in r.get("search_queries", [])][:3]
-        c.score = round(0.5 * c.niche_relevance + 0.3 * c.hook_potential + 0.2 * c.popularity, 4)
+        c.category = str(r.get("category", ""))
+        # categories that have earned more views on this channel rank higher (pipeline/experiment.py)
+        c.score = round(0.5 * c.niche_relevance + 0.3 * c.hook_potential + 0.2 * c.popularity
+                        + experiment.category_bonus(cfg, c.category), 4)
         scored.append(c)
     return scored
 
@@ -275,7 +282,8 @@ would stop scrolling for: everyday mysteries, surprising mechanisms, counter-int
 Avoid: {avoid}. Avoid these already-covered topics: {covered}
 
 Return JSON: {{"topics": [{{"title": "<topic>", "angle": "<question the video answers>",
-"hook_potential": <0–1>, "search_queries": ["<2–3 Wikipedia search terms>"]}}]}}"""
+"hook_potential": <0–1>, "search_queries": ["<2–3 Wikipedia search terms>"],
+"category": "<one of: {categories}>"}}]}}"""
 
 
 def evergreen_candidates(ctx: StageContext, ledger: Ledger) -> list[Candidate]:
@@ -285,6 +293,7 @@ def evergreen_candidates(ctx: StageContext, ledger: Ledger) -> list[Candidate]:
         EVERGREEN_PROMPT.format(
             niche=cfg.get("channel.niche"), audience=cfg.get("channel.audience"),
             avoid=", ".join(cfg.get("content.avoid", [])), covered=covered,
+            categories=", ".join(experiment.CATEGORIES),
         ),
         temperature=0.9,
     )
@@ -294,8 +303,9 @@ def evergreen_candidates(ctx: StageContext, ledger: Ledger) -> list[Candidate]:
             title=str(t.get("title", "")), source="evergreen", sources=["evergreen"],
             niche_relevance=1.0, hook_potential=float(t.get("hook_potential", 0.5)),
             angle=str(t.get("angle", "")), search_queries=[str(q) for q in t.get("search_queries", [])][:3],
+            category=str(t.get("category", "")),
         )
-        c.score = round(0.5 + 0.3 * c.hook_potential, 4)
+        c.score = round(0.5 + 0.3 * c.hook_potential + experiment.category_bonus(cfg, c.category), 4)
         if c.title:
             out.append(c)
     return out
@@ -355,7 +365,7 @@ def run(ctx: StageContext) -> list[Path]:
         raise AbortRun("No in-niche, non-duplicate topic found today")
 
     for c in ranked[:5]:
-        log.info("trends: %.2f  %s  -> %s", c.score, c.title, c.angle)
+        log.info("trends: %.2f  [%s] %s  -> %s", c.score, c.category, c.title, c.angle)
     out = ctx.path("topics.json")
     atomic_write_json(out, {
         "candidates": [asdict(c) for c in ranked],

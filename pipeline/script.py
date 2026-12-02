@@ -25,7 +25,8 @@ from typing import Any
 from pipeline import graphics as gfx
 from pipeline import hinglish
 from pipeline.config import Config
-from pipeline.learn import HOOK_TYPES, choose_arm, playbook_prompt
+from pipeline import experiment
+from pipeline.learn import HOOK_TYPES, playbook_prompt
 from pipeline.llm import LLMError
 from pipeline.stages import StageContext
 from pipeline.state import atomic_write_json, read_json
@@ -223,12 +224,13 @@ def _hinglish_issues(script: dict[str, Any]) -> list[str]:
 
 
 def validate(script: dict[str, Any], config: Config, fact_ids: set[str],
-             stated: set[str] | None = None) -> list[str]:
+             stated: set[str] | None = None, limits: dict[str, Any] | None = None) -> list[str]:
     """Return a list of human-readable problems (empty = valid). `stated`: numbers the facts
     state; a graphic may only show those."""
     p: list[str] = []
-    min_w, max_w = config.get("content.target_words", [130, 160])
-    min_b, max_b = config.get("content.beats", [5, 7])
+    limits = limits or {}
+    min_w, max_w = limits.get("target_words") or config.get("content.target_words", [130, 160])
+    min_b, max_b = limits.get("beats") or config.get("content.beats", [5, 7])
     hook_max = int(config.get("content.hook_max_words", 8))
     ost_max = int(config.get("content.on_screen_text_max_words", 5))
 
@@ -408,7 +410,8 @@ def patch_script(ctx: StageContext, facts_doc: dict[str, Any], script: dict[str,
     cfg = ctx.config
     facts = facts_doc["facts"]
     ids, stated = {f["id"] for f in facts}, stated_numbers(facts)
-    min_w, max_w = cfg.get("content.target_words", [130, 160])
+    limits = experiment.length_settings(ctx)
+    min_w, max_w = limits["target_words"]
     editable = json.dumps({k: v for k, v in script.items() if k not in DERIVED_FIELDS}, ensure_ascii=False, indent=1)
     hook_type = script.get("hook_type") or ctx.state.data.get("experiment", {}).get("hook_type")
     retry = ""
@@ -429,9 +432,9 @@ def patch_script(ctx: StageContext, facts_doc: dict[str, Any], script: dict[str,
         issues: list[str] = []
         # Prefer the patch with every passed line restored; if that breaks a limit, take it as returned.
         for candidate in ([keep_lines(draft, script, keep)] if keep else []) + [draft]:
-            issues = validate(candidate, cfg, ids, stated)
+            issues = validate(candidate, cfg, ids, stated, limits)
             if drop_bad_graphics(candidate, issues, int(cfg.get("video.max_graphics", 2))):
-                issues = validate(candidate, cfg, ids, stated)
+                issues = validate(candidate, cfg, ids, stated, limits)
             if not issues:
                 draft = _finalize(candidate, facts, hook_type)
                 log.info("script: patched %d flagged line(s): '%s' (%d words)",
@@ -455,19 +458,16 @@ def write_script(
     cfg = ctx.config
     facts = facts_doc["facts"]
     fact_ids = {f["id"] for f in facts}
-    min_s, max_s = cfg.get("video.duration_s", [45, 60])
-    min_w, max_w = cfg.get("content.target_words", [130, 160])
-    min_b, max_b = cfg.get("content.beats", [5, 7])
+    limits = experiment.length_settings(ctx)
+    min_s, max_s = limits["duration_s"]
+    min_w, max_w = limits["target_words"]
+    min_b, max_b = limits["beats"]
     attempts = int(cfg.get("content.max_script_attempts", 3))
 
     last: dict[str, Any] | None = previous
     issues = problems or []
     # Experiment: which hook style performs best on this channel (see pipeline/learn.py).
-    experiment = ctx.state.data.setdefault("experiment", {})
-    if "hook_type" not in experiment:
-        experiment["hook_type"] = choose_arm(cfg, "hook_type", HOOK_TYPES)
-        ctx.state.save()
-    hook_type = experiment["hook_type"]
+    hook_type = experiment.choice(ctx, "hook_type", HOOK_TYPES)
     for attempt in range(1, attempts + 1):
         feedback = (
             FEEDBACK.format(problems="\n".join(f"- {x}" for x in issues),
@@ -492,9 +492,9 @@ def write_script(
             issues, last = ["response was not a JSON object"], {}
             continue
         _drop_graphics_unless_enabled(draft, cfg)
-        issues = validate(draft, cfg, fact_ids, stated_numbers(facts))
+        issues = validate(draft, cfg, fact_ids, stated_numbers(facts), limits)
         if drop_bad_graphics(draft, issues, int(cfg.get("video.max_graphics", 2))):
-            issues = validate(draft, cfg, fact_ids, stated_numbers(facts))
+            issues = validate(draft, cfg, fact_ids, stated_numbers(facts), limits)
         if not issues:
             draft = _finalize(draft, facts, hook_type)
             log.info("script: '%s' (%d words, %d beats, attempt %d)",

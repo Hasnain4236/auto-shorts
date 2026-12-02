@@ -59,10 +59,14 @@ def playbook_prompt(config: Config, section: str) -> str:
             f"confidence: {pb.get('confidence', 'low')}):\n" + "\n".join(f"- {x}" for x in items)) if items else ""
 
 
+def arm_means(config: Config, dimension: str) -> dict[str, dict[str, float]]:
+    return load_playbook(config).get("arms", {}).get(dimension, {})
+
+
 def choose_arm(config: Config, dimension: str, options: list[str], rng: random.Random | None = None) -> str:
     """Epsilon-greedy: explore with prob learning.explore_rate or while any arm has < 2 samples."""
     rng = rng or random.Random()
-    arms = load_playbook(config).get("arms", {}).get(dimension, {})
+    arms = arm_means(config, dimension)
     eps = float(config.get("learning.explore_rate", 0.3))
     under = [o for o in options if arms.get(o, {}).get("n", 0) < 2]
     if under:
@@ -150,6 +154,7 @@ def video_metrics(an: Any, vid: str, published: str) -> dict[str, Any]:
             break
         except Exception as e:
             log.debug("analytics query with %s failed: %s", metrics, e)
+    row["views_3d"] = early_views(an, vid, published)
     try:
         r = an.reports().query(ids="channel==MINE", startDate=start, endDate=end, metrics="audienceWatchRatio",
                                dimensions="elapsedVideoTimeRatio", filters=f"video=={vid}").execute()
@@ -157,6 +162,23 @@ def video_metrics(an: Any, vid: str, published: str) -> dict[str, Any]:
     except Exception as e:
         log.debug("retention query failed for %s: %s", vid, e)
     return row
+
+
+EARLY_DAYS = 3
+
+
+def early_views(an: Any, vid: str, published: str, days: int = EARLY_DAYS) -> int | None:
+    """Views in the first `days` days. Total views favour old videos; the Shorts feed decides
+    a video's fate in its first days, so this compares every video on equal terms."""
+    start = date.fromisoformat(published[:10])
+    try:
+        r = an.reports().query(ids="channel==MINE", startDate=start.isoformat(),
+                               endDate=(start + timedelta(days=days - 1)).isoformat(), metrics="views",
+                               dimensions="day", filters=f"video=={vid}").execute()
+        return int(sum(row[1] for row in r.get("rows", [])))
+    except Exception as e:
+        log.debug("early views query failed for %s: %s", vid, e)
+        return None
 
 
 def _at(curve: list[list[float]], x: float) -> float | None:
@@ -186,35 +208,89 @@ def _pct_ranks(values: list[float]) -> list[float]:
 
 
 def score_videos(rows: list[dict[str, Any]]) -> None:
-    """Relative score: retention matters most for Shorts distribution, then reach, then hook hold."""
+    """Relative score, 0-1. VIEWS are the goal: mostly views in the first days, plus a little
+    % watched and subscribers (both feed future views, and they break ties between small numbers)."""
     if not rows:
         return
+    views = _pct_ranks([math.log1p(r["views_3d"] if r.get("views_3d") is not None else (r.get("views") or 0))
+                        for r in rows])
     pct = _pct_ranks([r.get("averageViewPercentage") or 0 for r in rows])
-    views = _pct_ranks([math.log1p(r.get("views") or 0) for r in rows])
-    hook = _pct_ranks([r.get("hook_hold") or 0 for r in rows])
-    for r, a, b, c in zip(rows, pct, views, hook):
-        r["score"] = round(0.45 * a + 0.35 * b + 0.20 * c, 3)
+    subs = _pct_ranks([r.get("subscribersGained") or 0 for r in rows])
+    for r, v, p, s in zip(rows, views, pct, subs):
+        r["score"] = round(0.75 * v + 0.15 * p + 0.10 * s, 3)
+
+
+# What `learn` compares. "language" is only measured (the channel picks it in config).
+DIMENSIONS = ["hook_type", "voice", "length", "category", "language"]
+
+
+def feature(row: dict[str, Any], dimension: str) -> str | None:
+    f = row.get("features") or {}
+    value = f.get(dimension) or (f.get("experiment") or {}).get(dimension)
+    if value is None and dimension == "language":
+        value = "hinglish" if str(f.get("voice", "")).startswith("hi-") else "english"
+    if value is None and dimension == "length" and f.get("duration_s"):
+        value = "short" if f["duration_s"] < 42 else "standard"
+    return value
 
 
 def arm_stats(rows: list[dict[str, Any]], dimension: str) -> dict[str, dict[str, float]]:
     stats: dict[str, dict[str, float]] = {}
     for r in rows:
-        arm = (r.get("features") or {}).get(dimension) or ((r.get("features") or {}).get("experiment") or {}).get(dimension)
+        arm = feature(r, dimension)
         if arm:
-            s = stats.setdefault(arm, {"n": 0, "sum": 0.0})
+            s = stats.setdefault(arm, {"n": 0, "sum": 0.0, "views": 0})
             s["n"] += 1
             s["sum"] += r["score"]
-    return {k: {"n": v["n"], "mean": round(v["sum"] / v["n"], 3)} for k, v in stats.items()}
+            s["views"] += r.get("views_3d") if r.get("views_3d") is not None else (r.get("views") or 0)
+    return {k: {"n": v["n"], "mean": round(v["sum"] / v["n"], 3), "avg_views": round(v["views"] / v["n"], 1)}
+            for k, v in stats.items()}
+
+
+CATEGORY_PROMPT = """Put each video topic into exactly one category from this list:
+{categories}
+
+{items}
+
+Return JSON: {{"categories": {{"<number>": "<category>", ...}}}}"""
+
+
+def tag_categories(rows: list[dict[str, Any]], llm: Any, cache_path: Path) -> None:
+    """Videos made before topics carried a category get one (one LLM call, cached by video id)."""
+    from pipeline.experiment import CATEGORIES
+
+    cache = read_json(cache_path) if cache_path.exists() else {}
+    todo = [r for r in rows if not (r.get("features") or {}).get("category") and r["video_id"] not in cache]
+    if todo and llm:
+        try:
+            res = llm.complete_json(CATEGORY_PROMPT.format(
+                categories=", ".join(CATEGORIES),
+                items="\n".join(f"{i}. {r.get('topic') or r.get('title')}" for i, r in enumerate(todo))),
+                temperature=0.1)
+            for k, v in ((res or {}).get("categories") or {}).items():
+                if str(k).isdigit() and int(k) < len(todo) and v in CATEGORIES:
+                    cache[todo[int(k)]["video_id"]] = v
+            atomic_write_json(cache_path, cache)
+        except Exception as e:
+            log.warning("learn: tagging categories failed (%s)", e)
+    for r in rows:
+        f = r.setdefault("features", {})
+        if not f.get("category") and r["video_id"] in cache:
+            f["category"] = cache[r["video_id"]]
 
 
 PLAYBOOK_PROMPT = """You are the growth analyst for a YouTube Shorts channel.
 Niche: {niche}
-Below are the channel's videos with real analytics, best first. "avg_view_pct" is the
+THE GOAL IS VIEWS. "views_3d" = views in the first 3 days (fair across video ages); the
+score is mostly that. Below are the channel's videos with real analytics, best first. "avg_view_pct" is the
 average % of the video watched (can exceed 100 with replays), "hook_hold" is the share
 of viewers still watching at ~5% of the video, "biggest_drop_at" is where most viewers left
 (0 = start, 1 = end).
 
 {table}
+
+Average score per option the channel has tested (n = videos):
+{arms}
 
 Compare the top third with the bottom third. Write SPECIFIC, actionable guidance that the
 script writer and topic picker can follow, grounded only in patterns visible in this data.
@@ -229,16 +305,42 @@ Return JSON: {{"summary": "<2 sentences>",
  "confidence": "low|medium|high"}}"""
 
 
-def write_playbook(config: Config, rows: list[dict[str, Any]], llm: Any) -> dict[str, Any]:
+def write_playbook(config: Config, rows: list[dict[str, Any]], llm: Any,
+                   arms: dict[str, Any] | None = None) -> dict[str, Any]:
     rows = sorted(rows, key=lambda r: -r["score"])
     table = "\n".join(
-        f"- score {r['score']:.2f} | views {r.get('views', 0)} | avg_view_pct {r.get('averageViewPercentage')} | "
+        f"- score {r['score']:.2f} | views_3d {r.get('views_3d')} | views {r.get('views', 0)} | "
+        f"avg_view_pct {r.get('averageViewPercentage')} | subs {r.get('subscribersGained', 0)} | "
         f"hook_hold {r.get('hook_hold')} | biggest_drop_at {r.get('biggest_drop_at')} | "
-        f"{(r.get('features') or {}).get('duration_s')}s | topic: {r.get('topic')} | title: {r.get('title')} | "
+        f"{(r.get('features') or {}).get('duration_s')}s | {feature(r, 'language')} | {feature(r, 'category')} | "
+        f"topic: {r.get('topic')} | title: {r.get('title')} | "
         f"hook ({(r.get('features') or {}).get('hook_type')}): {(r.get('features') or {}).get('hook')}"
         for r in rows
     )
-    return llm.complete_json(PLAYBOOK_PROMPT.format(niche=config.get("channel.niche"), table=table), temperature=0.3)
+    arm_text = "\n".join(f"- {d}: " + ", ".join(f"{k} {v['mean']:.2f} (n={v['n']}, avg views {v['avg_views']})"
+                                              for k, v in sorted(a.items(), key=lambda kv: -kv[1]["mean"]))
+                         for d, a in (arms or {}).items() if a) or "none yet"
+    return llm.complete_json(PLAYBOOK_PROMPT.format(niche=config.get("channel.niche"), table=table, arms=arm_text),
+                             temperature=0.3)
+
+
+def report(playbook: dict[str, Any], rows: list[dict[str, Any]]) -> str:
+    """Short Telegram summary of what the loop learned today."""
+    lines = [f"Learning update: {len(rows)} videos analysed (goal: views)."]
+    for dim in ("category", "length", "voice", "hook_type", "language"):
+        arms = {k: v for k, v in (playbook.get("arms", {}).get(dim) or {}).items() if v["n"] >= 2}
+        if len(arms) >= 2:
+            best, worst = max(arms, key=lambda k: arms[k]["mean"]), min(arms, key=lambda k: arms[k]["mean"])
+            lines.append(f"{dim}: best {best} (avg {arms[best]['avg_views']:.0f} views), "
+                         f"worst {worst} ({arms[worst]['avg_views']:.0f})")
+    recent = sorted(rows, key=lambda r: r.get("age_days", 99))[:8]
+    if recent:
+        top = max(recent, key=lambda r: r.get("views_3d") or r.get("views") or 0)
+        lines.append(f"Best recent: {top.get('title')} ({top.get('views_3d') or top.get('views')} views in 3 days)")
+    g = playbook.get("guidance") or {}
+    if g.get("summary"):
+        lines.append(f"Takeaway: {g['summary']}")
+    return "\n".join(lines)
 
 
 def learned_recently(config: Config, now: datetime | None = None) -> str | None:
@@ -293,18 +395,30 @@ def run_learning(config: Config, llm_factory: Any = None, force: bool = False) -
     log.info("learn: %d public videos with data, %d not public yet", len(rows), private)
 
     score_videos(rows)
+    llm = llm_factory() if llm_factory else None
+    tag_categories(rows, llm, data_path(config, "categories.json"))
     atomic_write_json(data_path(config, "performance.json"),
                       {"updated": now.isoformat(timespec="seconds"), "videos": rows})
 
     playbook = load_playbook(config)
-    playbook["arms"] = {"hook_type": arm_stats(rows, "hook_type")}
+    playbook["arms"] = {d: arm_stats(rows, d) for d in DIMENSIONS}
     playbook["updated"] = now.isoformat(timespec="seconds")
     playbook["videos_analysed"] = len(rows)
-    if len(rows) >= int(config.get("learning.min_videos", 6)) and llm_factory:
-        playbook["guidance"] = write_playbook(config, rows, llm_factory())
+    for d, arms in playbook["arms"].items():
+        log.info("learn: %-9s %s", d, ", ".join(f"{k}={v['mean']:.2f}/{v['avg_views']:.0f}v (n{v['n']})"
+                                                for k, v in sorted(arms.items(), key=lambda kv: -kv[1]["mean"])))
+    if len(rows) >= int(config.get("learning.min_videos", 6)) and llm:
+        playbook["guidance"] = write_playbook(config, rows, llm, playbook["arms"])
         log.info("learn: playbook updated (%s confidence): %s", playbook["guidance"].get("confidence"),
                  playbook["guidance"].get("summary"))
     else:
         log.info("learn: need %s+ public videos for a playbook (have %d)", config.get("learning.min_videos", 6), len(rows))
     atomic_write_json(data_path(config, "playbook.json"), playbook)
+    if rows and config.get("learning.telegram_report", True):
+        from pipeline import notify
+
+        try:
+            notify.send_report(report(playbook, rows))
+        except Exception:
+            log.exception("learn: Telegram report failed")
     return playbook

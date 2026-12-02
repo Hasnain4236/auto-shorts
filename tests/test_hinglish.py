@@ -4,7 +4,6 @@ import json
 from pipeline import hinglish, script
 from pipeline.config import load_config
 from pipeline.llm import LLM, FakeProvider
-from pipeline.tts import pick_voice
 
 
 def test_rule_spelling_is_readable_hinglish():
@@ -36,11 +35,3 @@ def test_validation_wants_hindi_speech_and_roman_screen_text():
     assert "Devanagari" in script._hinglish_issues(english_speech)[0]
     devanagari_title = dict(good, title="फोन झूठ क्यों बोलता है")
     assert "title must be Roman" in script._hinglish_issues(devanagari_title)[0]
-
-
-def test_voices_alternate_but_stay_fixed_per_run():
-    voices = ["hi-IN-MadhurNeural", "hi-IN-SwaraNeural"]
-    picked = {pick_voice(voices, f"2026-12-0{d}_topic") for d in range(1, 10)}
-    assert picked == set(voices)
-    assert pick_voice(voices, "run-x") == pick_voice(voices, "run-x")
-    assert pick_voice("en-IN-NeerjaNeural", "run-x") == "en-IN-NeerjaNeural"

@@ -201,6 +201,8 @@ def run(ctx: StageContext) -> list[Path]:
             "voice": read_json(ctx.path("timing.json")).get("voice"),
             "music": (read_json(ctx.path("compose.json")) if ctx.path("compose.json").exists() else {}).get("music"),
             "experiment": ctx.state.data.get("experiment"),
+            "category": (read_json(ctx.path("topics.json")).get("selected") or {}).get("category"),
+            "language": "hinglish" if hinglish.is_hinglish(ctx.config) else ctx.config.get("channel.language", "en"),
         },
     })
     atomic_write_json(out, {"uploads": uploads})
