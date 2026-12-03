@@ -1147,5 +1147,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-03T10:55:45+00:00",
+    "topic": "How do streaming platforms mathematically calculate your music taste profile to find your 'Audio Twin'?",
+    "title": "Spotify Audio Twin Kaise Milta Hai",
+    "run_id": "2026-12-03_how-do-streaming-platforms-mathematically-calculat",
+    "youtube_id": "6hytbQUyNjo",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तेरा म्यूज़िक टेस्ट किसी स्ट्रेंजर से मैच हो सकता है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 93,
+      "duration_s": 36.2,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
