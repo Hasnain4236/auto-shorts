@@ -1247,5 +1247,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-03T18:37:58+00:00",
+    "topic": "Why does a hard corn kernel completely invert and turn inside out with a loud pop when you heat it up?",
+    "title": "Popcorn Phatkar 50x Bada Kyun Hota Hai?",
+    "run_id": "2026-12-03_why-does-a-hard-corn-kernel-completely-invert-and",
+    "youtube_id": "1Bc6WN3Lr6w",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारे हाथ में एक छुपा pressure bomb है",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 93,
+      "duration_s": 33.34,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
