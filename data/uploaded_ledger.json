@@ -1122,5 +1122,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-03T08:49:21+00:00",
+    "topic": "How do super overs break cricket ties mathematically?",
+    "title": "Super Over Tie Breaker Kaise Kaam Karta Hai",
+    "run_id": "2026-12-03_how-do-super-overs-break-cricket-ties-mathematical",
+    "youtube_id": "ppPGA-yOci0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "टाई होने पर मैच हार सकते हो?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 96,
+      "duration_s": 34.85,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
