@@ -1222,5 +1222,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-03T17:04:26+00:00",
+    "topic": "How do sports leagues use algorithms for player auctions?",
+    "title": "IPL Auction: Why Age and Nationality Change Player Price",
+    "run_id": "2026-12-03_how-do-sports-leagues-use-algorithms-for-player-au",
+    "youtube_id": "7uaQNkFc6fw",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक साल की उम्र आपकी कीमत बड़ी बदल देती है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 95,
+      "duration_s": 35.44,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
