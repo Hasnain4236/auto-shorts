@@ -8,12 +8,12 @@
       },
       "counterintuitive": {
         "n": 14,
-        "mean": 0.407,
-        "avg_views": 24.1
+        "mean": 0.409,
+        "avg_views": 24.2
       },
       "question": {
         "n": 24,
-        "mean": 0.526,
+        "mean": 0.525,
         "avg_views": 63.8
       }
     },
@@ -39,12 +39,12 @@
       },
       "ai_software": {
         "n": 6,
-        "mean": 0.468,
-        "avg_views": 22.7
+        "mean": 0.476,
+        "avg_views": 22.8
       },
       "games": {
         "n": 12,
-        "mean": 0.346,
+        "mean": 0.342,
         "avg_views": 17.8
       },
       "earth_weather": {
@@ -91,35 +91,33 @@
       }
     }
   },
-  "updated": "2026-12-02T16:24:12+00:00",
+  "updated": "2026-12-03T12:56:09+00:00",
   "videos_analysed": 47,
   "guidance": {
-    "summary": "With under 50 videos tested, performance heavily favors specific high-action niches like sports and food chemistry over gaming and technical software. Simple question and stakes-based hooks consistently outperform counterintuitive framings in driving initial views.",
+    "summary": "Channel performance heavily favors broad, highly relatable physical phenomena (sports, food chemistry) over niche gaming mechanics or complex software. The dataset is small (47 videos), so observed patterns should be tested cautiously.",
     "do": [
-      "Focus topic selection on sports physics and food chemistry where visual curiosity is highest",
-      "Use direct questions or high-stakes scenarios for the opening hook",
-      "Keep video durations strictly under 47 seconds to maintain higher average view percentages",
-      "Target everyday physical phenomena that viewers can easily picture in real life"
+      "Focus topics on physical, real-world sports and everyday items with visible motion or stakes.",
+      "Use question-based or stakes-based hooks that drive early viewer retention past the 5% mark.",
+      "Keep video runtimes tightly bound between 45 and 50 seconds to maximize average view percentage.",
+      "Ensure the biggest viewer drop-off point happens after the 15% mark by tightening the early explanation."
     ],
     "avoid": [
-      "Stop producing heavy gaming engine or AI software deep-dives which score significantly lower",
-      "Avoid counterintuitive hook formulations since they yield the lowest average views",
-      "Do not let video run past the 52-second mark where viewer drop-off spikes drastically"
+      "Avoid deep-dive technical game engine mechanics and internal code architecture topics, which show severe underperformance.",
+      "Avoid counterintuitive hook types, which averaged the lowest score (0.41) compared to question and stakes hooks.",
+      "Avoid letting the hook hold drop below 1.0; ensure the opening line instantly establishes curiosity or tension."
     ],
     "hook_guidance": [
-      "Prioritize question and stakes hooks which average over double the views of counterintuitive angles",
-      "Deliver the hook within the first 3 to 5 seconds to preserve hook hold above 1.0",
-      "Frame the opening around an immediate everyday problem or curiosity gap"
+      "Prioritize question-based and stakes-based hooks, as they achieved significantly higher average scores and views than counterintuitive hooks.",
+      "Keep hooks concise and framed around a surprising physical action or universal experience."
     ],
     "pacing_guidance": [
-      "Aim for runtimes around 45 to 47 seconds to boost completion rates and average view percentages",
-      "Cut early fluff to prevent the major drop-off points occurring before the 15% mark"
+      "Keep durations under 50 seconds, as top-performing videos cluster heavily around the 45-52 second mark.",
+      "Front-load the core visual or mechanism immediately to prevent early viewer drop-off before 15%."
     ],
     "topic_guidance": [
-      "Double down on sports mechanics like soccer and tennis physics, which dominate top view counts",
-      "Explore food chemistry and everyday objects as they show high engagement efficiency",
-      "Deprioritize human body and gaming topics until baseline performance improves"
+      "Double down on sports physics and food chemistry; categories like sports (avg views 259) and food chemistry (avg views 82.5) vastly outperform others.",
+      "Steer clear of human body topics, abstract software backend features, and specific video game programming mechanics."
     ],
-    "confidence": "medium"
+    "confidence": "low"
   }
 }

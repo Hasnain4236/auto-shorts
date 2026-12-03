@@ -1172,5 +1172,30 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-03T13:08:09+00:00",
+    "topic": "What chemical chain reaction happens when you cut an onion that triggers your tear glands?",
+    "title": "Pyaz Katne Par Kyun Aate Hain Aansu?",
+    "run_id": "2026-12-03_what-chemical-chain-reaction-happens-when-you-cut",
+    "youtube_id": "L2zSza8cUZ0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारे आँसू प्याज से निकले केमिकल की प्रतिक्रिया हैं",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 105,
+      "duration_s": 39.43,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
