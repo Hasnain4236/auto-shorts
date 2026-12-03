@@ -1097,5 +1097,30 @@
         "hook_type": "stakes"
       }
     }
+  },
+  {
+    "ts": "2026-12-03T01:13:33+00:00",
+    "topic": "How do stadium floodlights mimic natural daylight using physics?",
+    "title": "Stadium Floodlights Kaise Daylight Copy Karte Hain?",
+    "run_id": "2026-12-03_how-do-stadium-floodlights-mimic-natural-daylight",
+    "youtube_id": "qJ4204AbWpw",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "स्टेडियम की लाइट्स रात में दोपहर जैसी लगती हैं।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 98,
+      "duration_s": 37.43,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
