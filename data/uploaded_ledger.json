@@ -1197,5 +1197,30 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-03T15:43:11+00:00",
+    "topic": "How do cricket bats generate more kinetic energy than tennis rackets?",
+    "title": "Tennis Racket Se Six Kyun Nahi Lagta?",
+    "run_id": "2026-12-03_how-do-cricket-bats-generate-more-kinetic-energy-t",
+    "youtube_id": "BTqfRxA6D30",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Tennis racket strings कैसे काम करते?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 93,
+      "duration_s": 37.93,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
