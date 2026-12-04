@@ -1322,5 +1322,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-04T21:16:58+00:00",
+    "topic": "How do giant cruise ships stay upright in rough seas using stabilizers?",
+    "title": "Cruise Ship Lehar Mein Kyun Nahi Palat Ta?",
+    "run_id": "2026-12-04_how-do-giant-cruise-ships-stay-upright-in-rough-se",
+    "youtube_id": "P5-j-0bVy34",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "फिन्स लहरों में जहाज़ को स्थिर रखते हैं।",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 97,
+      "duration_s": 37.03,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
