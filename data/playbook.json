@@ -8,12 +8,12 @@
       },
       "counterintuitive": {
         "n": 14,
-        "mean": 0.409,
-        "avg_views": 24.2
+        "mean": 0.407,
+        "avg_views": 24.1
       },
       "question": {
         "n": 24,
-        "mean": 0.525,
+        "mean": 0.526,
         "avg_views": 63.8
       }
     },
@@ -39,12 +39,12 @@
       },
       "ai_software": {
         "n": 6,
-        "mean": 0.476,
-        "avg_views": 22.8
+        "mean": 0.468,
+        "avg_views": 22.7
       },
       "games": {
         "n": 12,
-        "mean": 0.342,
+        "mean": 0.346,
         "avg_views": 17.8
       },
       "earth_weather": {
@@ -91,33 +91,33 @@
       }
     }
   },
-  "updated": "2026-12-03T12:56:09+00:00",
+  "updated": "2026-12-04T15:24:53+00:00",
   "videos_analysed": 47,
   "guidance": {
-    "summary": "Channel performance heavily favors broad, highly relatable physical phenomena (sports, food chemistry) over niche gaming mechanics or complex software. The dataset is small (47 videos), so observed patterns should be tested cautiously.",
+    "summary": "Videos explaining tangible real-world physical mechanics (sports motion, chemistry, real-life logistics) massively outperform abstract game-engine mechanics and backend tech topics. High-performing content leverages direct question or high-stakes hooks paired with clear visual real-world phenomena.",
     "do": [
-      "Focus topics on physical, real-world sports and everyday items with visible motion or stakes.",
-      "Use question-based or stakes-based hooks that drive early viewer retention past the 5% mark.",
-      "Keep video runtimes tightly bound between 45 and 50 seconds to maximize average view percentage.",
-      "Ensure the biggest viewer drop-off point happens after the 15% mark by tightening the early explanation."
+      "Focus scripts on visible, real-world physical phenomena like ball trajectory, material bending, or everyday physical reactions.",
+      "Structure scripts around a clear, intuitive mystery (e.g., 'Why does X curve/bend/avoid crashing?') answered immediately through simple mechanics.",
+      "Use direct question or high-stakes hooks that target widespread curiosities rather than obscure tech specs.",
+      "Keep script intro setup ultra-brief so the main drop-off doesn't occur in the first 10% of the video."
     ],
     "avoid": [
-      "Avoid deep-dive technical game engine mechanics and internal code architecture topics, which show severe underperformance.",
-      "Avoid counterintuitive hook types, which averaged the lowest score (0.41) compared to question and stakes hooks.",
-      "Avoid letting the hook hold drop below 1.0; ensure the opening line instantly establishes curiosity or tension."
+      "Avoid deep-dive game development topics (e.g., world rendering, pre-load optimization, crash physics), which consistently underperform (avg 17.8 views).",
+      "Stop using overly abstract counterintuitive hooks that fail to clearly communicate the topic's immediate relevance.",
+      "Avoid technical hardware/software specs like server CPU chiplet packaging or raw database/AI algorithms without a relatable real-world outcome."
     ],
     "hook_guidance": [
-      "Prioritize question-based and stakes-based hooks, as they achieved significantly higher average scores and views than counterintuitive hooks.",
-      "Keep hooks concise and framed around a surprising physical action or universal experience."
+      "Prioritize direct 'Why' or 'How' question hooks, which generate the highest average views (63.8 avg views).",
+      "Ensure the first 5 seconds immediately establish the physical phenomenon being explained to maximize initial hold above 1.0."
     ],
     "pacing_guidance": [
-      "Keep durations under 50 seconds, as top-performing videos cluster heavily around the 45-52 second mark.",
-      "Front-load the core visual or mechanism immediately to prevent early viewer drop-off before 15%."
+      "Deliver the primary visual payoff within the first 10-15 seconds to prevent early drops (which frequently trigger between 3% and 15% mark on low-performing Shorts)."
     ],
     "topic_guidance": [
-      "Double down on sports physics and food chemistry; categories like sports (avg views 259) and food chemistry (avg views 82.5) vastly outperform others.",
-      "Steer clear of human body topics, abstract software backend features, and specific video game programming mechanics."
+      "Double down on sports physics (soccer curve, tennis topspin, cricket swing) and physical chemistry/materials (gold alloys, fireworks).",
+      "Cover real-world human systems and infrastructure (air traffic control, train seating algorithms).",
+      "Pivoting away from behind-the-scenes game engine mechanics and generic AI data processing topics."
     ],
-    "confidence": "low"
+    "confidence": "high"
   }
 }

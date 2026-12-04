@@ -1297,5 +1297,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-04T15:45:28+00:00",
+    "topic": "Why does artificial turf get much hotter than real grass fields?",
+    "title": "Nakli Ghass Itna Garam Kyun?",
+    "run_id": "2026-12-04_why-does-artificial-turf-get-much-hotter-than-real",
+    "youtube_id": "AgDXR6KS7TY",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "नकली घास पैर क्यूँ इतना जलाता है?",
+      "hook_type": "question",
+      "trend_source": "google_trends",
+      "words": 103,
+      "duration_s": 38.41,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "question",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]

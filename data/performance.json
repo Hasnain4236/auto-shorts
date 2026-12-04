@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-03T12:56:09+00:00",
+  "updated": "2026-12-04T15:24:53+00:00",
   "videos": [
     {
       "video_id": "dwui52-Bc1A",
-      "age_days": 24,
+      "age_days": 26,
       "topic": "How do firecrackers produce bright colors and loud sound when lit?",
       "title": "How Fireworks Paint the Sky and Make the Bang",
       "features": {
@@ -439,7 +439,7 @@
     },
     {
       "video_id": "5BeLvrJd-Yw",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "Why do artificial intelligence models consume enormous amounts of electric power?",
       "title": "Could AI Data Centers Dry Up Wells?",
       "features": {
@@ -470,7 +470,7 @@
     },
     {
       "video_id": "QYHa4KCSXFk",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How do video games realistically simulate car crashes and physics?",
       "title": "Your Game Car Has Invisible Bones",
       "features": {
@@ -501,7 +501,7 @@
     },
     {
       "video_id": "qMSyWWvmUr4",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How do western disturbances trigger sudden winter rain and snowfall in Northern India?",
       "title": "Why Winter Rain Appears Out of Nowhere in North India",
       "features": {
@@ -937,7 +937,7 @@
     },
     {
       "video_id": "ME8luHOBffM",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How do console upgrades like PS5 Pro boost gaming performance?",
       "title": "How PS5 Pro uses AI to boost game performance",
       "features": {
@@ -1373,7 +1373,7 @@
     },
     {
       "video_id": "d5VUTY6jOIc",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "Why does heavy topspin cause a tennis ball to dip rapidly?",
       "title": "Why Heavy Topspin Makes a Tennis Ball Plummet",
       "features": {
@@ -1809,7 +1809,7 @@
     },
     {
       "video_id": "xjM6fPqGsXE",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How does Tesla's Cybertruck achieve its unique exoskeleton design?",
       "title": "How Cybertruck’s Steel Skin Becomes an Exoskeleton",
       "features": {
@@ -1840,7 +1840,7 @@
     },
     {
       "video_id": "qgLX8F_Bmz0",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How do games simulate massive physics interactions simultaneously?",
       "title": "How Games Fake Massive Crashes Without Lag",
       "features": {
@@ -1867,11 +1867,11 @@
       "engagedViews": 0,
       "views_3d": 1,
       "retention": [],
-      "score": 0.048
+      "score": 0.064
     },
     {
       "video_id": "imUguEcHgHA",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How do game mods change game mechanics and assets?",
       "title": "How One Mod Turns a Block Into a Gun",
       "features": {
@@ -1902,7 +1902,7 @@
     },
     {
       "video_id": "S0SJM1RWXNA",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "Why does the setting sun appear deep red and enlarged near horizon?",
       "title": "Why the sunset looks huge and red",
       "features": {
@@ -1933,7 +1933,7 @@
     },
     {
       "video_id": "ModCG3HQ41Y",
-      "age_days": 22,
+      "age_days": 24,
       "topic": "Why does a lit oil lamp flame always point upward regardless of tilt?",
       "title": "Why a Tilted Lamp Flame Always Points Up",
       "features": {
@@ -2369,7 +2369,7 @@
     },
     {
       "video_id": "Y9qovqaYmBo",
-      "age_days": 22,
+      "age_days": 24,
       "topic": "How do modern sedans achieve such high fuel efficiency?",
       "title": "How Modern Sedans Sip Fuel: Hidden Tricks",
       "features": {
@@ -2400,7 +2400,7 @@
     },
     {
       "video_id": "PyXbiJ_QzBU",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do wearable devices monitor brain health and activity?",
       "title": "Why Your Brain Headset Can't Read Memories",
       "features": {
@@ -2431,7 +2431,7 @@
     },
     {
       "video_id": "4sVWz4fWwoA",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How does haptic feedback make video games feel more real?",
       "title": "How Controllers Make You Feel Every Crash",
       "features": {
@@ -2462,7 +2462,7 @@
     },
     {
       "video_id": "CuX6_Jp-m-w",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How does AI analyze vast data for open-source intelligence?",
       "title": "How AI Reads Millions of Posts and Misses the Truth",
       "features": {
@@ -2487,13 +2487,13 @@
       "comments": 0,
       "subscribersGained": 0,
       "engagedViews": 0,
-      "views_3d": null,
+      "views_3d": 0,
       "retention": [],
-      "score": 0.083
+      "score": 0.034
     },
     {
       "video_id": "lqNVFbyIrB4",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do game pre-loads work and why are they so big?",
       "title": "Why Game Pre-Loads Take Up So Much Space",
       "features": {
@@ -2524,7 +2524,7 @@
     },
     {
       "video_id": "CdaX0BvbvuY",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "Why is pure 24-karat gold too soft for jewelry, requiring metal alloying?",
       "title": "Why Pure Gold Bends Like a Paperclip",
       "features": {
@@ -2540,7 +2540,7 @@
         },
         "category": "food_chemistry"
       },
-      "views": 97,
+      "views": 98,
       "estimatedMinutesWatched": 9,
       "averageViewDuration": 25,
       "averageViewPercentage": 55.19,
@@ -2960,7 +2960,7 @@
     },
     {
       "video_id": "8NOetqGZEc4",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do AI video generators synthesize realistic human motion from text prompts?",
       "title": "How AI Turns Text Into Realistic Human Motion",
       "features": {
@@ -2991,7 +2991,7 @@
     },
     {
       "video_id": "6DTANoIkGQM",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "Why does the human brain constantly notice repeating numbers like 11:11?",
       "title": "Why Your Brain Keeps Spotting 11:11",
       "features": {
@@ -3022,7 +3022,7 @@
     },
     {
       "video_id": "B_fewtmL4rU",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do open-world games like GTA create such vast, seamless maps?",
       "title": "How open worlds load seamlessly",
       "features": {
@@ -3049,11 +3049,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.051
+      "score": 0.067
     },
     {
       "video_id": "_WCTT-PjFKs",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "Why does AI-generated video sometimes look 'sloppy' or 'uncanny'?",
       "title": "The Real Reason AI Faces Creep You Out",
       "features": {
@@ -3084,7 +3084,7 @@
     },
     {
       "video_id": "rPG-I_MErjw",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do meteorologists predict heavy rain and floods accurately?",
       "title": "How radar and supercomputers predict heavy rain",
       "features": {
@@ -3115,7 +3115,7 @@
     },
     {
       "video_id": "J1yRRzCoimY",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do racing games mathematically calculate tire grip and drifting physics?",
       "title": "How Games Mathematically Calculate Tire Grip and Drifting",
       "features": {
@@ -3146,7 +3146,7 @@
     },
     {
       "video_id": "4BPmOU7qQKo",
-      "age_days": 20,
+      "age_days": 22,
       "topic": "How do warm ocean waters trigger spinning cyclone storms in Bay of Bengal?",
       "title": "How Warm Bay of Bengal Water Fuels Cyclones",
       "features": {
@@ -3582,7 +3582,7 @@
     },
     {
       "video_id": "3d2oftbaMXg",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do server CPUs package dozens of smaller chiplets into one processor?",
       "title": "How server CPUs pack multiple chiplets into one",
       "features": {
@@ -3613,7 +3613,7 @@
     },
     {
       "video_id": "Rp7gnYoBkCE",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How does the Magnus effect cause a kicked soccer ball to curve in mid-air?",
       "title": "Why a Spinning Soccer Ball Curves in Mid‑Air",
       "features": {
@@ -3629,7 +3629,7 @@
         },
         "category": "sports"
       },
-      "views": 1055,
+      "views": 1056,
       "estimatedMinutesWatched": 166,
       "averageViewDuration": 15,
       "averageViewPercentage": 28.37,
@@ -4049,7 +4049,7 @@
     },
     {
       "video_id": "OZojJgWbxKY",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do \"agentic workflows\" make new AI models like Gemini 4 faster?",
       "title": "Why Your New AI Feels Twice as Fast",
       "features": {
@@ -4080,7 +4080,7 @@
     },
     {
       "video_id": "prcItmRs6lg",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do GTA games simulate realistic city traffic and NPC behavior?",
       "title": "How GTA fakes realistic traffic without true AI",
       "features": {
@@ -4111,7 +4111,7 @@
     },
     {
       "video_id": "e-OG6Bk75rw",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do game engines render massive open worlds so fast?",
       "title": "How Games Render Massive Worlds So Fast",
       "features": {
@@ -4142,7 +4142,7 @@
     },
     {
       "video_id": "ri_pcy2pH3Y",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How does Minecraft generate infinite, unique worlds?",
       "title": "How a Tiny Seed Creates Virtually Unlimited Minecraft Worlds",
       "features": {
@@ -4578,7 +4578,7 @@
     },
     {
       "video_id": "x20B2JIGp5Y",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How does Indian Railways' algorithm calculate real-time waitlist seat confirmations?",
       "title": "Why Two Strangers Share One Train Berth",
       "features": {
@@ -4594,7 +4594,7 @@
         },
         "category": "ai_software"
       },
-      "views": 80,
+      "views": 81,
       "estimatedMinutesWatched": 10,
       "averageViewDuration": 18,
       "averageViewPercentage": 36.62,
@@ -5014,7 +5014,7 @@
     },
     {
       "video_id": "G7cWq3Hrnys",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How does ball seam orientation and surface turbulence create swing in cricket?",
       "title": "Why a Cricket Ball Swings Mid‑Air",
       "features": {
@@ -5434,7 +5434,7 @@
     },
     {
       "video_id": "GEMv-T-LTe0",
-      "age_days": 19,
+      "age_days": 21,
       "topic": "How do OS updates change how your phone hardware works?",
       "title": "How an OS Update Improves Your Phone's Performance",
       "features": {
@@ -5465,7 +5465,7 @@
     },
     {
       "video_id": "1AdlVaMFCiY",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How do polar vortex and El Niño affect global winter weather?",
       "title": "Why This Winter Feels So Extreme",
       "features": {
@@ -5496,7 +5496,7 @@
     },
     {
       "video_id": "-s-XN0h0Q0U",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How do smartphone cameras capture such detailed photos?",
       "title": "How Your Phone Captures Impressive Photo Detail",
       "features": {
@@ -5527,7 +5527,7 @@
     },
     {
       "video_id": "UjUoqQxemjc",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "Why do apps sometimes fail on new streaming devices?",
       "title": "Why new streaming devices can break apps",
       "features": {
@@ -5558,7 +5558,7 @@
     },
     {
       "video_id": "PrX4bd4dOkI",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How do game updates add new features without breaking old ones?",
       "title": "How Game Updates Add Features Without Breaking Old Saves",
       "features": {
@@ -5585,11 +5585,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.107
+      "score": 0.123
     },
     {
       "video_id": "d-RdxMhUcj4",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How does air traffic control prevent mid-air collisions?",
       "title": "Why Planes Rarely Crash Into Each Other",
       "features": {
@@ -6025,7 +6025,7 @@
     },
     {
       "video_id": "ugkxzCwGTac",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How do VR headsets trick your brain into feeling real motion sickness?",
       "title": "Why VR Headsets Make You Feel Sick",
       "features": {
@@ -6056,7 +6056,7 @@
     },
     {
       "video_id": "st7191pVH7A",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How does E20 ethanol-blended petrol affect internal combustion engine performance?",
       "title": "E20 petrol: why some engines struggle and others win",
       "features": {
@@ -6087,7 +6087,7 @@
     },
     {
       "video_id": "U31mJH26law",
-      "age_days": 18,
+      "age_days": 20,
       "topic": "Why do butterfly wings show brilliant shiny colors without containing actual dye?",
       "title": "How Butterfly Wings Shine Blue Without Any Dye",
       "features": {
@@ -6118,7 +6118,7 @@
     },
     {
       "video_id": "pxTjwlKji6c",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "Why do fast spinning car wheels appear to turn backwards in videos and games?",
       "title": "Why Spinning Wheels Look Backwards on Screen",
       "features": {
@@ -6149,7 +6149,7 @@
     },
     {
       "video_id": "6A0EBGSxHQc",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "How do elite sprinters store and release elastic energy in their Achilles tendon?",
       "title": "How Sprinters Use Their Achilles Like a Spring",
       "features": {
@@ -6180,7 +6180,7 @@
     },
     {
       "video_id": "Epg0JImGzvI",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "How does vapor chamber cooling dissipate extreme heat in modern gaming GPUs?",
       "title": "Why a fan can hurt your GPU cooling",
       "features": {
@@ -6211,7 +6211,7 @@
     },
     {
       "video_id": "mnMpcb7PKfg",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "Why does a knuckleball shot in soccer wobble unpredictably in mid-air?",
       "title": "Why This Soccer Shot Dances in Mid-Air",
       "features": {
@@ -6242,7 +6242,7 @@
     },
     {
       "video_id": "P53JUVdO3mI",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "How do VR displays create immersive 3D worlds?",
       "title": "How VR Headsets Turn Phones Into 3D Worlds",
       "features": {
@@ -6273,7 +6273,7 @@
     },
     {
       "video_id": "TeJA6ELg5pA",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "Why do banana leaves instantly shed water droplets without getting wet at all?",
       "title": "Why some leaves repel water",
       "features": {
