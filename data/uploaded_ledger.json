@@ -1347,5 +1347,30 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-04T22:20:39+00:00",
+    "topic": "How can the vacuum of space be freezing cold if sunlight carries immense heat?",
+    "title": "Space Thanda Kyun Sun Garam Hai",
+    "run_id": "2026-12-04_how-can-the-vacuum-of-space-be-freezing-cold-if-su",
+    "youtube_id": "6EUF3cruMlo",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "अंतरिक्ष में बिना सूट के तुम जम जाओगे",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 93,
+      "duration_s": 34.38,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
