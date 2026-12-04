@@ -1372,5 +1372,30 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-04T23:43:55+00:00",
+    "topic": "How do cricket selectors use data metrics to spot teenage prodigies?",
+    "title": "Selectors Data Se Teen Stars Kaise Dhundhte Hain?",
+    "run_id": "2026-12-04_how-do-cricket-selectors-use-data-metrics-to-spot",
+    "youtube_id": "R0EhQ6HaIIs",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "सिलेक्टर अगला सुपरस्टार कैसे ढूंढते हैं?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 93,
+      "duration_s": 37.49,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
