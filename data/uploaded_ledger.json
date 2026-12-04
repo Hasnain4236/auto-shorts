@@ -1272,5 +1272,30 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-04T03:41:48+00:00",
+    "topic": "How do chess grandmasters calculate millions of moves ahead in seconds?",
+    "title": "Gukesh vs Sindarov: Engine Sees Millions of Moves",
+    "run_id": "2026-12-04_how-do-chess-grandmasters-calculate-millions-of-mo",
+    "youtube_id": "4Om5YYL2Esk",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "कैसे चेस इंजन लाखों चालें देखता है?",
+      "hook_type": "question",
+      "trend_source": "youtube",
+      "words": 93,
+      "duration_s": 37.09,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "question",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
