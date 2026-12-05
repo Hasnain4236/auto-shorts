@@ -1397,5 +1397,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-05T11:21:05+00:00",
+    "topic": "Why does curving a soccer kick make it bend sharply around wall defenders?",
+    "title": "Free Kick Bend Kyun Hota Hai",
+    "run_id": "2026-12-05_why-does-curving-a-soccer-kick-make-it-bend-sharpl",
+    "youtube_id": "86JqyAFpMu4",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "कर्व कैसे बनता है?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 109,
+      "duration_s": 37.04,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
