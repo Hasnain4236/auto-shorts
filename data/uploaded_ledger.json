@@ -1497,5 +1497,30 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-05T23:05:46+00:00",
+    "topic": "What invisible electromagnetic waves vibrate water molecules to cook your food from within?",
+    "title": "Microwave Thanda Center Kyun Chhod Deta Hai?",
+    "run_id": "2026-12-05_what-invisible-electromagnetic-waves-vibrate-water",
+    "youtube_id": "kUltqamPVos",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ठंडा सेंटर बिगाड़ देता है तुम्हारा मिडनाइट स्नैक।",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 103,
+      "duration_s": 38.39,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
