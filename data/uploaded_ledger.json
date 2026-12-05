@@ -1447,5 +1447,30 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-05T16:11:39+00:00",
+    "topic": "How do underwater earthquakes generate massive tsunami waves across deep oceans?",
+    "title": "Tsunami Se Bachna Hai? Ye Mechanism Jaan Lo",
+    "run_id": "2026-12-05_how-do-underwater-earthquakes-generate-massive-tsu",
+    "youtube_id": "-iB1ATOcMz4",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "सुनामी से बचना है? ये मेकैनिज़म समझो",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 109,
+      "duration_s": 39.52,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
