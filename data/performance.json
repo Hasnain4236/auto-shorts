@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-04T15:24:53+00:00",
+  "updated": "2026-12-05T13:46:24+00:00",
   "videos": [
     {
       "video_id": "dwui52-Bc1A",
-      "age_days": 26,
+      "age_days": 27,
       "topic": "How do firecrackers produce bright colors and loud sound when lit?",
       "title": "How Fireworks Paint the Sky and Make the Bang",
       "features": {
@@ -435,11 +435,11 @@
           0.2667
         ]
       ],
-      "score": 0.779
+      "score": 0.716
     },
     {
       "video_id": "5BeLvrJd-Yw",
-      "age_days": 25,
+      "age_days": 26,
       "topic": "Why do artificial intelligence models consume enormous amounts of electric power?",
       "title": "Could AI Data Centers Dry Up Wells?",
       "features": {
@@ -466,11 +466,11 @@
       "engagedViews": 9,
       "views_3d": 34,
       "retention": [],
-      "score": 0.667
+      "score": 0.608
     },
     {
       "video_id": "QYHa4KCSXFk",
-      "age_days": 25,
+      "age_days": 26,
       "topic": "How do video games realistically simulate car crashes and physics?",
       "title": "Your Game Car Has Invisible Bones",
       "features": {
@@ -497,11 +497,11 @@
       "engagedViews": 2,
       "views_3d": 4,
       "retention": [],
-      "score": 0.229
+      "score": 0.199
     },
     {
       "video_id": "qMSyWWvmUr4",
-      "age_days": 25,
+      "age_days": 26,
       "topic": "How do western disturbances trigger sudden winter rain and snowfall in Northern India?",
       "title": "Why Winter Rain Appears Out of Nowhere in North India",
       "features": {
@@ -933,11 +933,11 @@
           0.16670000000000001
         ]
       ],
-      "score": 0.665
+      "score": 0.603
     },
     {
       "video_id": "ME8luHOBffM",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How do console upgrades like PS5 Pro boost gaming performance?",
       "title": "How PS5 Pro uses AI to boost game performance",
       "features": {
@@ -1369,11 +1369,11 @@
           0.25
         ]
       ],
-      "score": 0.742
+      "score": 0.687
     },
     {
       "video_id": "d5VUTY6jOIc",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "Why does heavy topspin cause a tennis ball to dip rapidly?",
       "title": "Why Heavy Topspin Makes a Tennis Ball Plummet",
       "features": {
@@ -1805,11 +1805,11 @@
           0.0286
         ]
       ],
-      "score": 0.807
+      "score": 0.771
     },
     {
       "video_id": "xjM6fPqGsXE",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How does Tesla's Cybertruck achieve its unique exoskeleton design?",
       "title": "How Cybertruck’s Steel Skin Becomes an Exoskeleton",
       "features": {
@@ -1836,11 +1836,11 @@
       "engagedViews": 3,
       "views_3d": 6,
       "retention": [],
-      "score": 0.316
+      "score": 0.289
     },
     {
       "video_id": "qgLX8F_Bmz0",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How do games simulate massive physics interactions simultaneously?",
       "title": "How Games Fake Massive Crashes Without Lag",
       "features": {
@@ -1867,11 +1867,11 @@
       "engagedViews": 0,
       "views_3d": 1,
       "retention": [],
-      "score": 0.064
+      "score": 0.056
     },
     {
       "video_id": "imUguEcHgHA",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How do game mods change game mechanics and assets?",
       "title": "How One Mod Turns a Block Into a Gun",
       "features": {
@@ -1898,11 +1898,11 @@
       "engagedViews": 3,
       "views_3d": 5,
       "retention": [],
-      "score": 0.301
+      "score": 0.275
     },
     {
       "video_id": "S0SJM1RWXNA",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "Why does the setting sun appear deep red and enlarged near horizon?",
       "title": "Why the sunset looks huge and red",
       "features": {
@@ -1929,11 +1929,11 @@
       "engagedViews": 8,
       "views_3d": 21,
       "retention": [],
-      "score": 0.675
+      "score": 0.617
     },
     {
       "video_id": "ModCG3HQ41Y",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "Why does a lit oil lamp flame always point upward regardless of tilt?",
       "title": "Why a Tilted Lamp Flame Always Points Up",
       "features": {
@@ -2365,7 +2365,7 @@
           0.1
         ]
       ],
-      "score": 0.69
+      "score": 0.63
     },
     {
       "video_id": "Y9qovqaYmBo",
@@ -2396,11 +2396,11 @@
       "engagedViews": 1,
       "views_3d": 2,
       "retention": [],
-      "score": 0.148
+      "score": 0.128
     },
     {
       "video_id": "PyXbiJ_QzBU",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How do wearable devices monitor brain health and activity?",
       "title": "Why Your Brain Headset Can't Read Memories",
       "features": {
@@ -2427,11 +2427,11 @@
       "engagedViews": 2,
       "views_3d": 7,
       "retention": [],
-      "score": 0.359
+      "score": 0.325
     },
     {
       "video_id": "4sVWz4fWwoA",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How does haptic feedback make video games feel more real?",
       "title": "How Controllers Make You Feel Every Crash",
       "features": {
@@ -2458,11 +2458,11 @@
       "engagedViews": 1,
       "views_3d": 2,
       "retention": [],
-      "score": 0.146
+      "score": 0.126
     },
     {
       "video_id": "CuX6_Jp-m-w",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How does AI analyze vast data for open-source intelligence?",
       "title": "How AI Reads Millions of Posts and Misses the Truth",
       "features": {
@@ -2489,11 +2489,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.034
+      "score": 0.029
     },
     {
       "video_id": "lqNVFbyIrB4",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How do game pre-loads work and why are they so big?",
       "title": "Why Game Pre-Loads Take Up So Much Space",
       "features": {
@@ -2520,11 +2520,11 @@
       "engagedViews": 1,
       "views_3d": 4,
       "retention": [],
-      "score": 0.232
+      "score": 0.201
     },
     {
       "video_id": "CdaX0BvbvuY",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "Why is pure 24-karat gold too soft for jewelry, requiring metal alloying?",
       "title": "Why Pure Gold Bends Like a Paperclip",
       "features": {
@@ -2956,11 +2956,11 @@
           0.2
         ]
       ],
-      "score": 0.857
+      "score": 0.789
     },
     {
       "video_id": "8NOetqGZEc4",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How do AI video generators synthesize realistic human motion from text prompts?",
       "title": "How AI Turns Text Into Realistic Human Motion",
       "features": {
@@ -2987,11 +2987,11 @@
       "engagedViews": 0,
       "views_3d": 1,
       "retention": [],
-      "score": 0.109
+      "score": 0.094
     },
     {
       "video_id": "6DTANoIkGQM",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "Why does the human brain constantly notice repeating numbers like 11:11?",
       "title": "Why Your Brain Keeps Spotting 11:11",
       "features": {
@@ -3018,11 +3018,11 @@
       "engagedViews": 1,
       "views_3d": 3,
       "retention": [],
-      "score": 0.199
+      "score": 0.173
     },
     {
       "video_id": "B_fewtmL4rU",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do open-world games like GTA create such vast, seamless maps?",
       "title": "How open worlds load seamlessly",
       "features": {
@@ -3049,11 +3049,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.067
+      "score": 0.058
     },
     {
       "video_id": "_WCTT-PjFKs",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "Why does AI-generated video sometimes look 'sloppy' or 'uncanny'?",
       "title": "The Real Reason AI Faces Creep You Out",
       "features": {
@@ -3080,11 +3080,11 @@
       "engagedViews": 7,
       "views_3d": 7,
       "retention": [],
-      "score": 0.461
+      "score": 0.414
     },
     {
       "video_id": "rPG-I_MErjw",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do meteorologists predict heavy rain and floods accurately?",
       "title": "How radar and supercomputers predict heavy rain",
       "features": {
@@ -3111,11 +3111,11 @@
       "engagedViews": 6,
       "views_3d": 11,
       "retention": [],
-      "score": 0.512
+      "score": 0.458
     },
     {
       "video_id": "J1yRRzCoimY",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do racing games mathematically calculate tire grip and drifting physics?",
       "title": "How Games Mathematically Calculate Tire Grip and Drifting",
       "features": {
@@ -3142,11 +3142,11 @@
       "engagedViews": 4,
       "views_3d": 7,
       "retention": [],
-      "score": 0.439
+      "score": 0.395
     },
     {
       "video_id": "4BPmOU7qQKo",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do warm ocean waters trigger spinning cyclone storms in Bay of Bengal?",
       "title": "How Warm Bay of Bengal Water Fuels Cyclones",
       "features": {
@@ -3578,11 +3578,11 @@
           0.1
         ]
       ],
-      "score": 0.634
+      "score": 0.564
     },
     {
       "video_id": "3d2oftbaMXg",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do server CPUs package dozens of smaller chiplets into one processor?",
       "title": "How server CPUs pack multiple chiplets into one",
       "features": {
@@ -3609,11 +3609,11 @@
       "engagedViews": 0,
       "views_3d": 2,
       "retention": [],
-      "score": 0.179
+      "score": 0.156
     },
     {
       "video_id": "Rp7gnYoBkCE",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How does the Magnus effect cause a kicked soccer ball to curve in mid-air?",
       "title": "Why a Spinning Soccer Ball Curves in Mid‑Air",
       "features": {
@@ -3629,7 +3629,7 @@
         },
         "category": "sports"
       },
-      "views": 1056,
+      "views": 1057,
       "estimatedMinutesWatched": 166,
       "averageViewDuration": 15,
       "averageViewPercentage": 28.37,
@@ -4045,11 +4045,11 @@
           0.0472
         ]
       ],
-      "score": 0.938
+      "score": 0.926
     },
     {
       "video_id": "OZojJgWbxKY",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do \"agentic workflows\" make new AI models like Gemini 4 faster?",
       "title": "Why Your New AI Feels Twice as Fast",
       "features": {
@@ -4065,7 +4065,7 @@
         },
         "category": "ai_software"
       },
-      "views": 18,
+      "views": 19,
       "estimatedMinutesWatched": 4,
       "averageViewDuration": 27,
       "averageViewPercentage": 59.46,
@@ -4076,11 +4076,11 @@
       "engagedViews": 9,
       "views_3d": 18,
       "retention": [],
-      "score": 0.698
+      "score": 0.65
     },
     {
       "video_id": "prcItmRs6lg",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do GTA games simulate realistic city traffic and NPC behavior?",
       "title": "How GTA fakes realistic traffic without true AI",
       "features": {
@@ -4096,7 +4096,7 @@
         },
         "category": "games"
       },
-      "views": 7,
+      "views": 8,
       "estimatedMinutesWatched": 2,
       "averageViewDuration": 40,
       "averageViewPercentage": 78.89,
@@ -4107,11 +4107,11 @@
       "engagedViews": 3,
       "views_3d": 7,
       "retention": [],
-      "score": 0.56
+      "score": 0.517
     },
     {
       "video_id": "e-OG6Bk75rw",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do game engines render massive open worlds so fast?",
       "title": "How Games Render Massive Worlds So Fast",
       "features": {
@@ -4127,7 +4127,7 @@
         },
         "category": "games"
       },
-      "views": 7,
+      "views": 8,
       "estimatedMinutesWatched": 0,
       "averageViewDuration": 15,
       "averageViewPercentage": 27.949999999999996,
@@ -4138,11 +4138,11 @@
       "engagedViews": 2,
       "views_3d": 6,
       "retention": [],
-      "score": 0.435
+      "score": 0.392
     },
     {
       "video_id": "ri_pcy2pH3Y",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How does Minecraft generate infinite, unique worlds?",
       "title": "How a Tiny Seed Creates Virtually Unlimited Minecraft Worlds",
       "features": {
@@ -4158,427 +4158,427 @@
         },
         "category": "games"
       },
-      "views": 161,
+      "views": 163,
       "estimatedMinutesWatched": 15,
       "averageViewDuration": 11,
-      "averageViewPercentage": 19.62,
+      "averageViewPercentage": 19.37,
       "likes": 1,
       "shares": 0,
       "comments": 0,
       "subscribersGained": 0,
-      "engagedViews": 68,
+      "engagedViews": 69,
       "views_3d": 147,
-      "hook_hold": 1.0293999999999999,
-      "mid_hold": 0.0735,
-      "end_hold": 0.0294,
+      "hook_hold": 1.0145,
+      "mid_hold": 0.0725,
+      "end_hold": 0.028999999999999998,
       "biggest_drop_at": 0.11,
       "retention": [
         [
           0.01,
-          1.0441
+          1.0434999999999999
         ],
         [
           0.02,
-          1.0441
+          1.0434999999999999
         ],
         [
           0.03,
-          1.0293999999999999
+          1.0145
         ],
         [
           0.04,
-          1.0293999999999999
+          1.0145
         ],
         [
           0.05,
-          1.0293999999999999
+          1.0145
         ],
         [
           0.06,
-          1.0293999999999999
+          1.0145
         ],
         [
           0.07,
-          1.0293999999999999
+          1.0145
         ],
         [
           0.08,
-          1.0147
+          1.0
         ],
         [
           0.09,
-          0.9118
+          0.8986
         ],
         [
           0.1,
-          0.8382
+          0.8261
         ],
         [
           0.11,
-          0.6912
+          0.6812
         ],
         [
           0.12,
-          0.6618
+          0.6522
         ],
         [
           0.13,
-          0.5588000000000001
+          0.5507
         ],
         [
           0.14,
-          0.5294
+          0.5217
         ],
         [
           0.15,
-          0.4559
+          0.4493
         ],
         [
           0.16,
-          0.4265
+          0.4203
         ],
         [
           0.17,
-          0.3824
+          0.3768
         ],
         [
           0.18,
-          0.3676
+          0.36229999999999996
         ],
         [
           0.19,
-          0.27940000000000004
+          0.2754
         ],
         [
           0.2,
-          0.27940000000000004
+          0.2754
         ],
         [
           0.21,
-          0.2647
+          0.2609
         ],
         [
           0.22,
-          0.25
+          0.2464
         ],
         [
           0.23,
-          0.2353
+          0.23190000000000002
         ],
         [
           0.24,
-          0.2353
+          0.23190000000000002
         ],
         [
           0.25,
-          0.2206
+          0.21739999999999998
         ],
         [
           0.26,
-          0.1765
+          0.1739
         ],
         [
           0.27,
-          0.1765
+          0.1739
         ],
         [
           0.28,
-          0.1618
+          0.1594
         ],
         [
           0.29,
-          0.1471
+          0.1449
         ],
         [
           0.3,
-          0.1324
+          0.1304
         ],
         [
           0.31,
-          0.1324
+          0.1304
         ],
         [
           0.32,
-          0.1176
+          0.1159
         ],
         [
           0.33,
-          0.1176
+          0.1159
         ],
         [
           0.34,
-          0.1176
+          0.1159
         ],
         [
           0.35,
-          0.1176
+          0.1159
         ],
         [
           0.36,
-          0.10289999999999999
+          0.1014
         ],
         [
           0.37,
-          0.10289999999999999
+          0.1014
         ],
         [
           0.38,
-          0.10289999999999999
+          0.1014
         ],
         [
           0.39,
-          0.10289999999999999
+          0.1014
         ],
         [
           0.4,
-          0.0882
+          0.087
         ],
         [
           0.41,
-          0.0882
+          0.087
         ],
         [
           0.42,
-          0.0882
+          0.087
         ],
         [
           0.43,
-          0.0882
+          0.087
         ],
         [
           0.44,
-          0.0882
+          0.087
         ],
         [
           0.45,
-          0.0882
+          0.087
         ],
         [
           0.46,
-          0.0882
+          0.087
         ],
         [
           0.47,
-          0.0882
+          0.087
         ],
         [
           0.48,
-          0.0735
+          0.0725
         ],
         [
           0.49,
-          0.0735
+          0.0725
         ],
         [
           0.5,
-          0.0735
+          0.0725
         ],
         [
           0.51,
-          0.0735
+          0.0725
         ],
         [
           0.52,
-          0.0588
+          0.057999999999999996
         ],
         [
           0.53,
-          0.0588
+          0.057999999999999996
         ],
         [
           0.54,
-          0.0588
+          0.057999999999999996
         ],
         [
           0.55,
-          0.0588
+          0.057999999999999996
         ],
         [
           0.56,
-          0.0588
+          0.057999999999999996
         ],
         [
           0.57,
-          0.0441
+          0.0435
         ],
         [
           0.58,
-          0.0441
+          0.0435
         ],
         [
           0.59,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.6,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.61,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.62,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.63,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.64,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.65,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.66,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.67,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.68,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.69,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.7,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.71,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.72,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.73,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.74,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.75,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.76,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.77,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.78,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.79,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.8,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.81,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.82,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.83,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.84,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.85,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.86,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.87,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.88,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.89,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.9,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.91,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.92,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.93,
-          0.0294
+          0.0435
         ],
         [
           0.94,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.95,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.96,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.97,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.98,
-          0.0294
+          0.028999999999999998
         ],
         [
           0.99,
-          0.0294
+          0.0435
         ],
         [
           1.0,
-          0.0294
+          0.0435
         ]
       ],
-      "score": 0.815
+      "score": 0.761
     },
     {
       "video_id": "x20B2JIGp5Y",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How does Indian Railways' algorithm calculate real-time waitlist seat confirmations?",
       "title": "Why Two Strangers Share One Train Berth",
       "features": {
@@ -5010,11 +5010,11 @@
           0.1333
         ]
       ],
-      "score": 0.837
+      "score": 0.763
     },
     {
       "video_id": "G7cWq3Hrnys",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How does ball seam orientation and surface turbulence create swing in cricket?",
       "title": "Why a Cricket Ball Swings Mid‑Air",
       "features": {
@@ -5430,7 +5430,7 @@
           0.0588
         ]
       ],
-      "score": 0.8
+      "score": 0.725
     },
     {
       "video_id": "GEMv-T-LTe0",
@@ -5461,11 +5461,11 @@
       "engagedViews": 3,
       "views_3d": 8,
       "retention": [],
-      "score": 0.597
+      "score": 0.549
     },
     {
       "video_id": "1AdlVaMFCiY",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do polar vortex and El Niño affect global winter weather?",
       "title": "Why This Winter Feels So Extreme",
       "features": {
@@ -5492,11 +5492,11 @@
       "engagedViews": 3,
       "views_3d": 4,
       "retention": [],
-      "score": 0.351
+      "score": 0.308
     },
     {
       "video_id": "-s-XN0h0Q0U",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do smartphone cameras capture such detailed photos?",
       "title": "How Your Phone Captures Impressive Photo Detail",
       "features": {
@@ -5523,11 +5523,11 @@
       "engagedViews": 7,
       "views_3d": 30,
       "retention": [],
-      "score": 0.728
+      "score": 0.66
     },
     {
       "video_id": "UjUoqQxemjc",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "Why do apps sometimes fail on new streaming devices?",
       "title": "Why new streaming devices can break apps",
       "features": {
@@ -5543,8 +5543,8 @@
         },
         "category": "phones_gadgets"
       },
-      "views": 6,
-      "estimatedMinutesWatched": 0,
+      "views": 7,
+      "estimatedMinutesWatched": 1,
       "averageViewDuration": 19,
       "averageViewPercentage": 39.97,
       "likes": 0,
@@ -5554,11 +5554,11 @@
       "engagedViews": 3,
       "views_3d": 4,
       "retention": [],
-      "score": 0.385
+      "score": 0.342
     },
     {
       "video_id": "PrX4bd4dOkI",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do game updates add new features without breaking old ones?",
       "title": "How Game Updates Add Features Without Breaking Old Saves",
       "features": {
@@ -5574,7 +5574,7 @@
         },
         "category": "games"
       },
-      "views": 1,
+      "views": 2,
       "estimatedMinutesWatched": 0,
       "averageViewDuration": 0,
       "averageViewPercentage": 0,
@@ -5585,11 +5585,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.123
+      "score": 0.107
     },
     {
       "video_id": "d-RdxMhUcj4",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How does air traffic control prevent mid-air collisions?",
       "title": "Why Planes Rarely Crash Into Each Other",
       "features": {
@@ -5605,7 +5605,7 @@
         },
         "category": "vehicles_machines"
       },
-      "views": 178,
+      "views": 179,
       "estimatedMinutesWatched": 12,
       "averageViewDuration": 10,
       "averageViewPercentage": 19.46,
@@ -6021,11 +6021,11 @@
           0.0377
         ]
       ],
-      "score": 0.846
+      "score": 0.808
     },
     {
       "video_id": "ugkxzCwGTac",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do VR headsets trick your brain into feeling real motion sickness?",
       "title": "Why VR Headsets Make You Feel Sick",
       "features": {
@@ -6052,11 +6052,11 @@
       "engagedViews": 4,
       "views_3d": 4,
       "retention": [],
-      "score": 0.365
+      "score": 0.317
     },
     {
       "video_id": "st7191pVH7A",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How does E20 ethanol-blended petrol affect internal combustion engine performance?",
       "title": "E20 petrol: why some engines struggle and others win",
       "features": {
@@ -6083,7 +6083,7 @@
       "engagedViews": 7,
       "views_3d": 20,
       "retention": [],
-      "score": 0.71
+      "score": 0.642
     },
     {
       "video_id": "U31mJH26law",
@@ -6114,11 +6114,11 @@
       "engagedViews": 3,
       "views_3d": 4,
       "retention": [],
-      "score": 0.376
+      "score": 0.326
     },
     {
       "video_id": "pxTjwlKji6c",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "Why do fast spinning car wheels appear to turn backwards in videos and games?",
       "title": "Why Spinning Wheels Look Backwards on Screen",
       "features": {
@@ -6145,11 +6145,11 @@
       "engagedViews": 5,
       "views_3d": 15,
       "retention": [],
-      "score": 0.62
+      "score": 0.56
     },
     {
       "video_id": "6A0EBGSxHQc",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How do elite sprinters store and release elastic energy in their Achilles tendon?",
       "title": "How Sprinters Use Their Achilles Like a Spring",
       "features": {
@@ -6176,11 +6176,11 @@
       "engagedViews": 1,
       "views_3d": 5,
       "retention": [],
-      "score": 0.498
+      "score": 0.466
     },
     {
       "video_id": "Epg0JImGzvI",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How does vapor chamber cooling dissipate extreme heat in modern gaming GPUs?",
       "title": "Why a fan can hurt your GPU cooling",
       "features": {
@@ -6207,11 +6207,11 @@
       "engagedViews": 2,
       "views_3d": 7,
       "retention": [],
-      "score": 0.497
+      "score": 0.445
     },
     {
       "video_id": "mnMpcb7PKfg",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "Why does a knuckleball shot in soccer wobble unpredictably in mid-air?",
       "title": "Why This Soccer Shot Dances in Mid-Air",
       "features": {
@@ -6238,11 +6238,11 @@
       "engagedViews": 4,
       "views_3d": 18,
       "retention": [],
-      "score": 0.633
+      "score": 0.563
     },
     {
       "video_id": "P53JUVdO3mI",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How do VR displays create immersive 3D worlds?",
       "title": "How VR Headsets Turn Phones Into 3D Worlds",
       "features": {
@@ -6269,11 +6269,11 @@
       "engagedViews": 8,
       "views_3d": 17,
       "retention": [],
-      "score": 0.615
+      "score": 0.548
     },
     {
       "video_id": "TeJA6ELg5pA",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "Why do banana leaves instantly shed water droplets without getting wet at all?",
       "title": "Why some leaves repel water",
       "features": {
@@ -6289,7 +6289,7 @@
         },
         "category": "animals_nature"
       },
-      "views": 24,
+      "views": 25,
       "estimatedMinutesWatched": 2,
       "averageViewDuration": 18,
       "averageViewPercentage": 37.63,
@@ -6300,7 +6300,2654 @@
       "engagedViews": 7,
       "views_3d": 22,
       "retention": [],
-      "score": 0.764
+      "score": 0.686
+    },
+    {
+      "video_id": "LeVNvSmRstQ",
+      "age_days": 3,
+      "topic": "How do giant inflatable aircraft evacuation slides inflate completely within six seconds of deployment?",
+      "title": "The Hidden System That Empties Planes in Ninety Seconds",
+      "features": {
+        "hook": "Ninety seconds to escape a burning plane",
+        "hook_type": "stakes",
+        "trend_source": "youtube",
+        "words": 138,
+        "duration_s": 50.36,
+        "voice": "en-IN-NeerjaNeural",
+        "music": "wallpaper.mp3",
+        "experiment": {
+          "hook_type": "stakes"
+        },
+        "category": "vehicles_machines"
+      },
+      "views": 458,
+      "estimatedMinutesWatched": 22,
+      "averageViewDuration": 15,
+      "averageViewPercentage": 30.659999999999997,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 65,
+      "views_3d": 458,
+      "hook_hold": 1.0615,
+      "mid_hold": 0.13849999999999998,
+      "end_hold": 0.09230000000000001,
+      "biggest_drop_at": 0.1,
+      "retention": [
+        [
+          0.01,
+          1.0769
+        ],
+        [
+          0.02,
+          1.0769
+        ],
+        [
+          0.03,
+          1.0769
+        ],
+        [
+          0.04,
+          1.0769
+        ],
+        [
+          0.05,
+          1.0615
+        ],
+        [
+          0.06,
+          1.0615
+        ],
+        [
+          0.07,
+          1.0615
+        ],
+        [
+          0.08,
+          1.0615
+        ],
+        [
+          0.09,
+          1.0308
+        ],
+        [
+          0.1,
+          0.8769
+        ],
+        [
+          0.11,
+          0.7692
+        ],
+        [
+          0.12,
+          0.7231000000000001
+        ],
+        [
+          0.13,
+          0.6923
+        ],
+        [
+          0.14,
+          0.6308
+        ],
+        [
+          0.15,
+          0.6154
+        ],
+        [
+          0.16,
+          0.6
+        ],
+        [
+          0.17,
+          0.5846
+        ],
+        [
+          0.18,
+          0.5846
+        ],
+        [
+          0.19,
+          0.5538000000000001
+        ],
+        [
+          0.2,
+          0.5231
+        ],
+        [
+          0.21,
+          0.49229999999999996
+        ],
+        [
+          0.22,
+          0.49229999999999996
+        ],
+        [
+          0.23,
+          0.4462
+        ],
+        [
+          0.24,
+          0.3846
+        ],
+        [
+          0.25,
+          0.36920000000000003
+        ],
+        [
+          0.26,
+          0.3538
+        ],
+        [
+          0.27,
+          0.3231
+        ],
+        [
+          0.28,
+          0.3231
+        ],
+        [
+          0.29,
+          0.3231
+        ],
+        [
+          0.3,
+          0.3231
+        ],
+        [
+          0.31,
+          0.3077
+        ],
+        [
+          0.32,
+          0.2923
+        ],
+        [
+          0.33,
+          0.2923
+        ],
+        [
+          0.34,
+          0.27690000000000003
+        ],
+        [
+          0.35,
+          0.27690000000000003
+        ],
+        [
+          0.36,
+          0.27690000000000003
+        ],
+        [
+          0.37,
+          0.27690000000000003
+        ],
+        [
+          0.38,
+          0.27690000000000003
+        ],
+        [
+          0.39,
+          0.2462
+        ],
+        [
+          0.4,
+          0.23079999999999998
+        ],
+        [
+          0.41,
+          0.23079999999999998
+        ],
+        [
+          0.42,
+          0.23079999999999998
+        ],
+        [
+          0.43,
+          0.23079999999999998
+        ],
+        [
+          0.44,
+          0.23079999999999998
+        ],
+        [
+          0.45,
+          0.23079999999999998
+        ],
+        [
+          0.46,
+          0.2
+        ],
+        [
+          0.47,
+          0.16920000000000002
+        ],
+        [
+          0.48,
+          0.16920000000000002
+        ],
+        [
+          0.49,
+          0.16920000000000002
+        ],
+        [
+          0.5,
+          0.13849999999999998
+        ],
+        [
+          0.51,
+          0.13849999999999998
+        ],
+        [
+          0.52,
+          0.13849999999999998
+        ],
+        [
+          0.53,
+          0.13849999999999998
+        ],
+        [
+          0.54,
+          0.13849999999999998
+        ],
+        [
+          0.55,
+          0.13849999999999998
+        ],
+        [
+          0.56,
+          0.13849999999999998
+        ],
+        [
+          0.57,
+          0.13849999999999998
+        ],
+        [
+          0.58,
+          0.1231
+        ],
+        [
+          0.59,
+          0.1231
+        ],
+        [
+          0.6,
+          0.1231
+        ],
+        [
+          0.61,
+          0.1231
+        ],
+        [
+          0.62,
+          0.1231
+        ],
+        [
+          0.63,
+          0.1231
+        ],
+        [
+          0.64,
+          0.1231
+        ],
+        [
+          0.65,
+          0.1231
+        ],
+        [
+          0.66,
+          0.1231
+        ],
+        [
+          0.67,
+          0.1231
+        ],
+        [
+          0.68,
+          0.1231
+        ],
+        [
+          0.69,
+          0.1231
+        ],
+        [
+          0.7,
+          0.1231
+        ],
+        [
+          0.71,
+          0.1231
+        ],
+        [
+          0.72,
+          0.1231
+        ],
+        [
+          0.73,
+          0.1231
+        ],
+        [
+          0.74,
+          0.1231
+        ],
+        [
+          0.75,
+          0.1231
+        ],
+        [
+          0.76,
+          0.1231
+        ],
+        [
+          0.77,
+          0.1231
+        ],
+        [
+          0.78,
+          0.1231
+        ],
+        [
+          0.79,
+          0.1231
+        ],
+        [
+          0.8,
+          0.1231
+        ],
+        [
+          0.81,
+          0.1231
+        ],
+        [
+          0.82,
+          0.1231
+        ],
+        [
+          0.83,
+          0.1231
+        ],
+        [
+          0.84,
+          0.1231
+        ],
+        [
+          0.85,
+          0.1231
+        ],
+        [
+          0.86,
+          0.1231
+        ],
+        [
+          0.87,
+          0.1231
+        ],
+        [
+          0.88,
+          0.1231
+        ],
+        [
+          0.89,
+          0.1231
+        ],
+        [
+          0.9,
+          0.10769999999999999
+        ],
+        [
+          0.91,
+          0.10769999999999999
+        ],
+        [
+          0.92,
+          0.10769999999999999
+        ],
+        [
+          0.93,
+          0.09230000000000001
+        ],
+        [
+          0.94,
+          0.09230000000000001
+        ],
+        [
+          0.95,
+          0.09230000000000001
+        ],
+        [
+          0.96,
+          0.09230000000000001
+        ],
+        [
+          0.97,
+          0.09230000000000001
+        ],
+        [
+          0.98,
+          0.09230000000000001
+        ],
+        [
+          0.99,
+          0.09230000000000001
+        ],
+        [
+          1.0,
+          0.09230000000000001
+        ]
+      ],
+      "score": 0.906
+    },
+    {
+      "video_id": "ZTVKnmYoY7w",
+      "age_days": 3,
+      "topic": "How does AI de-age actors realistically for movies?",
+      "title": "How Deep Learning Helps De-Age Movie Stars",
+      "features": {
+        "hook": "Your favourite movie star might be a lie.",
+        "hook_type": "stakes",
+        "trend_source": "youtube",
+        "words": 131,
+        "duration_s": 57.05,
+        "voice": "en-IN-NeerjaNeural",
+        "music": "wallpaper.mp3",
+        "experiment": {
+          "hook_type": "stakes"
+        },
+        "category": "ai_software"
+      },
+      "views": 23,
+      "estimatedMinutesWatched": 11,
+      "averageViewDuration": 66,
+      "averageViewPercentage": 113.87,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 10,
+      "views_3d": 23,
+      "hook_hold": 1.8,
+      "mid_hold": 1.1,
+      "end_hold": 0.9,
+      "biggest_drop_at": 0.12,
+      "retention": [
+        [
+          0.01,
+          1.8
+        ],
+        [
+          0.02,
+          1.8
+        ],
+        [
+          0.03,
+          1.8
+        ],
+        [
+          0.04,
+          1.8
+        ],
+        [
+          0.05,
+          1.8
+        ],
+        [
+          0.06,
+          1.8
+        ],
+        [
+          0.07,
+          1.8
+        ],
+        [
+          0.08,
+          1.8
+        ],
+        [
+          0.09,
+          1.8
+        ],
+        [
+          0.1,
+          1.8
+        ],
+        [
+          0.11,
+          1.7
+        ],
+        [
+          0.12,
+          1.5
+        ],
+        [
+          0.13,
+          1.5
+        ],
+        [
+          0.14,
+          1.4
+        ],
+        [
+          0.15,
+          1.4
+        ],
+        [
+          0.16,
+          1.4
+        ],
+        [
+          0.17,
+          1.4
+        ],
+        [
+          0.18,
+          1.3
+        ],
+        [
+          0.19,
+          1.3
+        ],
+        [
+          0.2,
+          1.3
+        ],
+        [
+          0.21,
+          1.3
+        ],
+        [
+          0.22,
+          1.3
+        ],
+        [
+          0.23,
+          1.3
+        ],
+        [
+          0.24,
+          1.3
+        ],
+        [
+          0.25,
+          1.3
+        ],
+        [
+          0.26,
+          1.3
+        ],
+        [
+          0.27,
+          1.3
+        ],
+        [
+          0.28,
+          1.3
+        ],
+        [
+          0.29,
+          1.3
+        ],
+        [
+          0.3,
+          1.3
+        ],
+        [
+          0.31,
+          1.3
+        ],
+        [
+          0.32,
+          1.3
+        ],
+        [
+          0.33,
+          1.2
+        ],
+        [
+          0.34,
+          1.2
+        ],
+        [
+          0.35,
+          1.2
+        ],
+        [
+          0.36,
+          1.2
+        ],
+        [
+          0.37,
+          1.2
+        ],
+        [
+          0.38,
+          1.2
+        ],
+        [
+          0.39,
+          1.2
+        ],
+        [
+          0.4,
+          1.2
+        ],
+        [
+          0.41,
+          1.2
+        ],
+        [
+          0.42,
+          1.2
+        ],
+        [
+          0.43,
+          1.2
+        ],
+        [
+          0.44,
+          1.2
+        ],
+        [
+          0.45,
+          1.2
+        ],
+        [
+          0.46,
+          1.2
+        ],
+        [
+          0.47,
+          1.2
+        ],
+        [
+          0.48,
+          1.1
+        ],
+        [
+          0.49,
+          1.1
+        ],
+        [
+          0.5,
+          1.1
+        ],
+        [
+          0.51,
+          1.1
+        ],
+        [
+          0.52,
+          1.1
+        ],
+        [
+          0.53,
+          1.1
+        ],
+        [
+          0.54,
+          1.1
+        ],
+        [
+          0.55,
+          1.1
+        ],
+        [
+          0.56,
+          1.0
+        ],
+        [
+          0.57,
+          1.0
+        ],
+        [
+          0.58,
+          1.0
+        ],
+        [
+          0.59,
+          1.0
+        ],
+        [
+          0.6,
+          1.0
+        ],
+        [
+          0.61,
+          1.0
+        ],
+        [
+          0.62,
+          1.0
+        ],
+        [
+          0.63,
+          1.0
+        ],
+        [
+          0.64,
+          1.0
+        ],
+        [
+          0.65,
+          1.0
+        ],
+        [
+          0.66,
+          1.0
+        ],
+        [
+          0.67,
+          0.9
+        ],
+        [
+          0.68,
+          0.9
+        ],
+        [
+          0.69,
+          0.9
+        ],
+        [
+          0.7,
+          0.9
+        ],
+        [
+          0.71,
+          0.9
+        ],
+        [
+          0.72,
+          0.9
+        ],
+        [
+          0.73,
+          0.9
+        ],
+        [
+          0.74,
+          0.9
+        ],
+        [
+          0.75,
+          0.9
+        ],
+        [
+          0.76,
+          0.9
+        ],
+        [
+          0.77,
+          0.9
+        ],
+        [
+          0.78,
+          0.9
+        ],
+        [
+          0.79,
+          0.9
+        ],
+        [
+          0.8,
+          0.9
+        ],
+        [
+          0.81,
+          0.9
+        ],
+        [
+          0.82,
+          0.9
+        ],
+        [
+          0.83,
+          0.9
+        ],
+        [
+          0.84,
+          0.9
+        ],
+        [
+          0.85,
+          0.9
+        ],
+        [
+          0.86,
+          0.9
+        ],
+        [
+          0.87,
+          0.9
+        ],
+        [
+          0.88,
+          0.9
+        ],
+        [
+          0.89,
+          0.9
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.91,
+          0.9
+        ],
+        [
+          0.92,
+          0.9
+        ],
+        [
+          0.93,
+          0.9
+        ],
+        [
+          0.94,
+          0.9
+        ],
+        [
+          0.95,
+          0.9
+        ],
+        [
+          0.96,
+          0.9
+        ],
+        [
+          0.97,
+          0.9
+        ],
+        [
+          0.98,
+          0.9
+        ],
+        [
+          0.99,
+          0.8
+        ],
+        [
+          1.0,
+          0.8
+        ]
+      ],
+      "score": 0.743
+    },
+    {
+      "video_id": "_taYb9T7g1g",
+      "age_days": 3,
+      "topic": "Why do cricket pitches change so much over five days?",
+      "title": "Why cricket pitches change over five days",
+      "features": {
+        "hook": "Your favorite batter hates day five.",
+        "hook_type": "stakes",
+        "trend_source": "google_trends",
+        "words": 134,
+        "duration_s": 47.84,
+        "voice": "en-IN-NeerjaNeural",
+        "music": "easy-lemon.mp3",
+        "experiment": {
+          "hook_type": "stakes"
+        },
+        "category": "sports"
+      },
+      "views": 197,
+      "estimatedMinutesWatched": 29,
+      "averageViewDuration": 16,
+      "averageViewPercentage": 35.3,
+      "likes": 2,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 91,
+      "views_3d": 197,
+      "hook_hold": 1.022,
+      "mid_hold": 0.23079999999999998,
+      "end_hold": 0.0989,
+      "biggest_drop_at": 0.12,
+      "retention": [
+        [
+          0.01,
+          1.044
+        ],
+        [
+          0.02,
+          1.033
+        ],
+        [
+          0.03,
+          1.022
+        ],
+        [
+          0.04,
+          1.022
+        ],
+        [
+          0.05,
+          1.022
+        ],
+        [
+          0.06,
+          1.011
+        ],
+        [
+          0.07,
+          1.011
+        ],
+        [
+          0.08,
+          1.011
+        ],
+        [
+          0.09,
+          1.011
+        ],
+        [
+          0.1,
+          0.956
+        ],
+        [
+          0.11,
+          0.9231
+        ],
+        [
+          0.12,
+          0.8571
+        ],
+        [
+          0.13,
+          0.8462000000000001
+        ],
+        [
+          0.14,
+          0.8351999999999999
+        ],
+        [
+          0.15,
+          0.8351999999999999
+        ],
+        [
+          0.16,
+          0.8351999999999999
+        ],
+        [
+          0.17,
+          0.8242
+        ],
+        [
+          0.18,
+          0.8131999999999999
+        ],
+        [
+          0.19,
+          0.7692
+        ],
+        [
+          0.2,
+          0.7253000000000001
+        ],
+        [
+          0.21,
+          0.7143
+        ],
+        [
+          0.22,
+          0.7033
+        ],
+        [
+          0.23,
+          0.6703
+        ],
+        [
+          0.24,
+          0.6264
+        ],
+        [
+          0.25,
+          0.5934
+        ],
+        [
+          0.26,
+          0.5495
+        ],
+        [
+          0.27,
+          0.5165
+        ],
+        [
+          0.28,
+          0.5165
+        ],
+        [
+          0.29,
+          0.5055
+        ],
+        [
+          0.3,
+          0.4725
+        ],
+        [
+          0.31,
+          0.41759999999999997
+        ],
+        [
+          0.32,
+          0.3626
+        ],
+        [
+          0.33,
+          0.3297
+        ],
+        [
+          0.34,
+          0.3187
+        ],
+        [
+          0.35,
+          0.2637
+        ],
+        [
+          0.36,
+          0.2637
+        ],
+        [
+          0.37,
+          0.2527
+        ],
+        [
+          0.38,
+          0.2527
+        ],
+        [
+          0.39,
+          0.2527
+        ],
+        [
+          0.4,
+          0.2527
+        ],
+        [
+          0.41,
+          0.2527
+        ],
+        [
+          0.42,
+          0.2418
+        ],
+        [
+          0.43,
+          0.2418
+        ],
+        [
+          0.44,
+          0.2418
+        ],
+        [
+          0.45,
+          0.23079999999999998
+        ],
+        [
+          0.46,
+          0.23079999999999998
+        ],
+        [
+          0.47,
+          0.23079999999999998
+        ],
+        [
+          0.48,
+          0.23079999999999998
+        ],
+        [
+          0.49,
+          0.23079999999999998
+        ],
+        [
+          0.5,
+          0.23079999999999998
+        ],
+        [
+          0.51,
+          0.20879999999999999
+        ],
+        [
+          0.52,
+          0.20879999999999999
+        ],
+        [
+          0.53,
+          0.1978
+        ],
+        [
+          0.54,
+          0.1868
+        ],
+        [
+          0.55,
+          0.17579999999999998
+        ],
+        [
+          0.56,
+          0.15380000000000002
+        ],
+        [
+          0.57,
+          0.15380000000000002
+        ],
+        [
+          0.58,
+          0.15380000000000002
+        ],
+        [
+          0.59,
+          0.15380000000000002
+        ],
+        [
+          0.6,
+          0.15380000000000002
+        ],
+        [
+          0.61,
+          0.15380000000000002
+        ],
+        [
+          0.62,
+          0.15380000000000002
+        ],
+        [
+          0.63,
+          0.15380000000000002
+        ],
+        [
+          0.64,
+          0.15380000000000002
+        ],
+        [
+          0.65,
+          0.1429
+        ],
+        [
+          0.66,
+          0.1319
+        ],
+        [
+          0.67,
+          0.1319
+        ],
+        [
+          0.68,
+          0.1209
+        ],
+        [
+          0.69,
+          0.1209
+        ],
+        [
+          0.7,
+          0.1209
+        ],
+        [
+          0.71,
+          0.1209
+        ],
+        [
+          0.72,
+          0.1209
+        ],
+        [
+          0.73,
+          0.1209
+        ],
+        [
+          0.74,
+          0.1209
+        ],
+        [
+          0.75,
+          0.1209
+        ],
+        [
+          0.76,
+          0.1209
+        ],
+        [
+          0.77,
+          0.1209
+        ],
+        [
+          0.78,
+          0.1209
+        ],
+        [
+          0.79,
+          0.1209
+        ],
+        [
+          0.8,
+          0.1209
+        ],
+        [
+          0.81,
+          0.1099
+        ],
+        [
+          0.82,
+          0.1099
+        ],
+        [
+          0.83,
+          0.1099
+        ],
+        [
+          0.84,
+          0.1099
+        ],
+        [
+          0.85,
+          0.1099
+        ],
+        [
+          0.86,
+          0.1099
+        ],
+        [
+          0.87,
+          0.1099
+        ],
+        [
+          0.88,
+          0.1099
+        ],
+        [
+          0.89,
+          0.1099
+        ],
+        [
+          0.9,
+          0.1099
+        ],
+        [
+          0.91,
+          0.1099
+        ],
+        [
+          0.92,
+          0.1099
+        ],
+        [
+          0.93,
+          0.0989
+        ],
+        [
+          0.94,
+          0.0989
+        ],
+        [
+          0.95,
+          0.0989
+        ],
+        [
+          0.96,
+          0.0989
+        ],
+        [
+          0.97,
+          0.0989
+        ],
+        [
+          0.98,
+          0.0659
+        ],
+        [
+          0.99,
+          0.0659
+        ],
+        [
+          1.0,
+          0.0659
+        ]
+      ],
+      "score": 0.907
+    },
+    {
+      "video_id": "qKKRXe0rcC0",
+      "age_days": 3,
+      "topic": "How do meteorologists measure runway visibility during dense winter fog?",
+      "title": "How Airports Measure Runway Fog With Lasers",
+      "features": {
+        "hook": "Airports measure visibility with laser beams.",
+        "hook_type": "stakes",
+        "trend_source": "google_trends",
+        "words": 134,
+        "duration_s": 51.35,
+        "voice": "en-IN-NeerjaNeural",
+        "music": "inspired.mp3",
+        "experiment": {
+          "hook_type": "stakes"
+        },
+        "category": "earth_weather"
+      },
+      "views": 4,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 23,
+      "averageViewPercentage": 45.5,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 2,
+      "views_3d": 4,
+      "retention": [],
+      "score": 0.416
+    },
+    {
+      "video_id": "4FJ0qfrNyb0",
+      "age_days": 3,
+      "topic": "Why does capsaicin in spicy food trick your brain into feeling actual physical heat?",
+      "title": "Why Spicy Food Feels Like Real Fire",
+      "features": {
+        "hook": "One bite feels like scalding heat.",
+        "hook_type": "stakes",
+        "trend_source": "youtube",
+        "words": 131,
+        "duration_s": 52.99,
+        "voice": "en-IN-NeerjaNeural",
+        "music": "floating-cities.mp3",
+        "experiment": {
+          "hook_type": "stakes"
+        },
+        "category": "food_chemistry"
+      },
+      "views": 124,
+      "estimatedMinutesWatched": 30,
+      "averageViewDuration": 28,
+      "averageViewPercentage": 52.31,
+      "likes": 1,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 60,
+      "views_3d": 124,
+      "hook_hold": 1.2542,
+      "mid_hold": 0.4407,
+      "end_hold": 0.322,
+      "biggest_drop_at": 0.1,
+      "retention": [
+        [
+          0.01,
+          1.2712
+        ],
+        [
+          0.02,
+          1.2712
+        ],
+        [
+          0.03,
+          1.2712
+        ],
+        [
+          0.04,
+          1.2542
+        ],
+        [
+          0.05,
+          1.2542
+        ],
+        [
+          0.06,
+          1.2542
+        ],
+        [
+          0.07,
+          1.2373
+        ],
+        [
+          0.08,
+          1.2203
+        ],
+        [
+          0.09,
+          1.1356
+        ],
+        [
+          0.1,
+          1.0508
+        ],
+        [
+          0.11,
+          1.0
+        ],
+        [
+          0.12,
+          0.9492
+        ],
+        [
+          0.13,
+          0.9322
+        ],
+        [
+          0.14,
+          0.8814
+        ],
+        [
+          0.15,
+          0.8475
+        ],
+        [
+          0.16,
+          0.8136
+        ],
+        [
+          0.17,
+          0.8136
+        ],
+        [
+          0.18,
+          0.7966
+        ],
+        [
+          0.19,
+          0.7966
+        ],
+        [
+          0.2,
+          0.7626999999999999
+        ],
+        [
+          0.21,
+          0.7626999999999999
+        ],
+        [
+          0.22,
+          0.7458
+        ],
+        [
+          0.23,
+          0.7458
+        ],
+        [
+          0.24,
+          0.7119
+        ],
+        [
+          0.25,
+          0.7119
+        ],
+        [
+          0.26,
+          0.7119
+        ],
+        [
+          0.27,
+          0.6441
+        ],
+        [
+          0.28,
+          0.6271
+        ],
+        [
+          0.29,
+          0.6102000000000001
+        ],
+        [
+          0.3,
+          0.5932
+        ],
+        [
+          0.31,
+          0.5763
+        ],
+        [
+          0.32,
+          0.5763
+        ],
+        [
+          0.33,
+          0.5593
+        ],
+        [
+          0.34,
+          0.5424
+        ],
+        [
+          0.35,
+          0.5254
+        ],
+        [
+          0.36,
+          0.5254
+        ],
+        [
+          0.37,
+          0.5254
+        ],
+        [
+          0.38,
+          0.5254
+        ],
+        [
+          0.39,
+          0.5254
+        ],
+        [
+          0.4,
+          0.5254
+        ],
+        [
+          0.41,
+          0.5254
+        ],
+        [
+          0.42,
+          0.5085000000000001
+        ],
+        [
+          0.43,
+          0.4915
+        ],
+        [
+          0.44,
+          0.4915
+        ],
+        [
+          0.45,
+          0.4915
+        ],
+        [
+          0.46,
+          0.4746
+        ],
+        [
+          0.47,
+          0.4576
+        ],
+        [
+          0.48,
+          0.4576
+        ],
+        [
+          0.49,
+          0.4407
+        ],
+        [
+          0.5,
+          0.4407
+        ],
+        [
+          0.51,
+          0.4407
+        ],
+        [
+          0.52,
+          0.4068
+        ],
+        [
+          0.53,
+          0.4068
+        ],
+        [
+          0.54,
+          0.3898
+        ],
+        [
+          0.55,
+          0.3729
+        ],
+        [
+          0.56,
+          0.35590000000000005
+        ],
+        [
+          0.57,
+          0.35590000000000005
+        ],
+        [
+          0.58,
+          0.35590000000000005
+        ],
+        [
+          0.59,
+          0.35590000000000005
+        ],
+        [
+          0.6,
+          0.35590000000000005
+        ],
+        [
+          0.61,
+          0.33899999999999997
+        ],
+        [
+          0.62,
+          0.33899999999999997
+        ],
+        [
+          0.63,
+          0.33899999999999997
+        ],
+        [
+          0.64,
+          0.33899999999999997
+        ],
+        [
+          0.65,
+          0.33899999999999997
+        ],
+        [
+          0.66,
+          0.322
+        ],
+        [
+          0.67,
+          0.322
+        ],
+        [
+          0.68,
+          0.322
+        ],
+        [
+          0.69,
+          0.322
+        ],
+        [
+          0.7,
+          0.322
+        ],
+        [
+          0.71,
+          0.322
+        ],
+        [
+          0.72,
+          0.322
+        ],
+        [
+          0.73,
+          0.322
+        ],
+        [
+          0.74,
+          0.322
+        ],
+        [
+          0.75,
+          0.30510000000000004
+        ],
+        [
+          0.76,
+          0.30510000000000004
+        ],
+        [
+          0.77,
+          0.30510000000000004
+        ],
+        [
+          0.78,
+          0.30510000000000004
+        ],
+        [
+          0.79,
+          0.30510000000000004
+        ],
+        [
+          0.8,
+          0.30510000000000004
+        ],
+        [
+          0.81,
+          0.30510000000000004
+        ],
+        [
+          0.82,
+          0.30510000000000004
+        ],
+        [
+          0.83,
+          0.30510000000000004
+        ],
+        [
+          0.84,
+          0.30510000000000004
+        ],
+        [
+          0.85,
+          0.30510000000000004
+        ],
+        [
+          0.86,
+          0.30510000000000004
+        ],
+        [
+          0.87,
+          0.30510000000000004
+        ],
+        [
+          0.88,
+          0.30510000000000004
+        ],
+        [
+          0.89,
+          0.30510000000000004
+        ],
+        [
+          0.9,
+          0.30510000000000004
+        ],
+        [
+          0.91,
+          0.30510000000000004
+        ],
+        [
+          0.92,
+          0.322
+        ],
+        [
+          0.93,
+          0.322
+        ],
+        [
+          0.94,
+          0.322
+        ],
+        [
+          0.95,
+          0.322
+        ],
+        [
+          0.96,
+          0.322
+        ],
+        [
+          0.97,
+          0.30510000000000004
+        ],
+        [
+          0.98,
+          0.30510000000000004
+        ],
+        [
+          0.99,
+          0.30510000000000004
+        ],
+        [
+          1.0,
+          0.28809999999999997
+        ]
+      ],
+      "score": 0.874
+    },
+    {
+      "video_id": "MCWg6-0s9vc",
+      "age_days": 3,
+      "topic": "Why does a police siren change pitch as it drives past?",
+      "title": "Why Sirens Slide From High to Low",
+      "features": {
+        "hook": "The siren isn't actually changing pitch",
+        "hook_type": "counterintuitive",
+        "trend_source": "youtube",
+        "words": 136,
+        "duration_s": 45.98,
+        "voice": "en-IN-NeerjaNeural",
+        "music": "easy-lemon.mp3",
+        "experiment": {
+          "hook_type": "counterintuitive"
+        },
+        "category": "everyday_objects"
+      },
+      "views": 98,
+      "estimatedMinutesWatched": 15,
+      "averageViewDuration": 16,
+      "averageViewPercentage": 35.61,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 49,
+      "views_3d": 98,
+      "hook_hold": 1.0204,
+      "mid_hold": 0.2245,
+      "end_hold": 0.102,
+      "biggest_drop_at": 0.17,
+      "retention": [
+        [
+          0.01,
+          1.0816
+        ],
+        [
+          0.02,
+          1.0816
+        ],
+        [
+          0.03,
+          1.0816
+        ],
+        [
+          0.04,
+          1.0612000000000001
+        ],
+        [
+          0.05,
+          1.0204
+        ],
+        [
+          0.06,
+          1.0204
+        ],
+        [
+          0.07,
+          1.0204
+        ],
+        [
+          0.08,
+          1.0204
+        ],
+        [
+          0.09,
+          1.0204
+        ],
+        [
+          0.1,
+          1.0
+        ],
+        [
+          0.11,
+          0.9388
+        ],
+        [
+          0.12,
+          0.8776
+        ],
+        [
+          0.13,
+          0.8367
+        ],
+        [
+          0.14,
+          0.8162999999999999
+        ],
+        [
+          0.15,
+          0.7755
+        ],
+        [
+          0.16,
+          0.7347
+        ],
+        [
+          0.17,
+          0.6327
+        ],
+        [
+          0.18,
+          0.6122
+        ],
+        [
+          0.19,
+          0.6122
+        ],
+        [
+          0.2,
+          0.6122
+        ],
+        [
+          0.21,
+          0.5918
+        ],
+        [
+          0.22,
+          0.5714
+        ],
+        [
+          0.23,
+          0.551
+        ],
+        [
+          0.24,
+          0.5306000000000001
+        ],
+        [
+          0.25,
+          0.48979999999999996
+        ],
+        [
+          0.26,
+          0.4082
+        ],
+        [
+          0.27,
+          0.36729999999999996
+        ],
+        [
+          0.28,
+          0.36729999999999996
+        ],
+        [
+          0.29,
+          0.36729999999999996
+        ],
+        [
+          0.3,
+          0.3469
+        ],
+        [
+          0.31,
+          0.3265
+        ],
+        [
+          0.32,
+          0.3061
+        ],
+        [
+          0.33,
+          0.3061
+        ],
+        [
+          0.34,
+          0.3061
+        ],
+        [
+          0.35,
+          0.3061
+        ],
+        [
+          0.36,
+          0.2857
+        ],
+        [
+          0.37,
+          0.2857
+        ],
+        [
+          0.38,
+          0.2857
+        ],
+        [
+          0.39,
+          0.26530000000000004
+        ],
+        [
+          0.4,
+          0.26530000000000004
+        ],
+        [
+          0.41,
+          0.26530000000000004
+        ],
+        [
+          0.42,
+          0.26530000000000004
+        ],
+        [
+          0.43,
+          0.26530000000000004
+        ],
+        [
+          0.44,
+          0.24489999999999998
+        ],
+        [
+          0.45,
+          0.24489999999999998
+        ],
+        [
+          0.46,
+          0.2245
+        ],
+        [
+          0.47,
+          0.2245
+        ],
+        [
+          0.48,
+          0.2245
+        ],
+        [
+          0.49,
+          0.2245
+        ],
+        [
+          0.5,
+          0.2245
+        ],
+        [
+          0.51,
+          0.2245
+        ],
+        [
+          0.52,
+          0.2245
+        ],
+        [
+          0.53,
+          0.2245
+        ],
+        [
+          0.54,
+          0.2245
+        ],
+        [
+          0.55,
+          0.2245
+        ],
+        [
+          0.56,
+          0.2245
+        ],
+        [
+          0.57,
+          0.2245
+        ],
+        [
+          0.58,
+          0.2245
+        ],
+        [
+          0.59,
+          0.2245
+        ],
+        [
+          0.6,
+          0.2245
+        ],
+        [
+          0.61,
+          0.2245
+        ],
+        [
+          0.62,
+          0.2245
+        ],
+        [
+          0.63,
+          0.2245
+        ],
+        [
+          0.64,
+          0.2245
+        ],
+        [
+          0.65,
+          0.2245
+        ],
+        [
+          0.66,
+          0.2245
+        ],
+        [
+          0.67,
+          0.2245
+        ],
+        [
+          0.68,
+          0.2245
+        ],
+        [
+          0.69,
+          0.2245
+        ],
+        [
+          0.7,
+          0.2245
+        ],
+        [
+          0.71,
+          0.2041
+        ],
+        [
+          0.72,
+          0.2041
+        ],
+        [
+          0.73,
+          0.2041
+        ],
+        [
+          0.74,
+          0.1837
+        ],
+        [
+          0.75,
+          0.1837
+        ],
+        [
+          0.76,
+          0.1837
+        ],
+        [
+          0.77,
+          0.1837
+        ],
+        [
+          0.78,
+          0.1837
+        ],
+        [
+          0.79,
+          0.16329999999999997
+        ],
+        [
+          0.8,
+          0.16329999999999997
+        ],
+        [
+          0.81,
+          0.16329999999999997
+        ],
+        [
+          0.82,
+          0.12240000000000001
+        ],
+        [
+          0.83,
+          0.12240000000000001
+        ],
+        [
+          0.84,
+          0.12240000000000001
+        ],
+        [
+          0.85,
+          0.12240000000000001
+        ],
+        [
+          0.86,
+          0.12240000000000001
+        ],
+        [
+          0.87,
+          0.12240000000000001
+        ],
+        [
+          0.88,
+          0.12240000000000001
+        ],
+        [
+          0.89,
+          0.12240000000000001
+        ],
+        [
+          0.9,
+          0.12240000000000001
+        ],
+        [
+          0.91,
+          0.102
+        ],
+        [
+          0.92,
+          0.102
+        ],
+        [
+          0.93,
+          0.102
+        ],
+        [
+          0.94,
+          0.102
+        ],
+        [
+          0.95,
+          0.102
+        ],
+        [
+          0.96,
+          0.102
+        ],
+        [
+          0.97,
+          0.102
+        ],
+        [
+          0.98,
+          0.102
+        ],
+        [
+          0.99,
+          0.102
+        ],
+        [
+          1.0,
+          0.0816
+        ]
+      ],
+      "score": 0.83
+    },
+    {
+      "video_id": "Co4_3Olq95k",
+      "age_days": 3,
+      "topic": "How do aging Earth observation satellites safely burn up in the atmosphere?",
+      "title": "How NASA Decommissions a Satellite",
+      "features": {
+        "hook": "NASA's 24-year Earth watcher retires.",
+        "hook_type": "stakes",
+        "trend_source": "google_trends",
+        "words": 142,
+        "duration_s": 53.45,
+        "voice": "en-IN-NeerjaNeural",
+        "music": "wallpaper.mp3",
+        "experiment": {
+          "hook_type": "stakes"
+        },
+        "category": "space"
+      },
+      "views": 158,
+      "estimatedMinutesWatched": 40,
+      "averageViewDuration": 26,
+      "averageViewPercentage": 49.32,
+      "likes": 2,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 87,
+      "views_3d": 158,
+      "hook_hold": 1.1723999999999999,
+      "mid_hold": 0.3563,
+      "end_hold": 0.2989,
+      "biggest_drop_at": 0.12,
+      "retention": [
+        [
+          0.01,
+          1.2759
+        ],
+        [
+          0.02,
+          1.2529000000000001
+        ],
+        [
+          0.03,
+          1.2299
+        ],
+        [
+          0.04,
+          1.2069
+        ],
+        [
+          0.05,
+          1.1723999999999999
+        ],
+        [
+          0.06,
+          1.1723999999999999
+        ],
+        [
+          0.07,
+          1.1609
+        ],
+        [
+          0.08,
+          1.1609
+        ],
+        [
+          0.09,
+          1.1149
+        ],
+        [
+          0.1,
+          1.046
+        ],
+        [
+          0.11,
+          0.977
+        ],
+        [
+          0.12,
+          0.8966
+        ],
+        [
+          0.13,
+          0.8506
+        ],
+        [
+          0.14,
+          0.7931
+        ],
+        [
+          0.15,
+          0.7585999999999999
+        ],
+        [
+          0.16,
+          0.7356
+        ],
+        [
+          0.17,
+          0.7011
+        ],
+        [
+          0.18,
+          0.7011
+        ],
+        [
+          0.19,
+          0.6781999999999999
+        ],
+        [
+          0.2,
+          0.6667000000000001
+        ],
+        [
+          0.21,
+          0.6667000000000001
+        ],
+        [
+          0.22,
+          0.6667000000000001
+        ],
+        [
+          0.23,
+          0.6667000000000001
+        ],
+        [
+          0.24,
+          0.6437
+        ],
+        [
+          0.25,
+          0.6322
+        ],
+        [
+          0.26,
+          0.6322
+        ],
+        [
+          0.27,
+          0.6207
+        ],
+        [
+          0.28,
+          0.5861999999999999
+        ],
+        [
+          0.29,
+          0.5747
+        ],
+        [
+          0.3,
+          0.5402
+        ],
+        [
+          0.31,
+          0.5172
+        ],
+        [
+          0.32,
+          0.4943
+        ],
+        [
+          0.33,
+          0.4943
+        ],
+        [
+          0.34,
+          0.4598
+        ],
+        [
+          0.35,
+          0.4483
+        ],
+        [
+          0.36,
+          0.4483
+        ],
+        [
+          0.37,
+          0.4253
+        ],
+        [
+          0.38,
+          0.4253
+        ],
+        [
+          0.39,
+          0.4138
+        ],
+        [
+          0.4,
+          0.4138
+        ],
+        [
+          0.41,
+          0.3908
+        ],
+        [
+          0.42,
+          0.37929999999999997
+        ],
+        [
+          0.43,
+          0.3678
+        ],
+        [
+          0.44,
+          0.3563
+        ],
+        [
+          0.45,
+          0.3563
+        ],
+        [
+          0.46,
+          0.3563
+        ],
+        [
+          0.47,
+          0.3563
+        ],
+        [
+          0.48,
+          0.3563
+        ],
+        [
+          0.49,
+          0.3563
+        ],
+        [
+          0.5,
+          0.3563
+        ],
+        [
+          0.51,
+          0.3563
+        ],
+        [
+          0.52,
+          0.3333
+        ],
+        [
+          0.53,
+          0.3333
+        ],
+        [
+          0.54,
+          0.3333
+        ],
+        [
+          0.55,
+          0.3333
+        ],
+        [
+          0.56,
+          0.3333
+        ],
+        [
+          0.57,
+          0.3333
+        ],
+        [
+          0.58,
+          0.3333
+        ],
+        [
+          0.59,
+          0.3333
+        ],
+        [
+          0.6,
+          0.3333
+        ],
+        [
+          0.61,
+          0.3333
+        ],
+        [
+          0.62,
+          0.3333
+        ],
+        [
+          0.63,
+          0.3333
+        ],
+        [
+          0.64,
+          0.3333
+        ],
+        [
+          0.65,
+          0.3333
+        ],
+        [
+          0.66,
+          0.3333
+        ],
+        [
+          0.67,
+          0.3333
+        ],
+        [
+          0.68,
+          0.3333
+        ],
+        [
+          0.69,
+          0.3218
+        ],
+        [
+          0.7,
+          0.3218
+        ],
+        [
+          0.71,
+          0.3218
+        ],
+        [
+          0.72,
+          0.3218
+        ],
+        [
+          0.73,
+          0.3218
+        ],
+        [
+          0.74,
+          0.3218
+        ],
+        [
+          0.75,
+          0.3218
+        ],
+        [
+          0.76,
+          0.3218
+        ],
+        [
+          0.77,
+          0.3218
+        ],
+        [
+          0.78,
+          0.3218
+        ],
+        [
+          0.79,
+          0.3218
+        ],
+        [
+          0.8,
+          0.3218
+        ],
+        [
+          0.81,
+          0.3218
+        ],
+        [
+          0.82,
+          0.3218
+        ],
+        [
+          0.83,
+          0.3218
+        ],
+        [
+          0.84,
+          0.3218
+        ],
+        [
+          0.85,
+          0.3218
+        ],
+        [
+          0.86,
+          0.3218
+        ],
+        [
+          0.87,
+          0.3218
+        ],
+        [
+          0.88,
+          0.3218
+        ],
+        [
+          0.89,
+          0.3218
+        ],
+        [
+          0.9,
+          0.3218
+        ],
+        [
+          0.91,
+          0.3218
+        ],
+        [
+          0.92,
+          0.3218
+        ],
+        [
+          0.93,
+          0.3218
+        ],
+        [
+          0.94,
+          0.2989
+        ],
+        [
+          0.95,
+          0.2989
+        ],
+        [
+          0.96,
+          0.2989
+        ],
+        [
+          0.97,
+          0.2989
+        ],
+        [
+          0.98,
+          0.2989
+        ],
+        [
+          0.99,
+          0.2989
+        ],
+        [
+          1.0,
+          0.2989
+        ]
+      ],
+      "score": 0.9
     }
   ]
 }

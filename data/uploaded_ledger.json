@@ -1422,5 +1422,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-05T13:58:11+00:00",
+    "topic": "How do rare-earth neodymium magnets create exceptionally strong magnetic pull forces?",
+    "title": "Neodymium Magnet 18x Stronger Than Ferrite",
+    "run_id": "2026-12-05_how-do-rare-earth-neodymium-magnets-create-excepti",
+    "youtube_id": "hRA4bHVoYQQ",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "आपका बैग अचानक चिपक जाए तो?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 98,
+      "duration_s": 36.73,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]

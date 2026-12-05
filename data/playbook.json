@@ -2,121 +2,124 @@
   "arms": {
     "hook_type": {
       "stakes": {
-        "n": 9,
-        "mean": 0.575,
-        "avg_views": 41.9
+        "n": 15,
+        "mean": 0.632,
+        "avg_views": 89.4
       },
       "counterintuitive": {
-        "n": 14,
-        "mean": 0.407,
-        "avg_views": 24.1
+        "n": 15,
+        "mean": 0.4,
+        "avg_views": 29.1
       },
       "question": {
         "n": 24,
-        "mean": 0.526,
+        "mean": 0.479,
         "avg_views": 63.8
       }
     },
     "voice": {
       "en-IN-NeerjaNeural": {
-        "n": 47,
+        "n": 54,
         "mean": 0.5,
-        "avg_views": 47.8
+        "avg_views": 61.2
       }
     },
     "length": {
       "standard": {
-        "n": 47,
+        "n": 54,
         "mean": 0.5,
-        "avg_views": 47.8
+        "avg_views": 61.2
       }
     },
     "category": {
       "food_chemistry": {
-        "n": 2,
-        "mean": 0.818,
-        "avg_views": 82.5
+        "n": 3,
+        "mean": 0.793,
+        "avg_views": 96.3
       },
       "ai_software": {
-        "n": 6,
-        "mean": 0.468,
+        "n": 7,
+        "mean": 0.472,
         "avg_views": 22.7
       },
       "games": {
         "n": 12,
-        "mean": 0.346,
+        "mean": 0.315,
         "avg_views": 17.8
       },
       "earth_weather": {
-        "n": 5,
-        "mean": 0.567,
-        "avg_views": 15.6
+        "n": 6,
+        "mean": 0.494,
+        "avg_views": 13.7
       },
       "sports": {
-        "n": 5,
-        "mean": 0.735,
-        "avg_views": 259.0
+        "n": 6,
+        "mean": 0.726,
+        "avg_views": 248.7
       },
       "vehicles_machines": {
-        "n": 5,
-        "mean": 0.528,
-        "avg_views": 44.2
+        "n": 6,
+        "mean": 0.555,
+        "avg_views": 113.2
       },
       "everyday_objects": {
-        "n": 1,
-        "mean": 0.69,
-        "avg_views": 28.0
+        "n": 2,
+        "mean": 0.73,
+        "avg_views": 63.0
       },
       "phones_gadgets": {
         "n": 7,
-        "mean": 0.48,
+        "mean": 0.432,
         "avg_views": 10.7
       },
       "human_body": {
         "n": 2,
-        "mean": 0.282,
+        "mean": 0.245,
         "avg_views": 3.5
       },
       "animals_nature": {
         "n": 2,
-        "mean": 0.57,
+        "mean": 0.506,
         "avg_views": 13.0
+      },
+      "space": {
+        "n": 1,
+        "mean": 0.9,
+        "avg_views": 158.0
       }
     },
     "language": {
       "english": {
-        "n": 47,
+        "n": 54,
         "mean": 0.5,
-        "avg_views": 47.8
+        "avg_views": 61.2
       }
     }
   },
-  "updated": "2026-12-04T15:24:53+00:00",
-  "videos_analysed": 47,
+  "updated": "2026-12-05T13:46:24+00:00",
+  "videos_analysed": 54,
   "guidance": {
-    "summary": "Videos explaining tangible real-world physical mechanics (sports motion, chemistry, real-life logistics) massively outperform abstract game-engine mechanics and backend tech topics. High-performing content leverages direct question or high-stakes hooks paired with clear visual real-world phenomena.",
+    "summary": "Videos focusing on real-world physical phenomena, sports mechanics, and high-stakes engineering vastly outperform abstract game-engine mechanics and tech hardware specs. Highlighting tangible real-world stakes and immediate physical consequences in the opening line is the strongest predictor of high view counts.",
     "do": [
-      "Focus scripts on visible, real-world physical phenomena like ball trajectory, material bending, or everyday physical reactions.",
-      "Structure scripts around a clear, intuitive mystery (e.g., 'Why does X curve/bend/avoid crashing?') answered immediately through simple mechanics.",
-      "Use direct question or high-stakes hooks that target widespread curiosities rather than obscure tech specs.",
-      "Keep script intro setup ultra-brief so the main drop-off doesn't occur in the first 10% of the video."
+      "Focus topics on real-world physical engineering, everyday physics, and sports mechanics (e.g., Magnus effect, emergency plane slides, air traffic control).",
+      "Frame video titles and scripts around clear high-stakes scenarios or tangible real-life outcomes.",
+      "Keep overall video duration consistently around 48–53 seconds, as top performers cluster tightly in this range."
     ],
     "avoid": [
-      "Avoid deep-dive game development topics (e.g., world rendering, pre-load optimization, crash physics), which consistently underperform (avg 17.8 views).",
-      "Stop using overly abstract counterintuitive hooks that fail to clearly communicate the topic's immediate relevance.",
-      "Avoid technical hardware/software specs like server CPU chiplet packaging or raw database/AI algorithms without a relatable real-world outcome."
+      "Avoid abstract video game engine mechanics, map rendering, modding, and pre-load technical explanations (averaging only 0.32 score).",
+      "Stop making videos explaining micro-level computer/phone hardware specs like chiplets, OS update tweaks, or vapor chambers.",
+      "Avoid weak counterintuitive hooks that lack urgent context (e.g., 'A single chip hides a tiny city')."
     ],
     "hook_guidance": [
-      "Prioritize direct 'Why' or 'How' question hooks, which generate the highest average views (63.8 avg views).",
-      "Ensure the first 5 seconds immediately establish the physical phenomenon being explained to maximize initial hold above 1.0."
+      "Use high-stakes hook framing ('Ninety seconds to escape...', 'Your favorite batter hates day five') which averages 89.4 views vs 29.1 for counterintuitive hooks.",
+      "When using question hooks, ground them in visible physical curiosity rather than abstract software concepts (e.g., 'Why does a spinning ball bend mid-air?')."
     ],
     "pacing_guidance": [
-      "Deliver the primary visual payoff within the first 10-15 seconds to prevent early drops (which frequently trigger between 3% and 15% mark on low-performing Shorts)."
+      "Aim for tight script pacing between 46 and 53 seconds; drop-offs occur heavily in the first 10-18% if the core physical premise isn't instantly clear."
     ],
     "topic_guidance": [
-      "Double down on sports physics (soccer curve, tennis topspin, cricket swing) and physical chemistry/materials (gold alloys, fireworks).",
-      "Cover real-world human systems and infrastructure (air traffic control, train seating algorithms).",
-      "Pivoting away from behind-the-scenes game engine mechanics and generic AI data processing topics."
+      "Double down on Sports science (avg score 0.73, 248.7 avg views), Food chemistry (avg score 0.79), and dramatic Vehicles & Machines engineering.",
+      "Drastically scale back Games (12 videos tested, score 0.32) and Phone/Gadget hardware (7 videos tested, score 0.43)."
     ],
     "confidence": "high"
   }
