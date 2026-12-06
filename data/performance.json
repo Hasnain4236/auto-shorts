@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:46:24+00:00",
+  "updated": "2026-12-06T10:56:10+00:00",
   "videos": [
     {
       "video_id": "dwui52-Bc1A",
@@ -435,11 +435,11 @@
           0.2667
         ]
       ],
-      "score": 0.716
+      "score": 0.7
     },
     {
       "video_id": "5BeLvrJd-Yw",
-      "age_days": 26,
+      "age_days": 27,
       "topic": "Why do artificial intelligence models consume enormous amounts of electric power?",
       "title": "Could AI Data Centers Dry Up Wells?",
       "features": {
@@ -466,11 +466,11 @@
       "engagedViews": 9,
       "views_3d": 34,
       "retention": [],
-      "score": 0.608
+      "score": 0.581
     },
     {
       "video_id": "QYHa4KCSXFk",
-      "age_days": 26,
+      "age_days": 27,
       "topic": "How do video games realistically simulate car crashes and physics?",
       "title": "Your Game Car Has Invisible Bones",
       "features": {
@@ -497,11 +497,11 @@
       "engagedViews": 2,
       "views_3d": 4,
       "retention": [],
-      "score": 0.199
+      "score": 0.204
     },
     {
       "video_id": "qMSyWWvmUr4",
-      "age_days": 26,
+      "age_days": 27,
       "topic": "How do western disturbances trigger sudden winter rain and snowfall in Northern India?",
       "title": "Why Winter Rain Appears Out of Nowhere in North India",
       "features": {
@@ -517,44 +517,44 @@
         },
         "category": "earth_weather"
       },
-      "views": 28,
+      "views": 29,
       "estimatedMinutesWatched": 5,
-      "averageViewDuration": 24,
-      "averageViewPercentage": 45.97,
+      "averageViewDuration": 23,
+      "averageViewPercentage": 44.28,
       "likes": 1,
       "shares": 0,
       "comments": 0,
       "subscribersGained": 0,
-      "engagedViews": 13,
+      "engagedViews": 14,
       "views_3d": 22,
-      "hook_hold": 1.0833,
-      "mid_hold": 0.5,
-      "end_hold": 0.16670000000000001,
-      "biggest_drop_at": 0.05,
+      "hook_hold": 1.0769,
+      "mid_hold": 0.46149999999999997,
+      "end_hold": 0.15380000000000002,
+      "biggest_drop_at": 0.17,
       "retention": [
         [
           0.01,
-          1.1667
+          1.1538
         ],
         [
           0.02,
-          1.1667
+          1.1538
         ],
         [
           0.03,
-          1.1667
+          1.1538
         ],
         [
           0.04,
-          1.1667
+          1.1538
         ],
         [
           0.05,
-          1.0833
+          1.0769
         ],
         [
           0.06,
-          1.0833
+          1.0769
         ],
         [
           0.07,
@@ -578,366 +578,366 @@
         ],
         [
           0.12,
-          0.9167000000000001
+          0.9231
         ],
         [
           0.13,
-          0.9167000000000001
+          0.9231
         ],
         [
           0.14,
-          0.9167000000000001
+          0.9231
         ],
         [
           0.15,
-          0.8332999999999999
+          0.8462000000000001
         ],
         [
           0.16,
-          0.8332999999999999
+          0.8462000000000001
         ],
         [
           0.17,
-          0.75
+          0.7692
         ],
         [
           0.18,
-          0.75
+          0.7692
         ],
         [
           0.19,
-          0.6667000000000001
+          0.6923
         ],
         [
           0.2,
-          0.6667000000000001
+          0.6923
         ],
         [
           0.21,
-          0.5832999999999999
+          0.6154
         ],
         [
           0.22,
-          0.5832999999999999
+          0.6154
         ],
         [
           0.23,
-          0.5832999999999999
+          0.6154
         ],
         [
           0.24,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.25,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.26,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.27,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.28,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.29,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.3,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.31,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.32,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.33,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.34,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.35,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.36,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.37,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.38,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.39,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.4,
-          0.5832999999999999
+          0.5385
         ],
         [
           0.41,
-          0.5
+          0.46149999999999997
         ],
         [
           0.42,
-          0.5
+          0.46149999999999997
         ],
         [
           0.43,
-          0.5
+          0.46149999999999997
         ],
         [
           0.44,
-          0.5
+          0.46149999999999997
         ],
         [
           0.45,
-          0.5
+          0.46149999999999997
         ],
         [
           0.46,
-          0.5
+          0.46149999999999997
         ],
         [
           0.47,
-          0.5
+          0.46149999999999997
         ],
         [
           0.48,
-          0.5
+          0.46149999999999997
         ],
         [
           0.49,
-          0.5
+          0.46149999999999997
         ],
         [
           0.5,
-          0.5
+          0.46149999999999997
         ],
         [
           0.51,
-          0.5
+          0.46149999999999997
         ],
         [
           0.52,
-          0.5
+          0.46149999999999997
         ],
         [
           0.53,
-          0.5
+          0.46149999999999997
         ],
         [
           0.54,
-          0.5
+          0.46149999999999997
         ],
         [
           0.55,
-          0.5
+          0.46149999999999997
         ],
         [
           0.56,
-          0.5
+          0.46149999999999997
         ],
         [
           0.57,
-          0.5
+          0.46149999999999997
         ],
         [
           0.58,
-          0.5
+          0.46149999999999997
         ],
         [
           0.59,
-          0.4167
+          0.3846
         ],
         [
           0.6,
-          0.4167
+          0.3846
         ],
         [
           0.61,
-          0.4167
+          0.3846
         ],
         [
           0.62,
-          0.4167
+          0.3846
         ],
         [
           0.63,
-          0.4167
+          0.3846
         ],
         [
           0.64,
-          0.4167
+          0.3846
         ],
         [
           0.65,
-          0.4167
+          0.3846
         ],
         [
           0.66,
-          0.4167
+          0.3846
         ],
         [
           0.67,
-          0.4167
+          0.3846
         ],
         [
           0.68,
-          0.4167
+          0.3846
         ],
         [
           0.69,
-          0.4167
+          0.3846
         ],
         [
           0.7,
-          0.3333
+          0.3077
         ],
         [
           0.71,
-          0.3333
+          0.3077
         ],
         [
           0.72,
-          0.3333
+          0.3077
         ],
         [
           0.73,
-          0.3333
+          0.3077
         ],
         [
           0.74,
-          0.3333
+          0.3077
         ],
         [
           0.75,
-          0.3333
+          0.3077
         ],
         [
           0.76,
-          0.4167
+          0.3846
         ],
         [
           0.77,
-          0.4167
+          0.3846
         ],
         [
           0.78,
-          0.3333
+          0.3077
         ],
         [
           0.79,
-          0.25
+          0.23079999999999998
         ],
         [
           0.8,
-          0.25
+          0.23079999999999998
         ],
         [
           0.81,
-          0.3333
+          0.3077
         ],
         [
           0.82,
-          0.3333
+          0.3077
         ],
         [
           0.83,
-          0.25
+          0.23079999999999998
         ],
         [
           0.84,
-          0.25
+          0.23079999999999998
         ],
         [
           0.85,
-          0.25
+          0.23079999999999998
         ],
         [
           0.86,
-          0.25
+          0.23079999999999998
         ],
         [
           0.87,
-          0.25
+          0.23079999999999998
         ],
         [
           0.88,
-          0.25
+          0.23079999999999998
         ],
         [
           0.89,
-          0.25
+          0.23079999999999998
         ],
         [
           0.9,
-          0.25
+          0.23079999999999998
         ],
         [
           0.91,
-          0.25
+          0.23079999999999998
         ],
         [
           0.92,
-          0.25
+          0.23079999999999998
         ],
         [
           0.93,
-          0.25
+          0.23079999999999998
         ],
         [
           0.94,
-          0.25
+          0.23079999999999998
         ],
         [
           0.95,
-          0.16670000000000001
+          0.15380000000000002
         ],
         [
           0.96,
-          0.16670000000000001
+          0.15380000000000002
         ],
         [
           0.97,
-          0.16670000000000001
+          0.15380000000000002
         ],
         [
           0.98,
-          0.16670000000000001
+          0.15380000000000002
         ],
         [
           0.99,
-          0.16670000000000001
+          0.15380000000000002
         ],
         [
           1.0,
-          0.16670000000000001
+          0.15380000000000002
         ]
       ],
-      "score": 0.603
+      "score": 0.579
     },
     {
       "video_id": "ME8luHOBffM",
-      "age_days": 25,
+      "age_days": 26,
       "topic": "How do console upgrades like PS5 Pro boost gaming performance?",
       "title": "How PS5 Pro uses AI to boost game performance",
       "features": {
@@ -1369,11 +1369,11 @@
           0.25
         ]
       ],
-      "score": 0.687
+      "score": 0.662
     },
     {
       "video_id": "d5VUTY6jOIc",
-      "age_days": 25,
+      "age_days": 26,
       "topic": "Why does heavy topspin cause a tennis ball to dip rapidly?",
       "title": "Why Heavy Topspin Makes a Tennis Ball Plummet",
       "features": {
@@ -1805,11 +1805,11 @@
           0.0286
         ]
       ],
-      "score": 0.771
+      "score": 0.759
     },
     {
       "video_id": "xjM6fPqGsXE",
-      "age_days": 25,
+      "age_days": 26,
       "topic": "How does Tesla's Cybertruck achieve its unique exoskeleton design?",
       "title": "How Cybertruck’s Steel Skin Becomes an Exoskeleton",
       "features": {
@@ -1836,11 +1836,11 @@
       "engagedViews": 3,
       "views_3d": 6,
       "retention": [],
-      "score": 0.289
+      "score": 0.282
     },
     {
       "video_id": "qgLX8F_Bmz0",
-      "age_days": 25,
+      "age_days": 26,
       "topic": "How do games simulate massive physics interactions simultaneously?",
       "title": "How Games Fake Massive Crashes Without Lag",
       "features": {
@@ -1867,11 +1867,11 @@
       "engagedViews": 0,
       "views_3d": 1,
       "retention": [],
-      "score": 0.056
+      "score": 0.052
     },
     {
       "video_id": "imUguEcHgHA",
-      "age_days": 25,
+      "age_days": 26,
       "topic": "How do game mods change game mechanics and assets?",
       "title": "How One Mod Turns a Block Into a Gun",
       "features": {
@@ -1898,11 +1898,11 @@
       "engagedViews": 3,
       "views_3d": 5,
       "retention": [],
-      "score": 0.275
+      "score": 0.272
     },
     {
       "video_id": "S0SJM1RWXNA",
-      "age_days": 25,
+      "age_days": 26,
       "topic": "Why does the setting sun appear deep red and enlarged near horizon?",
       "title": "Why the sunset looks huge and red",
       "features": {
@@ -1929,7 +1929,7 @@
       "engagedViews": 8,
       "views_3d": 21,
       "retention": [],
-      "score": 0.617
+      "score": 0.597
     },
     {
       "video_id": "ModCG3HQ41Y",
@@ -2365,11 +2365,11 @@
           0.1
         ]
       ],
-      "score": 0.63
+      "score": 0.607
     },
     {
       "video_id": "Y9qovqaYmBo",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How do modern sedans achieve such high fuel efficiency?",
       "title": "How Modern Sedans Sip Fuel: Hidden Tricks",
       "features": {
@@ -2396,11 +2396,11 @@
       "engagedViews": 1,
       "views_3d": 2,
       "retention": [],
-      "score": 0.128
+      "score": 0.122
     },
     {
       "video_id": "PyXbiJ_QzBU",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How do wearable devices monitor brain health and activity?",
       "title": "Why Your Brain Headset Can't Read Memories",
       "features": {
@@ -2427,11 +2427,11 @@
       "engagedViews": 2,
       "views_3d": 7,
       "retention": [],
-      "score": 0.325
+      "score": 0.316
     },
     {
       "video_id": "4sVWz4fWwoA",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How does haptic feedback make video games feel more real?",
       "title": "How Controllers Make You Feel Every Crash",
       "features": {
@@ -2458,11 +2458,11 @@
       "engagedViews": 1,
       "views_3d": 2,
       "retention": [],
-      "score": 0.126
+      "score": 0.118
     },
     {
       "video_id": "CuX6_Jp-m-w",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How does AI analyze vast data for open-source intelligence?",
       "title": "How AI Reads Millions of Posts and Misses the Truth",
       "features": {
@@ -2489,11 +2489,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.029
+      "score": 0.027
     },
     {
       "video_id": "lqNVFbyIrB4",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "How do game pre-loads work and why are they so big?",
       "title": "Why Game Pre-Loads Take Up So Much Space",
       "features": {
@@ -2520,11 +2520,11 @@
       "engagedViews": 1,
       "views_3d": 4,
       "retention": [],
-      "score": 0.201
+      "score": 0.2
     },
     {
       "video_id": "CdaX0BvbvuY",
-      "age_days": 24,
+      "age_days": 25,
       "topic": "Why is pure 24-karat gold too soft for jewelry, requiring metal alloying?",
       "title": "Why Pure Gold Bends Like a Paperclip",
       "features": {
@@ -2956,7 +2956,7 @@
           0.2
         ]
       ],
-      "score": 0.789
+      "score": 0.77
     },
     {
       "video_id": "8NOetqGZEc4",
@@ -2987,11 +2987,11 @@
       "engagedViews": 0,
       "views_3d": 1,
       "retention": [],
-      "score": 0.094
+      "score": 0.088
     },
     {
       "video_id": "6DTANoIkGQM",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "Why does the human brain constantly notice repeating numbers like 11:11?",
       "title": "Why Your Brain Keeps Spotting 11:11",
       "features": {
@@ -3018,11 +3018,11 @@
       "engagedViews": 1,
       "views_3d": 3,
       "retention": [],
-      "score": 0.173
+      "score": 0.161
     },
     {
       "video_id": "B_fewtmL4rU",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How do open-world games like GTA create such vast, seamless maps?",
       "title": "How open worlds load seamlessly",
       "features": {
@@ -3049,11 +3049,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.058
+      "score": 0.054
     },
     {
       "video_id": "_WCTT-PjFKs",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "Why does AI-generated video sometimes look 'sloppy' or 'uncanny'?",
       "title": "The Real Reason AI Faces Creep You Out",
       "features": {
@@ -3080,11 +3080,11 @@
       "engagedViews": 7,
       "views_3d": 7,
       "retention": [],
-      "score": 0.414
+      "score": 0.404
     },
     {
       "video_id": "rPG-I_MErjw",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How do meteorologists predict heavy rain and floods accurately?",
       "title": "How radar and supercomputers predict heavy rain",
       "features": {
@@ -3111,11 +3111,11 @@
       "engagedViews": 6,
       "views_3d": 11,
       "retention": [],
-      "score": 0.458
+      "score": 0.442
     },
     {
       "video_id": "J1yRRzCoimY",
-      "age_days": 23,
+      "age_days": 24,
       "topic": "How do racing games mathematically calculate tire grip and drifting physics?",
       "title": "How Games Mathematically Calculate Tire Grip and Drifting",
       "features": {
@@ -3142,7 +3142,7 @@
       "engagedViews": 4,
       "views_3d": 7,
       "retention": [],
-      "score": 0.395
+      "score": 0.383
     },
     {
       "video_id": "4BPmOU7qQKo",
@@ -3578,11 +3578,11 @@
           0.1
         ]
       ],
-      "score": 0.564
+      "score": 0.546
     },
     {
       "video_id": "3d2oftbaMXg",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do server CPUs package dozens of smaller chiplets into one processor?",
       "title": "How server CPUs pack multiple chiplets into one",
       "features": {
@@ -3609,11 +3609,11 @@
       "engagedViews": 0,
       "views_3d": 2,
       "retention": [],
-      "score": 0.156
+      "score": 0.145
     },
     {
       "video_id": "Rp7gnYoBkCE",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How does the Magnus effect cause a kicked soccer ball to curve in mid-air?",
       "title": "Why a Spinning Soccer Ball Curves in Mid‑Air",
       "features": {
@@ -4045,11 +4045,11 @@
           0.0472
         ]
       ],
-      "score": 0.926
+      "score": 0.913
     },
     {
       "video_id": "OZojJgWbxKY",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do \"agentic workflows\" make new AI models like Gemini 4 faster?",
       "title": "Why Your New AI Feels Twice as Fast",
       "features": {
@@ -4076,11 +4076,11 @@
       "engagedViews": 9,
       "views_3d": 18,
       "retention": [],
-      "score": 0.65
+      "score": 0.635
     },
     {
       "video_id": "prcItmRs6lg",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do GTA games simulate realistic city traffic and NPC behavior?",
       "title": "How GTA fakes realistic traffic without true AI",
       "features": {
@@ -4107,11 +4107,11 @@
       "engagedViews": 3,
       "views_3d": 7,
       "retention": [],
-      "score": 0.517
+      "score": 0.504
     },
     {
       "video_id": "e-OG6Bk75rw",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do game engines render massive open worlds so fast?",
       "title": "How Games Render Massive Worlds So Fast",
       "features": {
@@ -4138,11 +4138,11 @@
       "engagedViews": 2,
       "views_3d": 6,
       "retention": [],
-      "score": 0.392
+      "score": 0.382
     },
     {
       "video_id": "ri_pcy2pH3Y",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How does Minecraft generate infinite, unique worlds?",
       "title": "How a Tiny Seed Creates Virtually Unlimited Minecraft Worlds",
       "features": {
@@ -4574,11 +4574,11 @@
           0.0435
         ]
       ],
-      "score": 0.761
+      "score": 0.75
     },
     {
       "video_id": "x20B2JIGp5Y",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How does Indian Railways' algorithm calculate real-time waitlist seat confirmations?",
       "title": "Why Two Strangers Share One Train Berth",
       "features": {
@@ -5010,7 +5010,7 @@
           0.1333
         ]
       ],
-      "score": 0.763
+      "score": 0.744
     },
     {
       "video_id": "G7cWq3Hrnys",
@@ -5430,11 +5430,11 @@
           0.0588
         ]
       ],
-      "score": 0.725
+      "score": 0.696
     },
     {
       "video_id": "GEMv-T-LTe0",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do OS updates change how your phone hardware works?",
       "title": "How an OS Update Improves Your Phone's Performance",
       "features": {
@@ -5461,11 +5461,11 @@
       "engagedViews": 3,
       "views_3d": 8,
       "retention": [],
-      "score": 0.549
+      "score": 0.534
     },
     {
       "video_id": "1AdlVaMFCiY",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do polar vortex and El Niño affect global winter weather?",
       "title": "Why This Winter Feels So Extreme",
       "features": {
@@ -5492,11 +5492,11 @@
       "engagedViews": 3,
       "views_3d": 4,
       "retention": [],
-      "score": 0.308
+      "score": 0.312
     },
     {
       "video_id": "-s-XN0h0Q0U",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do smartphone cameras capture such detailed photos?",
       "title": "How Your Phone Captures Impressive Photo Detail",
       "features": {
@@ -5523,11 +5523,11 @@
       "engagedViews": 7,
       "views_3d": 30,
       "retention": [],
-      "score": 0.66
+      "score": 0.63
     },
     {
       "video_id": "UjUoqQxemjc",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "Why do apps sometimes fail on new streaming devices?",
       "title": "Why new streaming devices can break apps",
       "features": {
@@ -5554,11 +5554,11 @@
       "engagedViews": 3,
       "views_3d": 4,
       "retention": [],
-      "score": 0.342
+      "score": 0.339
     },
     {
       "video_id": "PrX4bd4dOkI",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do game updates add new features without breaking old ones?",
       "title": "How Game Updates Add Features Without Breaking Old Saves",
       "features": {
@@ -5585,11 +5585,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.107
+      "score": 0.099
     },
     {
       "video_id": "d-RdxMhUcj4",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How does air traffic control prevent mid-air collisions?",
       "title": "Why Planes Rarely Crash Into Each Other",
       "features": {
@@ -6021,11 +6021,11 @@
           0.0377
         ]
       ],
-      "score": 0.808
+      "score": 0.793
     },
     {
       "video_id": "ugkxzCwGTac",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do VR headsets trick your brain into feeling real motion sickness?",
       "title": "Why VR Headsets Make You Feel Sick",
       "features": {
@@ -6052,7 +6052,7 @@
       "engagedViews": 4,
       "views_3d": 4,
       "retention": [],
-      "score": 0.317
+      "score": 0.311
     },
     {
       "video_id": "st7191pVH7A",
@@ -6083,11 +6083,11 @@
       "engagedViews": 7,
       "views_3d": 20,
       "retention": [],
-      "score": 0.642
+      "score": 0.618
     },
     {
       "video_id": "U31mJH26law",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "Why do butterfly wings show brilliant shiny colors without containing actual dye?",
       "title": "How Butterfly Wings Shine Blue Without Any Dye",
       "features": {
@@ -6114,11 +6114,11 @@
       "engagedViews": 3,
       "views_3d": 4,
       "retention": [],
-      "score": 0.326
+      "score": 0.319
     },
     {
       "video_id": "pxTjwlKji6c",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "Why do fast spinning car wheels appear to turn backwards in videos and games?",
       "title": "Why Spinning Wheels Look Backwards on Screen",
       "features": {
@@ -6145,11 +6145,11 @@
       "engagedViews": 5,
       "views_3d": 15,
       "retention": [],
-      "score": 0.56
+      "score": 0.542
     },
     {
       "video_id": "6A0EBGSxHQc",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do elite sprinters store and release elastic energy in their Achilles tendon?",
       "title": "How Sprinters Use Their Achilles Like a Spring",
       "features": {
@@ -6176,11 +6176,11 @@
       "engagedViews": 1,
       "views_3d": 5,
       "retention": [],
-      "score": 0.466
+      "score": 0.457
     },
     {
       "video_id": "Epg0JImGzvI",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How does vapor chamber cooling dissipate extreme heat in modern gaming GPUs?",
       "title": "Why a fan can hurt your GPU cooling",
       "features": {
@@ -6207,11 +6207,11 @@
       "engagedViews": 2,
       "views_3d": 7,
       "retention": [],
-      "score": 0.445
+      "score": 0.427
     },
     {
       "video_id": "mnMpcb7PKfg",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "Why does a knuckleball shot in soccer wobble unpredictably in mid-air?",
       "title": "Why This Soccer Shot Dances in Mid-Air",
       "features": {
@@ -6238,11 +6238,11 @@
       "engagedViews": 4,
       "views_3d": 18,
       "retention": [],
-      "score": 0.563
+      "score": 0.539
     },
     {
       "video_id": "P53JUVdO3mI",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do VR displays create immersive 3D worlds?",
       "title": "How VR Headsets Turn Phones Into 3D Worlds",
       "features": {
@@ -6269,11 +6269,11 @@
       "engagedViews": 8,
       "views_3d": 17,
       "retention": [],
-      "score": 0.548
+      "score": 0.528
     },
     {
       "video_id": "TeJA6ELg5pA",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "Why do banana leaves instantly shed water droplets without getting wet at all?",
       "title": "Why some leaves repel water",
       "features": {
@@ -6300,11 +6300,11 @@
       "engagedViews": 7,
       "views_3d": 22,
       "retention": [],
-      "score": 0.686
+      "score": 0.659
     },
     {
       "video_id": "LeVNvSmRstQ",
-      "age_days": 3,
+      "age_days": 4,
       "topic": "How do giant inflatable aircraft evacuation slides inflate completely within six seconds of deployment?",
       "title": "The Hidden System That Empties Planes in Ninety Seconds",
       "features": {
@@ -6320,7 +6320,7 @@
         },
         "category": "vehicles_machines"
       },
-      "views": 458,
+      "views": 456,
       "estimatedMinutesWatched": 22,
       "averageViewDuration": 15,
       "averageViewPercentage": 30.659999999999997,
@@ -6329,7 +6329,7 @@
       "comments": 0,
       "subscribersGained": 0,
       "engagedViews": 65,
-      "views_3d": 458,
+      "views_3d": 456,
       "hook_hold": 1.0615,
       "mid_hold": 0.13849999999999998,
       "end_hold": 0.09230000000000001,
@@ -6736,11 +6736,11 @@
           0.09230000000000001
         ]
       ],
-      "score": 0.906
+      "score": 0.889
     },
     {
       "video_id": "ZTVKnmYoY7w",
-      "age_days": 3,
+      "age_days": 4,
       "topic": "How does AI de-age actors realistically for movies?",
       "title": "How Deep Learning Helps De-Age Movie Stars",
       "features": {
@@ -7172,11 +7172,11 @@
           0.8
         ]
       ],
-      "score": 0.743
+      "score": 0.715
     },
     {
       "video_id": "_taYb9T7g1g",
-      "age_days": 3,
+      "age_days": 4,
       "topic": "Why do cricket pitches change so much over five days?",
       "title": "Why cricket pitches change over five days",
       "features": {
@@ -7192,427 +7192,427 @@
         },
         "category": "sports"
       },
-      "views": 197,
-      "estimatedMinutesWatched": 29,
+      "views": 292,
+      "estimatedMinutesWatched": 43,
       "averageViewDuration": 16,
-      "averageViewPercentage": 35.3,
+      "averageViewPercentage": 34.82,
       "likes": 2,
       "shares": 0,
       "comments": 0,
       "subscribersGained": 0,
-      "engagedViews": 91,
-      "views_3d": 197,
-      "hook_hold": 1.022,
-      "mid_hold": 0.23079999999999998,
-      "end_hold": 0.0989,
-      "biggest_drop_at": 0.12,
+      "engagedViews": 138,
+      "views_3d": 292,
+      "hook_hold": 1.0217,
+      "mid_hold": 0.21739999999999998,
+      "end_hold": 0.1014,
+      "biggest_drop_at": 0.1,
       "retention": [
         [
           0.01,
-          1.044
+          1.0434999999999999
         ],
         [
           0.02,
-          1.033
+          1.0362
         ],
         [
           0.03,
-          1.022
+          1.0217
         ],
         [
           0.04,
-          1.022
+          1.0217
         ],
         [
           0.05,
-          1.022
+          1.0217
         ],
         [
           0.06,
-          1.011
+          1.0145
         ],
         [
           0.07,
-          1.011
+          1.0145
         ],
         [
           0.08,
-          1.011
+          1.0145
         ],
         [
           0.09,
-          1.011
+          1.0145
         ],
         [
           0.1,
-          0.956
+          0.9275
         ],
         [
           0.11,
-          0.9231
+          0.8841
         ],
         [
           0.12,
-          0.8571
+          0.8406
         ],
         [
           0.13,
-          0.8462000000000001
+          0.8188
         ],
         [
           0.14,
-          0.8351999999999999
+          0.8116
         ],
         [
           0.15,
-          0.8351999999999999
+          0.8043
         ],
         [
           0.16,
-          0.8351999999999999
+          0.7970999999999999
         ],
         [
           0.17,
-          0.8242
+          0.7826000000000001
         ],
         [
           0.18,
-          0.8131999999999999
+          0.7609
         ],
         [
           0.19,
-          0.7692
+          0.7245999999999999
         ],
         [
           0.2,
-          0.7253000000000001
+          0.6884
         ],
         [
           0.21,
-          0.7143
+          0.6667000000000001
         ],
         [
           0.22,
-          0.7033
+          0.6594
         ],
         [
           0.23,
-          0.6703
+          0.6304
         ],
         [
           0.24,
-          0.6264
+          0.5942000000000001
         ],
         [
           0.25,
-          0.5934
+          0.5652
         ],
         [
           0.26,
-          0.5495
+          0.5362
         ],
         [
           0.27,
-          0.5165
+          0.5072
         ],
         [
           0.28,
-          0.5165
+          0.5072
         ],
         [
           0.29,
-          0.5055
+          0.4855
         ],
         [
           0.3,
-          0.4725
+          0.46380000000000005
         ],
         [
           0.31,
-          0.41759999999999997
+          0.4203
         ],
         [
           0.32,
-          0.3626
+          0.3768
         ],
         [
           0.33,
-          0.3297
+          0.35509999999999997
         ],
         [
           0.34,
-          0.3187
+          0.3478
         ],
         [
           0.35,
-          0.2637
+          0.3043
         ],
         [
           0.36,
-          0.2637
+          0.3043
         ],
         [
           0.37,
-          0.2527
+          0.2826
         ],
         [
           0.38,
-          0.2527
+          0.2754
         ],
         [
           0.39,
-          0.2527
+          0.2754
         ],
         [
           0.4,
-          0.2527
+          0.2754
         ],
         [
           0.41,
-          0.2527
+          0.2754
         ],
         [
           0.42,
-          0.2418
+          0.2609
         ],
         [
           0.43,
-          0.2418
+          0.2609
         ],
         [
           0.44,
-          0.2418
+          0.2609
         ],
         [
           0.45,
-          0.23079999999999998
+          0.2536
         ],
         [
           0.46,
-          0.23079999999999998
+          0.2536
         ],
         [
           0.47,
-          0.23079999999999998
+          0.2536
         ],
         [
           0.48,
-          0.23079999999999998
+          0.2536
         ],
         [
           0.49,
-          0.23079999999999998
+          0.2391
         ],
         [
           0.5,
-          0.23079999999999998
+          0.21739999999999998
         ],
         [
           0.51,
-          0.20879999999999999
+          0.2029
         ],
         [
           0.52,
-          0.20879999999999999
+          0.1957
         ],
         [
           0.53,
-          0.1978
+          0.1884
         ],
         [
           0.54,
-          0.1868
+          0.1812
         ],
         [
           0.55,
-          0.17579999999999998
+          0.16670000000000001
         ],
         [
           0.56,
-          0.15380000000000002
+          0.1522
         ],
         [
           0.57,
-          0.15380000000000002
+          0.1522
         ],
         [
           0.58,
-          0.15380000000000002
+          0.1522
         ],
         [
           0.59,
-          0.15380000000000002
+          0.1522
         ],
         [
           0.6,
-          0.15380000000000002
+          0.1522
         ],
         [
           0.61,
-          0.15380000000000002
+          0.1522
         ],
         [
           0.62,
-          0.15380000000000002
+          0.1522
         ],
         [
           0.63,
-          0.15380000000000002
+          0.1449
         ],
         [
           0.64,
-          0.15380000000000002
+          0.1449
         ],
         [
           0.65,
-          0.1429
+          0.1304
         ],
         [
           0.66,
-          0.1319
+          0.1232
         ],
         [
           0.67,
-          0.1319
+          0.1232
         ],
         [
           0.68,
-          0.1209
+          0.1159
         ],
         [
           0.69,
-          0.1209
+          0.1159
         ],
         [
           0.7,
-          0.1209
+          0.1159
         ],
         [
           0.71,
-          0.1209
+          0.1159
         ],
         [
           0.72,
-          0.1209
+          0.1159
         ],
         [
           0.73,
-          0.1209
+          0.1159
         ],
         [
           0.74,
-          0.1209
+          0.1159
         ],
         [
           0.75,
-          0.1209
+          0.1159
         ],
         [
           0.76,
-          0.1209
+          0.1159
         ],
         [
           0.77,
-          0.1209
+          0.1159
         ],
         [
           0.78,
-          0.1209
+          0.1159
         ],
         [
           0.79,
-          0.1209
+          0.1159
         ],
         [
           0.8,
-          0.1209
+          0.1159
         ],
         [
           0.81,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.82,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.83,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.84,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.85,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.86,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.87,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.88,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.89,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.9,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.91,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.92,
-          0.1099
+          0.10869999999999999
         ],
         [
           0.93,
-          0.0989
+          0.1014
         ],
         [
           0.94,
-          0.0989
+          0.1014
         ],
         [
           0.95,
-          0.0989
+          0.1014
         ],
         [
           0.96,
-          0.0989
+          0.1014
         ],
         [
           0.97,
-          0.0989
+          0.1014
         ],
         [
           0.98,
-          0.0659
+          0.0652
         ],
         [
           0.99,
-          0.0659
+          0.0652
         ],
         [
           1.0,
-          0.0659
+          0.0652
         ]
       ],
-      "score": 0.907
+      "score": 0.89
     },
     {
       "video_id": "qKKRXe0rcC0",
-      "age_days": 3,
+      "age_days": 4,
       "topic": "How do meteorologists measure runway visibility during dense winter fog?",
       "title": "How Airports Measure Runway Fog With Lasers",
       "features": {
@@ -7639,11 +7639,11 @@
       "engagedViews": 2,
       "views_3d": 4,
       "retention": [],
-      "score": 0.416
+      "score": 0.411
     },
     {
       "video_id": "4FJ0qfrNyb0",
-      "age_days": 3,
+      "age_days": 4,
       "topic": "Why does capsaicin in spicy food trick your brain into feeling actual physical heat?",
       "title": "Why Spicy Food Feels Like Real Fire",
       "features": {
@@ -7659,7 +7659,7 @@
         },
         "category": "food_chemistry"
       },
-      "views": 124,
+      "views": 128,
       "estimatedMinutesWatched": 30,
       "averageViewDuration": 28,
       "averageViewPercentage": 52.31,
@@ -7668,7 +7668,7 @@
       "comments": 0,
       "subscribersGained": 0,
       "engagedViews": 60,
-      "views_3d": 124,
+      "views_3d": 128,
       "hook_hold": 1.2542,
       "mid_hold": 0.4407,
       "end_hold": 0.322,
@@ -8075,7 +8075,7 @@
           0.28809999999999997
         ]
       ],
-      "score": 0.874
+      "score": 0.862
     },
     {
       "video_id": "MCWg6-0s9vc",
@@ -8095,56 +8095,56 @@
         },
         "category": "everyday_objects"
       },
-      "views": 98,
-      "estimatedMinutesWatched": 15,
+      "views": 115,
+      "estimatedMinutesWatched": 17,
       "averageViewDuration": 16,
-      "averageViewPercentage": 35.61,
+      "averageViewPercentage": 34.17,
       "likes": 0,
       "shares": 0,
       "comments": 0,
       "subscribersGained": 0,
-      "engagedViews": 49,
-      "views_3d": 98,
-      "hook_hold": 1.0204,
-      "mid_hold": 0.2245,
-      "end_hold": 0.102,
+      "engagedViews": 57,
+      "views_3d": 115,
+      "hook_hold": 1.0175,
+      "mid_hold": 0.193,
+      "end_hold": 0.0877,
       "biggest_drop_at": 0.17,
       "retention": [
         [
           0.01,
-          1.0816
+          1.0702
         ],
         [
           0.02,
-          1.0816
+          1.0702
         ],
         [
           0.03,
-          1.0816
+          1.0702
         ],
         [
           0.04,
-          1.0612000000000001
+          1.0526
         ],
         [
           0.05,
-          1.0204
+          1.0175
         ],
         [
           0.06,
-          1.0204
+          1.0175
         ],
         [
           0.07,
-          1.0204
+          1.0175
         ],
         [
           0.08,
-          1.0204
+          1.0175
         ],
         [
           0.09,
-          1.0204
+          1.0175
         ],
         [
           0.1,
@@ -8152,366 +8152,366 @@
         ],
         [
           0.11,
-          0.9388
+          0.9473999999999999
         ],
         [
           0.12,
-          0.8776
+          0.8946999999999999
         ],
         [
           0.13,
-          0.8367
+          0.8595999999999999
         ],
         [
           0.14,
-          0.8162999999999999
+          0.8421
         ],
         [
           0.15,
-          0.7755
+          0.807
         ],
         [
           0.16,
-          0.7347
+          0.7544
         ],
         [
           0.17,
-          0.6327
+          0.6491
         ],
         [
           0.18,
-          0.6122
+          0.6315999999999999
         ],
         [
           0.19,
-          0.6122
+          0.614
         ],
         [
           0.2,
-          0.6122
+          0.614
         ],
         [
           0.21,
-          0.5918
+          0.5789
         ],
         [
           0.22,
-          0.5714
+          0.5439
         ],
         [
           0.23,
-          0.551
+          0.5088
         ],
         [
           0.24,
-          0.5306000000000001
+          0.49119999999999997
         ],
         [
           0.25,
-          0.48979999999999996
+          0.4561
         ],
         [
           0.26,
-          0.4082
+          0.386
         ],
         [
           0.27,
-          0.36729999999999996
+          0.35090000000000005
         ],
         [
           0.28,
-          0.36729999999999996
+          0.35090000000000005
         ],
         [
           0.29,
-          0.36729999999999996
+          0.35090000000000005
         ],
         [
           0.3,
-          0.3469
+          0.3333
         ],
         [
           0.31,
-          0.3265
+          0.31579999999999997
         ],
         [
           0.32,
-          0.3061
+          0.2982
         ],
         [
           0.33,
-          0.3061
+          0.2982
         ],
         [
           0.34,
-          0.3061
+          0.2982
         ],
         [
           0.35,
-          0.3061
+          0.2982
         ],
         [
           0.36,
-          0.2857
+          0.2807
         ],
         [
           0.37,
-          0.2857
+          0.2807
         ],
         [
           0.38,
-          0.2857
+          0.2807
         ],
         [
           0.39,
-          0.26530000000000004
+          0.2632
         ],
         [
           0.4,
-          0.26530000000000004
+          0.2632
         ],
         [
           0.41,
-          0.26530000000000004
+          0.2632
         ],
         [
           0.42,
-          0.26530000000000004
+          0.2632
         ],
         [
           0.43,
-          0.26530000000000004
+          0.2632
         ],
         [
           0.44,
-          0.24489999999999998
+          0.24559999999999998
         ],
         [
           0.45,
-          0.24489999999999998
+          0.24559999999999998
         ],
         [
           0.46,
-          0.2245
+          0.2281
         ],
         [
           0.47,
-          0.2245
+          0.21050000000000002
         ],
         [
           0.48,
-          0.2245
+          0.21050000000000002
         ],
         [
           0.49,
-          0.2245
+          0.21050000000000002
         ],
         [
           0.5,
-          0.2245
+          0.193
         ],
         [
           0.51,
-          0.2245
+          0.193
         ],
         [
           0.52,
-          0.2245
+          0.193
         ],
         [
           0.53,
-          0.2245
+          0.193
         ],
         [
           0.54,
-          0.2245
+          0.193
         ],
         [
           0.55,
-          0.2245
+          0.193
         ],
         [
           0.56,
-          0.2245
+          0.193
         ],
         [
           0.57,
-          0.2245
+          0.193
         ],
         [
           0.58,
-          0.2245
+          0.193
         ],
         [
           0.59,
-          0.2245
+          0.193
         ],
         [
           0.6,
-          0.2245
+          0.193
         ],
         [
           0.61,
-          0.2245
+          0.193
         ],
         [
           0.62,
-          0.2245
+          0.193
         ],
         [
           0.63,
-          0.2245
+          0.193
         ],
         [
           0.64,
-          0.2245
+          0.193
         ],
         [
           0.65,
-          0.2245
+          0.193
         ],
         [
           0.66,
-          0.2245
+          0.193
         ],
         [
           0.67,
-          0.2245
+          0.193
         ],
         [
           0.68,
-          0.2245
+          0.193
         ],
         [
           0.69,
-          0.2245
+          0.193
         ],
         [
           0.7,
-          0.2245
+          0.193
         ],
         [
           0.71,
-          0.2041
+          0.1754
         ],
         [
           0.72,
-          0.2041
+          0.1754
         ],
         [
           0.73,
-          0.2041
+          0.1754
         ],
         [
           0.74,
-          0.1837
+          0.15789999999999998
         ],
         [
           0.75,
-          0.1837
+          0.15789999999999998
         ],
         [
           0.76,
-          0.1837
+          0.15789999999999998
         ],
         [
           0.77,
-          0.1837
+          0.15789999999999998
         ],
         [
           0.78,
-          0.1837
+          0.15789999999999998
         ],
         [
           0.79,
-          0.16329999999999997
+          0.1404
         ],
         [
           0.8,
-          0.16329999999999997
+          0.1404
         ],
         [
           0.81,
-          0.16329999999999997
+          0.1404
         ],
         [
           0.82,
-          0.12240000000000001
+          0.10529999999999999
         ],
         [
           0.83,
-          0.12240000000000001
+          0.10529999999999999
         ],
         [
           0.84,
-          0.12240000000000001
+          0.10529999999999999
         ],
         [
           0.85,
-          0.12240000000000001
+          0.10529999999999999
         ],
         [
           0.86,
-          0.12240000000000001
+          0.10529999999999999
         ],
         [
           0.87,
-          0.12240000000000001
+          0.10529999999999999
         ],
         [
           0.88,
-          0.12240000000000001
+          0.10529999999999999
         ],
         [
           0.89,
-          0.12240000000000001
+          0.10529999999999999
         ],
         [
           0.9,
-          0.12240000000000001
+          0.10529999999999999
         ],
         [
           0.91,
-          0.102
+          0.0877
         ],
         [
           0.92,
-          0.102
+          0.0877
         ],
         [
           0.93,
-          0.102
+          0.0877
         ],
         [
           0.94,
-          0.102
+          0.0877
         ],
         [
           0.95,
-          0.102
+          0.0877
         ],
         [
           0.96,
-          0.102
+          0.0877
         ],
         [
           0.97,
-          0.102
+          0.0877
         ],
         [
           0.98,
-          0.102
+          0.0877
         ],
         [
           0.99,
-          0.102
+          0.0877
         ],
         [
           1.0,
-          0.0816
+          0.0702
         ]
       ],
-      "score": 0.83
+      "score": 0.801
     },
     {
       "video_id": "Co4_3Olq95k",
@@ -8531,423 +8531,1771 @@
         },
         "category": "space"
       },
-      "views": 158,
+      "views": 162,
       "estimatedMinutesWatched": 40,
       "averageViewDuration": 26,
-      "averageViewPercentage": 49.32,
+      "averageViewPercentage": 49.1,
       "likes": 2,
       "shares": 0,
       "comments": 0,
       "subscribersGained": 0,
-      "engagedViews": 87,
-      "views_3d": 158,
-      "hook_hold": 1.1723999999999999,
-      "mid_hold": 0.3563,
-      "end_hold": 0.2989,
+      "engagedViews": 88,
+      "views_3d": 162,
+      "hook_hold": 1.1704999999999999,
+      "mid_hold": 0.35229999999999995,
+      "end_hold": 0.2955,
       "biggest_drop_at": 0.12,
       "retention": [
         [
           0.01,
-          1.2759
+          1.2727
         ],
         [
           0.02,
-          1.2529000000000001
+          1.25
         ],
         [
           0.03,
-          1.2299
+          1.2273
         ],
         [
           0.04,
-          1.2069
+          1.2045000000000001
         ],
         [
           0.05,
-          1.1723999999999999
+          1.1704999999999999
         ],
         [
           0.06,
-          1.1723999999999999
+          1.1704999999999999
         ],
         [
           0.07,
-          1.1609
+          1.1591
         ],
         [
           0.08,
-          1.1609
+          1.1591
         ],
         [
           0.09,
-          1.1149
+          1.1136
         ],
         [
           0.1,
-          1.046
+          1.0454999999999999
         ],
         [
           0.11,
-          0.977
+          0.9773000000000001
         ],
         [
           0.12,
-          0.8966
+          0.8976999999999999
         ],
         [
           0.13,
-          0.8506
+          0.8523000000000001
         ],
         [
           0.14,
-          0.7931
+          0.7955
         ],
         [
           0.15,
-          0.7585999999999999
+          0.7614
         ],
         [
           0.16,
-          0.7356
+          0.7386
         ],
         [
           0.17,
-          0.7011
+          0.7045
         ],
         [
           0.18,
-          0.7011
+          0.7045
         ],
         [
           0.19,
-          0.6781999999999999
+          0.6818000000000001
         ],
         [
           0.2,
-          0.6667000000000001
+          0.6705
         ],
         [
           0.21,
-          0.6667000000000001
+          0.6705
         ],
         [
           0.22,
-          0.6667000000000001
+          0.6705
         ],
         [
           0.23,
-          0.6667000000000001
+          0.6705
         ],
         [
           0.24,
-          0.6437
+          0.6476999999999999
         ],
         [
           0.25,
-          0.6322
+          0.6364
         ],
         [
           0.26,
-          0.6322
+          0.6364
         ],
         [
           0.27,
-          0.6207
+          0.625
         ],
         [
           0.28,
-          0.5861999999999999
+          0.5909
         ],
         [
           0.29,
-          0.5747
+          0.5795
         ],
         [
           0.3,
-          0.5402
+          0.5455
         ],
         [
           0.31,
-          0.5172
+          0.5114
         ],
         [
           0.32,
-          0.4943
+          0.4886
         ],
         [
           0.33,
-          0.4943
+          0.4886
         ],
         [
           0.34,
-          0.4598
+          0.4545
         ],
         [
           0.35,
-          0.4483
+          0.4432
         ],
         [
           0.36,
-          0.4483
+          0.4432
         ],
         [
           0.37,
-          0.4253
+          0.4205
         ],
         [
           0.38,
-          0.4253
+          0.4205
         ],
         [
           0.39,
-          0.4138
+          0.40909999999999996
         ],
         [
           0.4,
-          0.4138
+          0.40909999999999996
         ],
         [
           0.41,
-          0.3908
+          0.3864
         ],
         [
           0.42,
-          0.37929999999999997
+          0.375
         ],
         [
           0.43,
-          0.3678
+          0.3636
         ],
         [
           0.44,
-          0.3563
+          0.35229999999999995
         ],
         [
           0.45,
-          0.3563
+          0.35229999999999995
         ],
         [
           0.46,
-          0.3563
+          0.35229999999999995
         ],
         [
           0.47,
-          0.3563
+          0.35229999999999995
         ],
         [
           0.48,
-          0.3563
+          0.35229999999999995
         ],
         [
           0.49,
-          0.3563
+          0.35229999999999995
         ],
         [
           0.5,
-          0.3563
+          0.35229999999999995
         ],
         [
           0.51,
-          0.3563
+          0.35229999999999995
         ],
         [
           0.52,
-          0.3333
+          0.3295
         ],
         [
           0.53,
-          0.3333
+          0.3295
         ],
         [
           0.54,
-          0.3333
+          0.3295
         ],
         [
           0.55,
-          0.3333
+          0.3295
         ],
         [
           0.56,
-          0.3333
+          0.3295
         ],
         [
           0.57,
-          0.3333
+          0.3295
         ],
         [
           0.58,
-          0.3333
+          0.3295
         ],
         [
           0.59,
-          0.3333
+          0.3295
         ],
         [
           0.6,
-          0.3333
+          0.3295
         ],
         [
           0.61,
-          0.3333
+          0.3295
         ],
         [
           0.62,
-          0.3333
+          0.3295
         ],
         [
           0.63,
-          0.3333
+          0.3295
         ],
         [
           0.64,
-          0.3333
+          0.3295
         ],
         [
           0.65,
-          0.3333
+          0.3295
         ],
         [
           0.66,
-          0.3333
+          0.3295
         ],
         [
           0.67,
-          0.3333
+          0.3295
         ],
         [
           0.68,
-          0.3333
+          0.3295
         ],
         [
           0.69,
-          0.3218
+          0.3182
         ],
         [
           0.7,
-          0.3218
+          0.3182
         ],
         [
           0.71,
-          0.3218
+          0.3182
         ],
         [
           0.72,
-          0.3218
+          0.3182
         ],
         [
           0.73,
-          0.3218
+          0.3182
         ],
         [
           0.74,
-          0.3218
+          0.3182
         ],
         [
           0.75,
-          0.3218
+          0.3182
         ],
         [
           0.76,
-          0.3218
+          0.3182
         ],
         [
           0.77,
-          0.3218
+          0.3182
         ],
         [
           0.78,
-          0.3218
+          0.3182
         ],
         [
           0.79,
-          0.3218
+          0.3182
         ],
         [
           0.8,
-          0.3218
+          0.3182
         ],
         [
           0.81,
-          0.3218
+          0.3182
         ],
         [
           0.82,
-          0.3218
+          0.3182
         ],
         [
           0.83,
-          0.3218
+          0.3182
         ],
         [
           0.84,
-          0.3218
+          0.3182
         ],
         [
           0.85,
-          0.3218
+          0.3182
         ],
         [
           0.86,
-          0.3218
+          0.3182
         ],
         [
           0.87,
-          0.3218
+          0.3182
         ],
         [
           0.88,
-          0.3218
+          0.3182
         ],
         [
           0.89,
-          0.3218
+          0.3182
         ],
         [
           0.9,
-          0.3218
+          0.3182
         ],
         [
           0.91,
-          0.3218
+          0.3182
         ],
         [
           0.92,
-          0.3218
+          0.3182
         ],
         [
           0.93,
-          0.3218
+          0.3182
         ],
         [
           0.94,
-          0.2989
+          0.2955
         ],
         [
           0.95,
-          0.2989
+          0.2955
         ],
         [
           0.96,
-          0.2989
+          0.2955
         ],
         [
           0.97,
-          0.2989
+          0.2955
         ],
         [
           0.98,
-          0.2989
+          0.2955
         ],
         [
           0.99,
-          0.2989
+          0.2955
         ],
         [
           1.0,
-          0.2989
+          0.2955
         ]
       ],
-      "score": 0.9
+      "score": 0.884
+    },
+    {
+      "video_id": "bIlWuIV4pOo",
+      "age_days": 3,
+      "topic": "How can sound actually cancel out other sound using more sound?",
+      "title": "Why Your Headphones Can Make Noise Louder",
+      "features": {
+        "hook": "Your headphones can actually make noise louder",
+        "hook_type": "stakes",
+        "trend_source": "evergreen",
+        "words": 141,
+        "duration_s": 53.28,
+        "voice": "en-IN-NeerjaNeural",
+        "music": "inspired.mp3",
+        "experiment": {
+          "hook_type": "stakes"
+        },
+        "category": "history_inventions"
+      },
+      "views": 36,
+      "estimatedMinutesWatched": 3,
+      "averageViewDuration": 14,
+      "averageViewPercentage": 26.82,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 13,
+      "views_3d": 36,
+      "hook_hold": 1.0769,
+      "mid_hold": 0.07690000000000001,
+      "end_hold": 0.07690000000000001,
+      "biggest_drop_at": 0.12,
+      "retention": [
+        [
+          0.01,
+          1.0769
+        ],
+        [
+          0.02,
+          1.0769
+        ],
+        [
+          0.03,
+          1.0769
+        ],
+        [
+          0.04,
+          1.0769
+        ],
+        [
+          0.05,
+          1.0769
+        ],
+        [
+          0.06,
+          1.0769
+        ],
+        [
+          0.07,
+          1.0769
+        ],
+        [
+          0.08,
+          1.0769
+        ],
+        [
+          0.09,
+          0.9231
+        ],
+        [
+          0.1,
+          0.9231
+        ],
+        [
+          0.11,
+          0.8462000000000001
+        ],
+        [
+          0.12,
+          0.6923
+        ],
+        [
+          0.13,
+          0.6923
+        ],
+        [
+          0.14,
+          0.6154
+        ],
+        [
+          0.15,
+          0.6154
+        ],
+        [
+          0.16,
+          0.5385
+        ],
+        [
+          0.17,
+          0.5385
+        ],
+        [
+          0.18,
+          0.5385
+        ],
+        [
+          0.19,
+          0.5385
+        ],
+        [
+          0.2,
+          0.46149999999999997
+        ],
+        [
+          0.21,
+          0.46149999999999997
+        ],
+        [
+          0.22,
+          0.46149999999999997
+        ],
+        [
+          0.23,
+          0.46149999999999997
+        ],
+        [
+          0.24,
+          0.46149999999999997
+        ],
+        [
+          0.25,
+          0.3846
+        ],
+        [
+          0.26,
+          0.3846
+        ],
+        [
+          0.27,
+          0.3077
+        ],
+        [
+          0.28,
+          0.3077
+        ],
+        [
+          0.29,
+          0.3077
+        ],
+        [
+          0.3,
+          0.3077
+        ],
+        [
+          0.31,
+          0.23079999999999998
+        ],
+        [
+          0.32,
+          0.23079999999999998
+        ],
+        [
+          0.33,
+          0.23079999999999998
+        ],
+        [
+          0.34,
+          0.23079999999999998
+        ],
+        [
+          0.35,
+          0.23079999999999998
+        ],
+        [
+          0.36,
+          0.15380000000000002
+        ],
+        [
+          0.37,
+          0.15380000000000002
+        ],
+        [
+          0.38,
+          0.15380000000000002
+        ],
+        [
+          0.39,
+          0.15380000000000002
+        ],
+        [
+          0.4,
+          0.15380000000000002
+        ],
+        [
+          0.41,
+          0.15380000000000002
+        ],
+        [
+          0.42,
+          0.15380000000000002
+        ],
+        [
+          0.43,
+          0.15380000000000002
+        ],
+        [
+          0.44,
+          0.15380000000000002
+        ],
+        [
+          0.45,
+          0.15380000000000002
+        ],
+        [
+          0.46,
+          0.15380000000000002
+        ],
+        [
+          0.47,
+          0.15380000000000002
+        ],
+        [
+          0.48,
+          0.07690000000000001
+        ],
+        [
+          0.49,
+          0.07690000000000001
+        ],
+        [
+          0.5,
+          0.07690000000000001
+        ],
+        [
+          0.51,
+          0.07690000000000001
+        ],
+        [
+          0.52,
+          0.07690000000000001
+        ],
+        [
+          0.53,
+          0.07690000000000001
+        ],
+        [
+          0.54,
+          0.07690000000000001
+        ],
+        [
+          0.55,
+          0.07690000000000001
+        ],
+        [
+          0.56,
+          0.07690000000000001
+        ],
+        [
+          0.57,
+          0.07690000000000001
+        ],
+        [
+          0.58,
+          0.07690000000000001
+        ],
+        [
+          0.59,
+          0.07690000000000001
+        ],
+        [
+          0.6,
+          0.07690000000000001
+        ],
+        [
+          0.61,
+          0.07690000000000001
+        ],
+        [
+          0.62,
+          0.07690000000000001
+        ],
+        [
+          0.63,
+          0.07690000000000001
+        ],
+        [
+          0.64,
+          0.07690000000000001
+        ],
+        [
+          0.65,
+          0.07690000000000001
+        ],
+        [
+          0.66,
+          0.07690000000000001
+        ],
+        [
+          0.67,
+          0.07690000000000001
+        ],
+        [
+          0.68,
+          0.07690000000000001
+        ],
+        [
+          0.69,
+          0.07690000000000001
+        ],
+        [
+          0.7,
+          0.07690000000000001
+        ],
+        [
+          0.71,
+          0.07690000000000001
+        ],
+        [
+          0.72,
+          0.07690000000000001
+        ],
+        [
+          0.73,
+          0.07690000000000001
+        ],
+        [
+          0.74,
+          0.07690000000000001
+        ],
+        [
+          0.75,
+          0.07690000000000001
+        ],
+        [
+          0.76,
+          0.07690000000000001
+        ],
+        [
+          0.77,
+          0.07690000000000001
+        ],
+        [
+          0.78,
+          0.07690000000000001
+        ],
+        [
+          0.79,
+          0.07690000000000001
+        ],
+        [
+          0.8,
+          0.07690000000000001
+        ],
+        [
+          0.81,
+          0.07690000000000001
+        ],
+        [
+          0.82,
+          0.07690000000000001
+        ],
+        [
+          0.83,
+          0.07690000000000001
+        ],
+        [
+          0.84,
+          0.07690000000000001
+        ],
+        [
+          0.85,
+          0.07690000000000001
+        ],
+        [
+          0.86,
+          0.07690000000000001
+        ],
+        [
+          0.87,
+          0.07690000000000001
+        ],
+        [
+          0.88,
+          0.07690000000000001
+        ],
+        [
+          0.89,
+          0.07690000000000001
+        ],
+        [
+          0.9,
+          0.07690000000000001
+        ],
+        [
+          0.91,
+          0.07690000000000001
+        ],
+        [
+          0.92,
+          0.07690000000000001
+        ],
+        [
+          0.93,
+          0.07690000000000001
+        ],
+        [
+          0.94,
+          0.07690000000000001
+        ],
+        [
+          0.95,
+          0.07690000000000001
+        ],
+        [
+          0.96,
+          0.07690000000000001
+        ],
+        [
+          0.97,
+          0.07690000000000001
+        ],
+        [
+          0.98,
+          0.07690000000000001
+        ],
+        [
+          0.99,
+          0.07690000000000001
+        ],
+        [
+          1.0,
+          0.07690000000000001
+        ]
+      ],
+      "score": 0.723
+    },
+    {
+      "video_id": "qJ4204AbWpw",
+      "age_days": 3,
+      "topic": "How do stadium floodlights mimic natural daylight using physics?",
+      "title": "Stadium Floodlights Kaise Daylight Copy Karte Hain?",
+      "features": {
+        "hook": "स्टेडियम की लाइट्स रात में दोपहर जैसी लगती हैं।",
+        "hook_type": "stakes",
+        "trend_source": "google_trends",
+        "words": 98,
+        "duration_s": 37.43,
+        "voice": "hi-IN-SwaraNeural",
+        "music": "inspired.mp3",
+        "experiment": {
+          "length": "short",
+          "hook_type": "stakes",
+          "voice": "hi-IN-SwaraNeural"
+        },
+        "category": "sports",
+        "language": "hinglish"
+      },
+      "views": 3,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 5,
+      "averageViewPercentage": 13.68,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 1,
+      "views_3d": 3,
+      "retention": [],
+      "score": 0.243
+    },
+    {
+      "video_id": "ppPGA-yOci0",
+      "age_days": 3,
+      "topic": "How do super overs break cricket ties mathematically?",
+      "title": "Super Over Tie Breaker Kaise Kaam Karta Hai",
+      "features": {
+        "hook": "टाई होने पर मैच हार सकते हो?",
+        "hook_type": "stakes",
+        "trend_source": "google_trends",
+        "words": 96,
+        "duration_s": 34.85,
+        "voice": "hi-IN-MadhurNeural",
+        "music": "wallpaper.mp3",
+        "experiment": {
+          "length": "short",
+          "hook_type": "stakes",
+          "voice": "hi-IN-MadhurNeural"
+        },
+        "category": "sports",
+        "language": "hinglish"
+      },
+      "views": 1169,
+      "estimatedMinutesWatched": 185,
+      "averageViewDuration": 17,
+      "averageViewPercentage": 50.74999999999999,
+      "likes": 10,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 534,
+      "views_3d": 1169,
+      "hook_hold": 1.0824,
+      "mid_hold": 0.43450000000000005,
+      "end_hold": 0.22469999999999998,
+      "biggest_drop_at": 0.13,
+      "retention": [
+        [
+          0.01,
+          1.1723000000000001
+        ],
+        [
+          0.02,
+          1.1554
+        ],
+        [
+          0.03,
+          1.1217
+        ],
+        [
+          0.04,
+          1.0955
+        ],
+        [
+          0.05,
+          1.0824
+        ],
+        [
+          0.06,
+          1.073
+        ],
+        [
+          0.07,
+          1.0693000000000001
+        ],
+        [
+          0.08,
+          1.0637
+        ],
+        [
+          0.09,
+          1.0618
+        ],
+        [
+          0.1,
+          1.0506
+        ],
+        [
+          0.11,
+          1.0449
+        ],
+        [
+          0.12,
+          1.0412000000000001
+        ],
+        [
+          0.13,
+          0.9756999999999999
+        ],
+        [
+          0.14,
+          0.9401
+        ],
+        [
+          0.15,
+          0.9007
+        ],
+        [
+          0.16,
+          0.8614
+        ],
+        [
+          0.17,
+          0.8201999999999999
+        ],
+        [
+          0.18,
+          0.7903
+        ],
+        [
+          0.19,
+          0.7397
+        ],
+        [
+          0.2,
+          0.7172
+        ],
+        [
+          0.21,
+          0.7021999999999999
+        ],
+        [
+          0.22,
+          0.691
+        ],
+        [
+          0.23,
+          0.6835
+        ],
+        [
+          0.24,
+          0.6685
+        ],
+        [
+          0.25,
+          0.6498
+        ],
+        [
+          0.26,
+          0.6386
+        ],
+        [
+          0.27,
+          0.6067
+        ],
+        [
+          0.28,
+          0.5805
+        ],
+        [
+          0.29,
+          0.5581
+        ],
+        [
+          0.3,
+          0.5468
+        ],
+        [
+          0.31,
+          0.5431
+        ],
+        [
+          0.32,
+          0.5375
+        ],
+        [
+          0.33,
+          0.5281
+        ],
+        [
+          0.34,
+          0.515
+        ],
+        [
+          0.35,
+          0.5019
+        ],
+        [
+          0.36,
+          0.49810000000000004
+        ],
+        [
+          0.37,
+          0.49439999999999995
+        ],
+        [
+          0.38,
+          0.49060000000000004
+        ],
+        [
+          0.39,
+          0.485
+        ],
+        [
+          0.4,
+          0.4813
+        ],
+        [
+          0.41,
+          0.4757
+        ],
+        [
+          0.42,
+          0.47
+        ],
+        [
+          0.43,
+          0.47
+        ],
+        [
+          0.44,
+          0.4644
+        ],
+        [
+          0.45,
+          0.4625
+        ],
+        [
+          0.46,
+          0.4551
+        ],
+        [
+          0.47,
+          0.44939999999999997
+        ],
+        [
+          0.48,
+          0.4457
+        ],
+        [
+          0.49,
+          0.4382
+        ],
+        [
+          0.5,
+          0.43450000000000005
+        ],
+        [
+          0.51,
+          0.4326
+        ],
+        [
+          0.52,
+          0.4288
+        ],
+        [
+          0.53,
+          0.42700000000000005
+        ],
+        [
+          0.54,
+          0.42700000000000005
+        ],
+        [
+          0.55,
+          0.4232
+        ],
+        [
+          0.56,
+          0.4139
+        ],
+        [
+          0.57,
+          0.39890000000000003
+        ],
+        [
+          0.58,
+          0.3914
+        ],
+        [
+          0.59,
+          0.3858
+        ],
+        [
+          0.6,
+          0.37829999999999997
+        ],
+        [
+          0.61,
+          0.36329999999999996
+        ],
+        [
+          0.62,
+          0.36329999999999996
+        ],
+        [
+          0.63,
+          0.3614
+        ],
+        [
+          0.64,
+          0.35960000000000003
+        ],
+        [
+          0.65,
+          0.3577
+        ],
+        [
+          0.66,
+          0.35960000000000003
+        ],
+        [
+          0.67,
+          0.3577
+        ],
+        [
+          0.68,
+          0.3577
+        ],
+        [
+          0.69,
+          0.3521
+        ],
+        [
+          0.7,
+          0.3483
+        ],
+        [
+          0.71,
+          0.3483
+        ],
+        [
+          0.72,
+          0.3446
+        ],
+        [
+          0.73,
+          0.33899999999999997
+        ],
+        [
+          0.74,
+          0.33520000000000005
+        ],
+        [
+          0.75,
+          0.32770000000000005
+        ],
+        [
+          0.76,
+          0.324
+        ],
+        [
+          0.77,
+          0.324
+        ],
+        [
+          0.78,
+          0.324
+        ],
+        [
+          0.79,
+          0.324
+        ],
+        [
+          0.8,
+          0.3184
+        ],
+        [
+          0.81,
+          0.3109
+        ],
+        [
+          0.82,
+          0.3015
+        ],
+        [
+          0.83,
+          0.2978
+        ],
+        [
+          0.84,
+          0.2921
+        ],
+        [
+          0.85,
+          0.2828
+        ],
+        [
+          0.86,
+          0.2809
+        ],
+        [
+          0.87,
+          0.2753
+        ],
+        [
+          0.88,
+          0.2734
+        ],
+        [
+          0.89,
+          0.27149999999999996
+        ],
+        [
+          0.9,
+          0.2697
+        ],
+        [
+          0.91,
+          0.264
+        ],
+        [
+          0.92,
+          0.2622
+        ],
+        [
+          0.93,
+          0.2491
+        ],
+        [
+          0.94,
+          0.2397
+        ],
+        [
+          0.95,
+          0.22469999999999998
+        ],
+        [
+          0.96,
+          0.21719999999999998
+        ],
+        [
+          0.97,
+          0.21350000000000002
+        ],
+        [
+          0.98,
+          0.2116
+        ],
+        [
+          0.99,
+          0.2097
+        ],
+        [
+          1.0,
+          0.2097
+        ]
+      ],
+      "score": 0.971
+    },
+    {
+      "video_id": "6hytbQUyNjo",
+      "age_days": 3,
+      "topic": "How do streaming platforms mathematically calculate your music taste profile to find your 'Audio Twin'?",
+      "title": "Spotify Audio Twin Kaise Milta Hai",
+      "features": {
+        "hook": "तेरा म्यूज़िक टेस्ट किसी स्ट्रेंजर से मैच हो सकता है",
+        "hook_type": "stakes",
+        "trend_source": "google_trends",
+        "words": 93,
+        "duration_s": 36.2,
+        "voice": "hi-IN-MadhurNeural",
+        "music": "floating-cities.mp3",
+        "experiment": {
+          "length": "short",
+          "hook_type": "stakes",
+          "voice": "hi-IN-MadhurNeural"
+        },
+        "category": "ai_software",
+        "language": "hinglish"
+      },
+      "views": 120,
+      "estimatedMinutesWatched": 8,
+      "averageViewDuration": 11,
+      "averageViewPercentage": 29.98,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 33,
+      "views_3d": 120,
+      "hook_hold": 0.9688,
+      "mid_hold": 0.125,
+      "end_hold": 0.0625,
+      "biggest_drop_at": 0.16,
+      "retention": [
+        [
+          0.01,
+          1.0312999999999999
+        ],
+        [
+          0.02,
+          1.0312999999999999
+        ],
+        [
+          0.03,
+          1.0
+        ],
+        [
+          0.04,
+          0.9688
+        ],
+        [
+          0.05,
+          0.9688
+        ],
+        [
+          0.06,
+          0.9688
+        ],
+        [
+          0.07,
+          0.9375
+        ],
+        [
+          0.08,
+          0.9375
+        ],
+        [
+          0.09,
+          0.9375
+        ],
+        [
+          0.1,
+          0.9375
+        ],
+        [
+          0.11,
+          0.9063
+        ],
+        [
+          0.12,
+          0.9063
+        ],
+        [
+          0.13,
+          0.875
+        ],
+        [
+          0.14,
+          0.875
+        ],
+        [
+          0.15,
+          0.7813
+        ],
+        [
+          0.16,
+          0.6875
+        ],
+        [
+          0.17,
+          0.6563
+        ],
+        [
+          0.18,
+          0.5938
+        ],
+        [
+          0.19,
+          0.5625
+        ],
+        [
+          0.2,
+          0.5313
+        ],
+        [
+          0.21,
+          0.5
+        ],
+        [
+          0.22,
+          0.5
+        ],
+        [
+          0.23,
+          0.5
+        ],
+        [
+          0.24,
+          0.46880000000000005
+        ],
+        [
+          0.25,
+          0.46880000000000005
+        ],
+        [
+          0.26,
+          0.46880000000000005
+        ],
+        [
+          0.27,
+          0.46880000000000005
+        ],
+        [
+          0.28,
+          0.46880000000000005
+        ],
+        [
+          0.29,
+          0.5
+        ],
+        [
+          0.3,
+          0.5
+        ],
+        [
+          0.31,
+          0.5
+        ],
+        [
+          0.32,
+          0.4375
+        ],
+        [
+          0.33,
+          0.4375
+        ],
+        [
+          0.34,
+          0.4375
+        ],
+        [
+          0.35,
+          0.46880000000000005
+        ],
+        [
+          0.36,
+          0.40630000000000005
+        ],
+        [
+          0.37,
+          0.34380000000000005
+        ],
+        [
+          0.38,
+          0.3125
+        ],
+        [
+          0.39,
+          0.3125
+        ],
+        [
+          0.4,
+          0.3125
+        ],
+        [
+          0.41,
+          0.3125
+        ],
+        [
+          0.42,
+          0.2813
+        ],
+        [
+          0.43,
+          0.34380000000000005
+        ],
+        [
+          0.44,
+          0.2813
+        ],
+        [
+          0.45,
+          0.2813
+        ],
+        [
+          0.46,
+          0.2813
+        ],
+        [
+          0.47,
+          0.25
+        ],
+        [
+          0.48,
+          0.2188
+        ],
+        [
+          0.49,
+          0.1875
+        ],
+        [
+          0.5,
+          0.125
+        ],
+        [
+          0.51,
+          0.09380000000000001
+        ],
+        [
+          0.52,
+          0.09380000000000001
+        ],
+        [
+          0.53,
+          0.09380000000000001
+        ],
+        [
+          0.54,
+          0.09380000000000001
+        ],
+        [
+          0.55,
+          0.09380000000000001
+        ],
+        [
+          0.56,
+          0.125
+        ],
+        [
+          0.57,
+          0.125
+        ],
+        [
+          0.58,
+          0.125
+        ],
+        [
+          0.59,
+          0.125
+        ],
+        [
+          0.6,
+          0.09380000000000001
+        ],
+        [
+          0.61,
+          0.125
+        ],
+        [
+          0.62,
+          0.125
+        ],
+        [
+          0.63,
+          0.125
+        ],
+        [
+          0.64,
+          0.09380000000000001
+        ],
+        [
+          0.65,
+          0.09380000000000001
+        ],
+        [
+          0.66,
+          0.09380000000000001
+        ],
+        [
+          0.67,
+          0.09380000000000001
+        ],
+        [
+          0.68,
+          0.09380000000000001
+        ],
+        [
+          0.69,
+          0.09380000000000001
+        ],
+        [
+          0.7,
+          0.09380000000000001
+        ],
+        [
+          0.71,
+          0.09380000000000001
+        ],
+        [
+          0.72,
+          0.09380000000000001
+        ],
+        [
+          0.73,
+          0.09380000000000001
+        ],
+        [
+          0.74,
+          0.09380000000000001
+        ],
+        [
+          0.75,
+          0.09380000000000001
+        ],
+        [
+          0.76,
+          0.09380000000000001
+        ],
+        [
+          0.77,
+          0.09380000000000001
+        ],
+        [
+          0.78,
+          0.09380000000000001
+        ],
+        [
+          0.79,
+          0.09380000000000001
+        ],
+        [
+          0.8,
+          0.09380000000000001
+        ],
+        [
+          0.81,
+          0.09380000000000001
+        ],
+        [
+          0.82,
+          0.09380000000000001
+        ],
+        [
+          0.83,
+          0.09380000000000001
+        ],
+        [
+          0.84,
+          0.09380000000000001
+        ],
+        [
+          0.85,
+          0.09380000000000001
+        ],
+        [
+          0.86,
+          0.09380000000000001
+        ],
+        [
+          0.87,
+          0.09380000000000001
+        ],
+        [
+          0.88,
+          0.09380000000000001
+        ],
+        [
+          0.89,
+          0.09380000000000001
+        ],
+        [
+          0.9,
+          0.0625
+        ],
+        [
+          0.91,
+          0.0625
+        ],
+        [
+          0.92,
+          0.0625
+        ],
+        [
+          0.93,
+          0.0625
+        ],
+        [
+          0.94,
+          0.0625
+        ],
+        [
+          0.95,
+          0.0625
+        ],
+        [
+          0.96,
+          0.0625
+        ],
+        [
+          0.97,
+          0.0625
+        ],
+        [
+          0.98,
+          0.0625
+        ],
+        [
+          0.99,
+          0.0625
+        ],
+        [
+          1.0,
+          0.0625
+        ]
+      ],
+      "score": 0.81
     }
   ]
 }

@@ -1522,5 +1522,30 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-06T11:11:31+00:00",
+    "topic": "Why do dark black clothes absorb dramatically more solar heat than white clothes?",
+    "title": "Kale Kapde Dhoop Mein Kyun Garam?",
+    "run_id": "2026-12-06_why-do-dark-black-clothes-absorb-dramatically-more",
+    "youtube_id": "z2OBZyUGUY4",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "काले कपड़े धूप में इतना गर्म क्यों होते हैं?",
+      "hook_type": "question",
+      "trend_source": "youtube",
+      "words": 93,
+      "duration_s": 32.22,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "question",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
