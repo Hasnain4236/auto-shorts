@@ -1597,5 +1597,30 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-06T23:07:24+00:00",
+    "topic": "How do magnetic fields deflect charged particles in particle accelerators and space?",
+    "title": "Ye Adrishya Takat Particles Ko Modti Hai",
+    "run_id": "2026-12-06_how-do-magnetic-fields-deflect-charged-particles-i",
+    "youtube_id": "j4P9QTNNTY0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ये अदृश्य ताकत पार्टिकल को मोड़ती है",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 96,
+      "duration_s": 35.87,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
