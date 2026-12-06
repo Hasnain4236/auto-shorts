@@ -1572,5 +1572,30 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-06T18:59:32+00:00",
+    "topic": "Why do microwaves heat up the water inside your food while leaving the plate cool?",
+    "title": "Microwave Mein Plate Thandi Kyun Rehti Hai?",
+    "run_id": "2026-12-06_why-do-microwaves-heat-up-the-water-inside-your-fo",
+    "youtube_id": "ndSxRuBPs10",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "प्लेट ठंडी, पर अंदर खाना उबलता है।",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 103,
+      "duration_s": 38.0,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
