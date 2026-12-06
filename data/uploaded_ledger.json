@@ -1547,5 +1547,30 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-06T17:48:03+00:00",
+    "topic": "What chemical chain reaction is triggered when you cut plant cells?",
+    "title": "Pyaaz Katne Se Aankhon Mein Jaln Kyun Hoti Hai?",
+    "run_id": "2026-12-06_what-chemical-chain-reaction-is-triggered-when-you",
+    "youtube_id": "eIJccwLchIg",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "प्याज़ काटते ही आंखों में तेज़ जलन क्यों होती है?",
+      "hook_type": "question",
+      "trend_source": "evergreen",
+      "words": 95,
+      "duration_s": 37.82,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "question",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
