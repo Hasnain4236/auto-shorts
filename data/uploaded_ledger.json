@@ -1622,5 +1622,30 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-07T12:19:24+00:00",
+    "topic": "How does scuffing one side of a cricket ball create dramatic reverse swing?",
+    "title": "Ek Kharoch Se Ball Ulti Mudti Hai?",
+    "run_id": "2026-12-07_how-does-scuffing-one-side-of-a-cricket-ball-creat",
+    "youtube_id": "J9yDfOuhFb4",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "क्या एक खरोंच से बॉल उल्टा मुड़ती है?",
+      "hook_type": "question",
+      "trend_source": "google_trends",
+      "words": 94,
+      "duration_s": 36.84,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "question",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
