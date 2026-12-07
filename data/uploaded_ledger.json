@@ -1647,5 +1647,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-07T16:34:35+00:00",
+    "topic": "Why does the seam of a cricket ball cause sudden direction changes?",
+    "title": "Cricket Ball Seam Kyun Mudti Hai",
+    "run_id": "2026-12-07_why-does-the-seam-of-a-cricket-ball-cause-sudden-d",
+    "youtube_id": "pbX7w7VtECA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Seam tilt can swing the ball, threatening your wicket",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 103,
+      "duration_s": 39.44,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
