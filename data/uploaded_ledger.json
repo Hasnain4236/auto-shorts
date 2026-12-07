@@ -1697,5 +1697,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-07T22:20:59+00:00",
+    "topic": "How does thermal energy transfer and mix in liquids?",
+    "title": "Garam Thanda Pani Kyun Nahi Mix Hota Turant",
+    "run_id": "2026-12-07_how-does-thermal-energy-transfer-and-mix-in-liquid",
+    "youtube_id": "AvPDz-Ldq10",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "चाय ठंडी होने में समय लगता है",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 94,
+      "duration_s": 37.18,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
