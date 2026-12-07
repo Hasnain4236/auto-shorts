@@ -1672,5 +1672,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-07T20:22:47+00:00",
+    "topic": "How does the Elo rating algorithm calculate rankings and win probabilities for teams?",
+    "title": "Elo Rating: 100 Points Ka Gap Matlab Kya?",
+    "run_id": "2026-12-07_how-does-the-elo-rating-algorithm-calculate-rankin",
+    "youtube_id": "HVcVjUUvSt0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक हार से तुम्हारी रैंक गिर जाएगी।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 102,
+      "duration_s": 38.53,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
