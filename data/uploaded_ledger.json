@@ -1722,5 +1722,30 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-08T00:12:01+00:00",
+    "topic": "How do physics engines simulate real-time vehicle suspension deformation over potholes?",
+    "title": "Truck Gadhe Mein Kyun Toot Ta Hai BeamNG",
+    "run_id": "2026-12-08_how-do-physics-engines-simulate-real-time-vehicle",
+    "youtube_id": "zPn4pZv4IUo",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "अदृश्य कंकाल कैसे बनाता है असली क्रैश",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 156,
+      "duration_s": 54.25,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "standard",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
