@@ -1797,5 +1797,30 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-08T20:59:29+00:00",
+    "topic": "How does VAR use optical tracking to judge handball offside decisions?",
+    "title": "Football VAR Kaise Kaam Karta Hai?",
+    "run_id": "2026-12-08_how-does-var-use-optical-tracking-to-judge-handbal",
+    "youtube_id": "w0dVfMx3mDE",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "क्या रोबोट रेफरी कभी गलत फैसला दे सकता है?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 111,
+      "duration_s": 38.03,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
