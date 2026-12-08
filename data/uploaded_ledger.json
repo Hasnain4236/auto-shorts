@@ -1772,5 +1772,30 @@
       "category": "history_inventions",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-08T16:11:51+00:00",
+    "topic": "How do candy factories control sugar crystallization to make glass-smooth hard candies?",
+    "title": "Candy Factory Ka Sugar Secret",
+    "run_id": "2026-12-08_how-do-candy-factories-control-sugar-crystallizati",
+    "youtube_id": "Y_FiA-ArbL0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Hard candy hits 160 °C",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 95,
+      "duration_s": 40.19,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
