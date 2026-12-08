@@ -1747,5 +1747,30 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-08T13:59:28+00:00",
+    "topic": "How does instant Polaroid film self-develop printed photos in seconds without liquid tanks?",
+    "title": "Instant Photo Seconds Mein Kaise Banti Hai?",
+    "run_id": "2026-12-08_how-does-instant-polaroid-film-self-develop-printe",
+    "youtube_id": "aKw9DPZtSvk",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "रोलर ना टूटे तो फोटो कभी नहीं दिखेगी",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 141,
+      "duration_s": 52.22,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "length": "standard",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "history_inventions",
+      "language": "hinglish"
+    }
   }
 ]
