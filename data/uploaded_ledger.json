@@ -1922,5 +1922,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-09T23:54:20+00:00",
+    "topic": "How do microwave radiometers measure atmospheric moisture and temperature remotely?",
+    "title": "Microwave Radiometer Badlo Ke Paar Kaise Dekhta Hai",
+    "run_id": "2026-12-09_how-do-microwave-radiometers-measure-atmospheric-m",
+    "youtube_id": "usEVgK1jSmc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "माइक्रोवेव रेडियोमीटर बादलों के पार आसानी से देख सकता है",
+      "hook_type": "counterintuitive",
+      "trend_source": "google_trends",
+      "words": 94,
+      "duration_s": 37.12,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
