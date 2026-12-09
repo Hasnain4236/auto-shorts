@@ -1872,5 +1872,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-09T18:48:38+00:00",
+    "topic": "How do modern soccer ball panel designs prevent unpredictable airborne knuckleball wobble trajectories?",
+    "title": "Free Kick Kyun Bhatakta Hai? Ball Design Ka Secret",
+    "run_id": "2026-12-09_how-do-modern-soccer-ball-panel-designs-prevent-un",
+    "youtube_id": "icwQe0P9sTg",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "फ्री किक क्यों भटकता है?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 93,
+      "duration_s": 37.34,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
