@@ -1897,5 +1897,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-09T22:09:20+00:00",
+    "topic": "How do sports scientists measure muscle recovery rates in professional football defenders?",
+    "title": "Defender Ki Muscle Recovery 5 Min Mein Kaise Check Hoti Hai",
+    "run_id": "2026-12-09_how-do-sports-scientists-measure-muscle-recovery-r",
+    "youtube_id": "ZpRQvacWRKc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक छोटा झटका छुपी चोट बताता है",
+      "hook_type": "counterintuitive",
+      "trend_source": "google_trends",
+      "words": 93,
+      "duration_s": 35.72,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
