@@ -1822,5 +1822,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-09T02:13:19+00:00",
+    "topic": "Why is pure gold naturally yellow while most other metals are silver?",
+    "title": "Gold Asli Me Yellow Kyun Hota Hai?",
+    "run_id": "2026-12-09_why-is-pure-gold-naturally-yellow-while-most-other",
+    "youtube_id": "G8w2e8OiUrI",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ज्यादातर metals silver हैं, तो gold yellow क्यों है?",
+      "hook_type": "question",
+      "trend_source": "google_trends",
+      "words": 108,
+      "duration_s": 37.52,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "question",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
