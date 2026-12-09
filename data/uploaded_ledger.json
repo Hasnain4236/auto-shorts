@@ -1847,5 +1847,30 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-09T15:53:50+00:00",
+    "topic": "How does Hawk-Eye optical tracking calculate cricket ball trajectories precisely?",
+    "title": "Hawk-Eye 2.6 mm Se LBW Kaise Decide Karta Hai?",
+    "run_id": "2026-12-09_how-does-hawk-eye-optical-tracking-calculate-crick",
+    "youtube_id": "mxBYQQxwzfA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक गलत LBW कॉल से मैच हार सकते हो",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 106,
+      "duration_s": 38.83,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
