@@ -2,89 +2,89 @@
   "arms": {
     "hook_type": {
       "stakes": {
-        "n": 31,
-        "mean": 0.634,
-        "avg_views": 268.4
+        "n": 34,
+        "mean": 0.615,
+        "avg_views": 250.1
       },
       "counterintuitive": {
         "n": 15,
-        "mean": 0.33,
+        "mean": 0.327,
         "avg_views": 30.3
       },
       "question": {
-        "n": 27,
-        "mean": 0.441,
-        "avg_views": 92.5
+        "n": 29,
+        "mean": 0.455,
+        "avg_views": 108.3
       }
     },
     "voice": {
       "en-IN-NeerjaNeural": {
         "n": 55,
-        "mean": 0.424,
+        "mean": 0.418,
         "avg_views": 63.1
       },
       "hi-IN-SwaraNeural": {
-        "n": 9,
-        "mean": 0.675,
-        "avg_views": 311.6
+        "n": 13,
+        "mean": 0.637,
+        "avg_views": 273.1
       },
       "hi-IN-MadhurNeural": {
-        "n": 9,
-        "mean": 0.79,
-        "avg_views": 555.6
+        "n": 10,
+        "mean": 0.776,
+        "avg_views": 507.9
       }
     },
     "length": {
       "standard": {
         "n": 55,
-        "mean": 0.424,
+        "mean": 0.418,
         "avg_views": 63.1
       },
       "short": {
-        "n": 18,
-        "mean": 0.732,
-        "avg_views": 433.6
+        "n": 23,
+        "mean": 0.697,
+        "avg_views": 375.2
       }
     },
     "category": {
       "food_chemistry": {
-        "n": 5,
-        "mean": 0.769,
-        "avg_views": 404.2
+        "n": 7,
+        "mean": 0.729,
+        "avg_views": 305.1
       },
       "ai_software": {
         "n": 9,
-        "mean": 0.457,
-        "avg_views": 38.7
+        "mean": 0.45,
+        "avg_views": 38.6
       },
       "games": {
         "n": 12,
-        "mean": 0.256,
+        "mean": 0.254,
         "avg_views": 17.8
       },
       "earth_weather": {
         "n": 7,
-        "mean": 0.485,
-        "avg_views": 150.9
+        "mean": 0.476,
+        "avg_views": 153.6
       },
       "sports": {
-        "n": 14,
-        "mean": 0.686,
-        "avg_views": 375.5
+        "n": 16,
+        "mean": 0.693,
+        "avg_views": 371.5
       },
       "vehicles_machines": {
         "n": 7,
-        "mean": 0.53,
+        "mean": 0.523,
         "avg_views": 237.9
       },
       "everyday_objects": {
         "n": 5,
-        "mean": 0.655,
-        "avg_views": 79.8
+        "mean": 0.643,
+        "avg_views": 80.8
       },
       "phones_gadgets": {
         "n": 7,
-        "mean": 0.349,
+        "mean": 0.341,
         "avg_views": 10.7
       },
       "human_body": {
@@ -94,59 +94,59 @@
       },
       "animals_nature": {
         "n": 2,
-        "mean": 0.409,
+        "mean": 0.397,
         "avg_views": 13.0
       },
       "space": {
-        "n": 2,
-        "mean": 0.628,
-        "avg_views": 84.5
+        "n": 3,
+        "mean": 0.459,
+        "avg_views": 56.3
       },
       "history_inventions": {
         "n": 1,
-        "mean": 0.593,
+        "mean": 0.578,
         "avg_views": 36.0
       }
     },
     "language": {
       "english": {
         "n": 55,
-        "mean": 0.424,
+        "mean": 0.418,
         "avg_views": 63.1
       },
       "hinglish": {
-        "n": 18,
-        "mean": 0.732,
-        "avg_views": 433.6
+        "n": 23,
+        "mean": 0.697,
+        "avg_views": 375.2
       }
     }
   },
-  "updated": "2026-12-09T15:32:51+00:00",
-  "videos_analysed": 73,
+  "updated": "2026-12-10T17:20:45+00:00",
+  "videos_analysed": 78,
   "guidance": {
-    "summary": "Hinglish scripts under 40 seconds targeting real-world physics, sports mechanics, and food chemistry vastly outperform longer English scripts on abstract tech or gaming physics. High-stakes hooks paired with Hindi neural voices drive the highest view velocity and audience retention.",
+    "summary": "Hinglish videos utilizing stakes-driven hooks and shorter durations heavily outperform English, question-based, and standard-length content across all categories. Sports and food chemistry concepts yield the highest view counts.",
     "do": [
-      "Write scripts strictly in Hinglish targeting a total video length of 34 to 39 seconds.",
-      "Frame video openers around high stakes, tangible consequences, or personal risk to the viewer.",
-      "Focus on tangible real-world phenomena like sports physics (cricket/soccer mechanics) and everyday food chemistry.",
-      "Use Hindi neural voices (hi-IN-MadhurNeural or hi-IN-SwaraNeural) over English voices."
+      "Focus script production exclusively on Hinglish language delivery using voices like MadhurNeural.",
+      "Keep video runtimes strictly in the short category (around 33 to 40 seconds) to maintain high retention.",
+      "Frame every video around high-interest categories like sports physics and everyday food chemistry.",
+      "Deliver the core value proposition and explanation rapidly within the first 15 seconds to prevent drop-off."
     ],
     "avoid": [
-      "Avoid standard-length videos over 45 seconds, which average less than 65 views.",
-      "Stop creating content around game dev/physics (GTA traffic, Minecraft generation, controller haptics) and abstract software architecture.",
-      "Avoid using purely 'counterintuitive' hook phrasing, which averages the lowest view count (30 views vs 268 for stakes)."
+      "Stop producing content in English, as average views drop significantly compared to Hinglish.",
+      "Avoid standard-length videos exceeding 45 seconds which suffer from severe audience drop-off.",
+      "Stop using counterintuitive or purely question-based hooks which perform worse than stakes-based hooks."
     ],
     "hook_guidance": [
-      "Start immediately with high stakes or real-world consequence within the first 2 seconds (e.g., 'Match har sakte ho', 'Pressure bomb in your hand').",
-      "Ensure the visual and textual hook delivers immediate clarity on what is at risk to keep hook hold above 1.04."
+      "Use stakes-based hooks that highlight an immediate loss, risk, or direct impact on the viewer.",
+      "Ensure hook hold is maintained above 1.0 by making the opening 5% intensely provocative or relatable."
     ],
     "pacing_guidance": [
-      "Aim for tight, rapid explanations capped at 34-39 seconds; short videos achieve a 0.73 average score compared to 0.42 for longer videos.",
-      "Deliver the core explanation mechanism directly after the hook to prevent early retention drops at the 10-15% mark."
+      "Keep total video length under 40 seconds to maximize average view percentage and replay value.",
+      "Place the biggest drop-off mitigation elements right around the 10% to 15% mark of the timeline."
     ],
     "topic_guidance": [
-      "Prioritize sports science/rules (cricket tiebreakers, curveballs) and food chemistry (popcorn popping mechanism, onion chemistry).",
-      "Avoid niche phone hardware, server CPUs, and video game engine mechanisms."
+      "Prioritize sports mechanics and everyday food chemistry mysteries as they have proven high view counts.",
+      "Avoid complex video game engines, human body trivia, and phone gadgets topics due to extremely low viewership."
     ],
     "confidence": "high"
   }
