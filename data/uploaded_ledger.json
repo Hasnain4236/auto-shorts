@@ -1997,5 +1997,30 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-10T20:20:32+00:00",
+    "topic": "How do football stadiums maintain pitch quality in freezing weather?",
+    "title": "Stadium Pitch Barf Se Kaise Bachate Hain?",
+    "run_id": "2026-12-10_how-do-football-stadiums-maintain-pitch-quality-in",
+    "youtube_id": "Wh5Bio3lhpw",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारा बड़ा मैच बर्फ से कैंसिल ना हो जाए।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 100,
+      "duration_s": 37.43,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
