@@ -1947,5 +1947,30 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-10T01:16:14+00:00",
+    "topic": "How do atmospheric temperature inversions trap dense winter fog near the ground?",
+    "title": "Dhundh Mein Gaadi Chalana Janleva Kyun?",
+    "run_id": "2026-12-10_how-do-atmospheric-temperature-inversions-trap-den",
+    "youtube_id": "vXSchURkHLA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "धुंध में गाड़ी चलाना जानलेवा हो सकता है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 119,
+      "duration_s": 40.12,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
