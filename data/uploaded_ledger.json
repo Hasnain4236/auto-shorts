@@ -1972,5 +1972,30 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-10T03:54:10+00:00",
+    "topic": "How do animators render complex multi-dimensional physics in animated multiverse films?",
+    "title": "Favorite Scene Glitch Hone Se Kaise Bachaye",
+    "run_id": "2026-12-10_how-do-animators-render-complex-multi-dimensional",
+    "youtube_id": "HSBCnfgssBs",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारा फेवरेट सीन ग्लिच हो सकता है",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 107,
+      "duration_s": 39.34,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
