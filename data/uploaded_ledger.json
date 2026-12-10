@@ -2022,5 +2022,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-10T23:41:58+00:00",
+    "topic": "How do massive hydraulic dollies safely lift and transport entire multistory houses?",
+    "title": "Ghar Uthane Ka Raaz: Naram Lakdi?",
+    "run_id": "2026-12-10_how-do-massive-hydraulic-dollies-safely-lift-and-t",
+    "youtube_id": "j2kEW2kCs3A",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "स्टील फ्रेम और जैक से घर धीरे-धीरे उठता है सही",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 94,
+      "duration_s": 38.4,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
