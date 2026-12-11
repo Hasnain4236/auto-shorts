@@ -2047,5 +2047,30 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-11T02:11:12+00:00",
+    "topic": "How do modern civil engineers design flyovers to withstand severe earthquake loads?",
+    "title": "Flyover Bhookamp Mein Kyun Nahi Girta?",
+    "run_id": "2026-12-11_how-do-modern-civil-engineers-design-flyovers-to-w",
+    "youtube_id": "LKAJEgJYcLU",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "कुछ पुल फिसलने के लिए बने हैं",
+      "hook_type": "counterintuitive",
+      "trend_source": "google_trends",
+      "words": 94,
+      "duration_s": 39.01,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
