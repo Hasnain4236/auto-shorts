@@ -2122,5 +2122,30 @@
       "category": "phones_gadgets",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-11T08:24:01+00:00",
+    "topic": "How do high-speed camera sensors capture fast aircraft without rolling shutter distortion?",
+    "title": "Phone Camera Jet Ko Kyun Bigad Deta?",
+    "run_id": "2026-12-11_how-do-high-speed-camera-sensors-capture-fast-airc",
+    "youtube_id": "wfudBXTd3LA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Phone camera se tez pankha teda dikhta hai",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 95,
+      "duration_s": 39.96,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
