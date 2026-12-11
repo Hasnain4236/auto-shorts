@@ -2097,5 +2097,30 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-11T06:20:51+00:00",
+    "topic": "How do high-speed camera sensors capture hyper-fast dance movements?",
+    "title": "High Speed Camera Dance Freeze Kaise Kaam Karta Hai",
+    "run_id": "2026-12-11_how-do-high-speed-camera-sensors-capture-hyper-fas",
+    "youtube_id": "h83LYfXhyhc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "क्या फ़ोन 250 fps से तेज़ रिकॉर्ड करता है?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 94,
+      "duration_s": 38.46,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "phones_gadgets",
+      "language": "hinglish"
+    }
   }
 ]
