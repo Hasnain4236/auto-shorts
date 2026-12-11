@@ -2172,5 +2172,30 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-11T21:42:03+00:00",
+    "topic": "Why do car subwoofers create visible standing wave ripples in water bottles?",
+    "title": "Car Bass Se Bottle Mein Kyun Bante Hain Ripples?",
+    "run_id": "2026-12-11_why-do-car-subwoofers-create-visible-standing-wave",
+    "youtube_id": "CjVqFyZr9SA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "पानी में स्टैंडिंग वेव्स बनते हैं, देखो कैसे बनते आज।",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 140,
+      "duration_s": 55.74,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "length": "standard",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
