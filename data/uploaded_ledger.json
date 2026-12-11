@@ -2072,5 +2072,30 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-11T04:05:07+00:00",
+    "topic": "How do physics engines simulate destructive shockwaves in giant monster films?",
+    "title": "Monster Films Mein Shockwave Kaise Simulate Hoti Hai",
+    "run_id": "2026-12-11_how-do-physics-engines-simulate-destructive-shockw",
+    "youtube_id": "SNQtAPlWtJw",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "मॉन्स्टर स्टेप सिमुलेशन स्ट्रेस डिफॉर्मेशन मॉडल करता है वास्तविक तरीके",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 96,
+      "duration_s": 39.49,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
