@@ -2147,5 +2147,30 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-11T18:52:44+00:00",
+    "topic": "Why do Geminid meteors burn up in distinct colorful flashes in Earth's atmosphere?",
+    "title": "Geminid Meteors Kyun Rangin Chhamakte Hain?",
+    "run_id": "2026-12-11_why-do-geminid-meteors-burn-up-in-distinct-colorfu",
+    "youtube_id": "qA9g9e9Fwic",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारी छत पर आग के गोले गिरें तो",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 105,
+      "duration_s": 38.58,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
