@@ -2197,5 +2197,30 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-12T08:32:13+00:00",
+    "topic": "How do government databases track nationwide tax compliance?",
+    "title": "PF Paisa Track Kaise Hota Hai?",
+    "run_id": "2026-12-12_how-do-government-databases-track-nationwide-tax-c",
+    "youtube_id": "7FHAUfXj9Is",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तेरा PF का पैसा कहाँ गायब?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 158,
+      "duration_s": 58.87,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "length": "standard",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
