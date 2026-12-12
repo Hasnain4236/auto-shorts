@@ -2222,5 +2222,30 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-12T17:35:14+00:00",
+    "topic": "Why does striking a soccer ball with topspin cause it to dip sharply?",
+    "title": "Topspin Se Ball Kyun Girta Hai?",
+    "run_id": "2026-12-12_why-does-striking-a-soccer-ball-with-topspin-cause",
+    "youtube_id": "hFvkgjeHXoQ",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक गलत स्पिन से बॉल कहाँ गिरेगी?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 98,
+      "duration_s": 38.17,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
