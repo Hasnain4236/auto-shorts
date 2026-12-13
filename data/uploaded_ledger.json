@@ -2322,5 +2322,30 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-13T17:17:30+00:00",
+    "topic": "How do AI deepfake voice models clone human speech from short audio samples?",
+    "title": "Awaaz Clone Sirf 15 Second Mein Kaise?",
+    "run_id": "2026-12-13_how-do-ai-deepfake-voice-models-clone-human-speech",
+    "youtube_id": "yc8uawIv3Mk",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारी आवाज़ 15 सेकंड में कॉपी हो सकती है",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 94,
+      "duration_s": 39.38,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
