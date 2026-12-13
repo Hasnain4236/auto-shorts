@@ -2272,5 +2272,30 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-13T05:56:04+00:00",
+    "topic": "How do modern tactical drones use computer vision to navigate without GPS?",
+    "title": "GPS Fail Ho Jaye To Drone Kaise Udega?",
+    "run_id": "2026-12-13_how-do-modern-tactical-drones-use-computer-vision",
+    "youtube_id": "FdyjMYSnZK0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "GPS फेल हो जाए तो ड्रोन कैसे उड़ता है?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 165,
+      "duration_s": 58.86,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "standard",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
