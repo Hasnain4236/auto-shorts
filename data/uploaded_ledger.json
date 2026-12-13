@@ -2297,5 +2297,30 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-13T06:55:03+00:00",
+    "topic": "What exact chemical chain reaction triggers tears when you slice an onion?",
+    "title": "Onion Ka Tear Gas",
+    "run_id": "2026-12-13_what-exact-chemical-chain-reaction-triggers-tears",
+    "youtube_id": "ojjzguOa_bU",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक onion काटो, रोना शुरू।",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 97,
+      "duration_s": 37.06,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-MadhurNeural"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
