@@ -2247,5 +2247,30 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-13T02:26:33+00:00",
+    "topic": "How do roadside speed cameras use Doppler radar radio waves to catch speeding cars?",
+    "title": "Speed Camera Bina Flash Challan Kaise Karta Hai?",
+    "run_id": "2026-12-13_how-do-roadside-speed-cameras-use-doppler-radar-ra",
+    "youtube_id": "p7sltBIm34E",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Speed camera radio waves se speed napta hai",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 94,
+      "duration_s": 33.01,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
