@@ -51,7 +51,10 @@ def chatterbox():
     import torchaudio as ta
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 
-    m = ChatterboxMultilingualTTS.from_pretrained(device="cpu", t3_model="v3")
+    try:
+        m = ChatterboxMultilingualTTS.from_pretrained(device="cpu", t3_model="v3")
+    except TypeError:   # the released package may not have the v3 option yet
+        m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
     wav = m.generate(TEXT, language_id="hi")
     p = OUT / "chatterbox.wav"
     ta.save(str(p), wav, m.sr)

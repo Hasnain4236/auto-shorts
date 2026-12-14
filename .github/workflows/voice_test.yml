@@ -4,6 +4,11 @@ name: Voice test
 # sends every sample to Telegram with how long it took on this machine.
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: "Only these engines, comma-separated (empty = all)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -26,8 +31,10 @@ jobs:
         with:
           python-version: "3.11"
       - name: System packages
+        if: inputs.only == '' || contains(inputs.only, matrix.engine)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
       - name: Install ${{ matrix.engine }}
+        if: inputs.only == '' || contains(inputs.only, matrix.engine)
         run: |
           pip install -q requests soundfile
           case "${{ matrix.engine }}" in
@@ -38,6 +45,7 @@ jobs:
             omnivoice)  pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q omnivoice ;;
           esac
       - name: Make and send the samples
+        if: inputs.only == '' || contains(inputs.only, matrix.engine)
         run: python scripts/voice_test.py ${{ matrix.engine }}
       - uses: actions/upload-artifact@v4
         if: always()
