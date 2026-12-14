@@ -2423,5 +2423,31 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-14T21:47:19+00:00",
+    "topic": "Why do sub-zero mountain temperatures freeze water pipes instantly?",
+    "title": "Pahadon Mein Pipes Kyun Jam Jate Hain",
+    "run_id": "2026-12-14_why-do-sub-zero-mountain-temperatures-freeze-water",
+    "youtube_id": "Igf54n8EFHM",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "पानी की सप्लाई बर्फ में कभी अचानक रुक जाती है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 95,
+      "duration_s": 33.78,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
