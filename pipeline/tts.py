@@ -16,6 +16,7 @@ import logging
 import os
 import shutil
 import subprocess
+import time
 from pathlib import Path
 from typing import Any
 
@@ -70,28 +71,38 @@ def _piper_segment(text: str, out: Path) -> list[dict[str, Any]]:
     return []  # no word timings; captions will run whisper
 
 
-def _edge_with_retry(text: str, voice: str, rate_pct: int, out: Path, tries: int = 3) -> list[dict[str, Any]]:
-    for attempt in range(1, tries + 1):
+EDGE_WAITS_S = (5, 15, 40)   # the online voice drops connections now and then; give it time
+
+
+def _edge_with_retry(text: str, voice: str, rate_pct: int, out: Path, waits: tuple[float, ...] = EDGE_WAITS_S
+                     ) -> list[dict[str, Any]]:
+    for attempt in range(len(waits) + 1):
         try:
             return asyncio.run(_edge_segment(text, voice, rate_pct, out))
         except Exception as e:
-            if attempt == tries:
+            if attempt == len(waits):
                 raise
-            log.warning("edge-tts error (%s); retrying", e)
+            log.warning("edge-tts error (%s); retrying in %ss", e, waits[attempt])
+            time.sleep(waits[attempt])
     raise AssertionError("unreachable")
 
 
-def synthesise(segs: list[dict[str, str]], voice: str, rate_pct: int, work: Path) -> tuple[str, list[list[dict[str, Any]]]]:
-    """Synthesise every segment to work/<name>.mp3; returns (engine, per-segment word timings).
+def synthesise(segs: list[dict[str, str]], voices: list[str], rate_pct: int, work: Path
+               ) -> tuple[str, str, list[list[dict[str, Any]]]]:
+    """Synthesise every segment to work/<name>.mp3; returns (engine, voice, per-segment word timings).
 
-    edge-tts is an unofficial client of Microsoft's free online voice; if it fails,
-    every segment is redone with offline Piper so the voice stays consistent.
+    edge-tts is an unofficial client of Microsoft's free online voice. If a voice keeps failing
+    the next one is tried (the ledger records the voice actually used); then offline Piper.
+    Every segment uses the same voice.
     """
-    try:
-        return "edge-tts", [_edge_with_retry(s["text"], voice, rate_pct, work / f"{s['name']}.mp3") for s in segs]
-    except Exception as e:
-        log.error("edge-tts failed (%s); falling back to offline Piper", e)
-        return "piper", [_piper_segment(s["text"], work / f"{s['name']}.mp3") for s in segs]
+    for voice in voices:
+        try:
+            return "edge-tts", voice, [_edge_with_retry(s["text"], voice, rate_pct, work / f"{s['name']}.mp3")
+                                       for s in segs]
+        except Exception as e:
+            log.error("edge-tts failed with %s (%s)", voice, e)
+    log.error("edge-tts unavailable; falling back to offline Piper")
+    return "piper", voices[0], [_piper_segment(s["text"], work / f"{s['name']}.mp3") for s in segs]
 
 
 def assemble(segs: list[dict[str, str]], seg_words: list[list[dict[str, Any]]], work: Path, out: Path) -> dict[str, Any]:
@@ -133,8 +144,11 @@ def run(ctx: StageContext) -> list[Path]:
     work.mkdir(exist_ok=True)
     out = ctx.path("voice.mp3")
 
+    # the chosen voice first, then the others as fallbacks if the service won't speak it
+    candidates = [voice] + [v for v in (voices if isinstance(voices, list) else []) if v != voice]
     for attempt in range(3):
-        engine, seg_words = synthesise(segs, voice, rate, work)
+        engine, voice, seg_words = synthesise(segs, candidates, rate, work)
+        candidates = [voice] + [v for v in candidates if v != voice]   # keep the voice that worked
         timing = assemble(segs, seg_words, work, out)
         dur = timing["duration"]
         log.info("tts: %.1fs at rate %s via %s", dur, _rate_str(rate), engine)

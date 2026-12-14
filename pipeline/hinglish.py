@@ -60,6 +60,28 @@ Words:
 Return JSON: {{"words": {{"<devanagari word>": "<roman>", ...}}}}"""
 
 
+DEVANAGARI_PROMPT = """These lines are Hindi narration for a voice-over, but some are written in
+Roman letters. Rewrite every line in Devanagari script, word for word: the same words, meaning
+and length. Hindi words go into Devanagari ("kyun" -> "क्यों", "dharti" -> "धरती"); English
+technical words may stay in English letters ("satellite", "GPS"). Don't translate or add anything.
+
+Lines:
+{lines}
+
+Return JSON: {{"lines": ["<line 1 in Devanagari>", ...]}} with exactly {n} lines, in order."""
+
+
+def to_devanagari(llm: Any, lines: list[str]) -> list[str] | None:
+    """Roman-Hindi lines -> Devanagari (same words), or None if the model didn't manage it."""
+    numbered = "\n".join(f"{i + 1}. {t}" for i, t in enumerate(lines))
+    res = llm.complete_json(DEVANAGARI_PROMPT.format(lines=numbered, n=len(lines)), temperature=0.1)
+    out = res.get("lines") if isinstance(res, dict) else res
+    if not isinstance(out, list) or len(out) != len(lines):
+        return None
+    out = [re.sub(r"^\s*\d+[.)]\s*", "", str(t)).strip() for t in out]
+    return out if all(t and has_devanagari(t) for t in out) else None
+
+
 def romanise_words(llm: Any, words: list[str]) -> dict[str, str]:
     """Map each distinct Devanagari word to Roman Hinglish (LLM, then rules for any it missed)."""
     todo = sorted({w for w in words if has_devanagari(w)})

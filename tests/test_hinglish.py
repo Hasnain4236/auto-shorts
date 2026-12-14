@@ -35,3 +35,34 @@ def test_validation_wants_hindi_speech_and_roman_screen_text():
     assert "Devanagari" in script._hinglish_issues(english_speech)[0]
     devanagari_title = dict(good, title="फोन झूठ क्यों बोलता है")
     assert "title must be Roman" in script._hinglish_issues(devanagari_title)[0]
+
+
+def test_roman_narration_is_converted_not_rejected():
+    from pipeline import script as sc
+
+    class LLM:
+        def complete_json(self, prompt, **kw):
+            assert "kyun" in prompt and "Devanagari" in prompt
+            return {"lines": ["1. आसमान नीला क्यों है?", "2. sunlight बिखरती है।"]}
+
+    draft = {"hook": "Aasmaan neela kyun hai?", "beats": [{"narration": "Sunlight bikharti hai."},
+                                                         {"narration": "पहले से हिंदी।"}]}
+    assert sc.fix_roman_narration(LLM(), draft)
+    assert draft["hook"] == "आसमान नीला क्यों है?" and draft["beats"][0]["narration"] == "sunlight बिखरती है।"
+    assert draft["beats"][1]["narration"] == "पहले से हिंदी।"          # already fine: untouched
+    assert not sc.fix_roman_narration(LLM(), draft)                       # nothing left to convert
+
+
+def test_devanagari_conversion_rejects_bad_answers():
+    from pipeline.hinglish import to_devanagari
+
+    class Short:
+        def complete_json(self, prompt, **kw):
+            return {"lines": ["एक"]}
+
+    class StillRoman:
+        def complete_json(self, prompt, **kw):
+            return ["kyun", "dharti"]
+
+    assert to_devanagari(Short(), ["kyun", "dharti"]) is None
+    assert to_devanagari(StillRoman(), ["kyun", "dharti"]) is None

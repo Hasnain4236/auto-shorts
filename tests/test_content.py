@@ -347,3 +347,11 @@ def test_scorer_drops_reworded_repeats_of_covered_topics(ctx):
     out = trends.score_candidates(c, cands, trends.covered_topics(ledger))
     assert [x.title for x in out] == ["cricket"]
     assert "realistically simulate car crashes" in seen["prompt"]
+
+
+def test_trend_answers_accept_a_bare_list():
+    from pipeline.trends import json_items
+
+    assert json_items({"topics": [{"title": "a"}, "junk"]}, "topics") == [{"title": "a"}]
+    assert json_items([{"title": "b"}], "topics") == [{"title": "b"}]   # the model skipped the wrapper
+    assert json_items("nonsense", "topics") == [] and json_items({"topics": None}, "topics") == []

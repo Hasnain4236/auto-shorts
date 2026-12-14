@@ -204,13 +204,37 @@ def spoken_text(script: dict[str, Any]) -> str:
                     + [script.get("cta", "")]).strip()
 
 
+DEVANAGARI_ISSUE = "hook and narration must be spoken Hindi written in Devanagari (English words may stay in English)"
+
+
+def fix_roman_narration(llm: Any, draft: dict[str, Any]) -> bool:
+    """Writers sometimes give a good script in Roman Hindi; convert the spoken lines instead of
+    throwing the script away. True if anything changed."""
+    beats = [b for b in draft.get("beats") or [] if isinstance(b, dict)]
+    slots = [(draft, "hook")] + [(b, "narration") for b in beats] + ([(draft, "cta")] if draft.get("cta") else [])
+    todo = [(d, k) for d, k in slots if str(d.get(k, "")).strip() and not hinglish.has_devanagari(str(d[k]))]
+    if not todo:
+        return False
+    try:
+        lines = hinglish.to_devanagari(llm, [str(d[k]) for d, k in todo])
+    except Exception as e:
+        log.warning("script: converting the narration to Devanagari failed (%s)", e)
+        return False
+    if not lines:
+        return False
+    for (d, k), text in zip(todo, lines):
+        d[k] = text
+    log.info("script: converted %d Roman-Hindi lines to Devanagari", len(lines))
+    return True
+
+
 def _hinglish_issues(script: dict[str, Any]) -> list[str]:
     """Spoken parts in Devanagari (the Hindi voice reads it); drawn parts in Roman letters
     (the video font has no Devanagari, and viewers read Roman Hinglish faster)."""
     p = []
     spoken = [script.get("hook", "")] + [b.get("narration", "") for b in script.get("beats") or [] if isinstance(b, dict)]
     if sum(hinglish.has_devanagari(str(s)) for s in spoken) < len(spoken) * 0.8:
-        p.append("hook and narration must be spoken Hindi written in Devanagari (English words may stay in English)")
+        p.append(DEVANAGARI_ISSUE)
     drawn = {"title": script.get("title", "")}
     for i, b in enumerate(script.get("beats") or [], start=1):
         if isinstance(b, dict):
@@ -494,6 +518,8 @@ def write_script(
         _drop_graphics_unless_enabled(draft, cfg)
         issues = validate(draft, cfg, fact_ids, stated_numbers(facts), limits)
         if drop_bad_graphics(draft, issues, int(cfg.get("video.max_graphics", 2))):
+            issues = validate(draft, cfg, fact_ids, stated_numbers(facts), limits)
+        if DEVANAGARI_ISSUE in issues and fix_roman_narration(ctx.llm, draft):
             issues = validate(draft, cfg, fact_ids, stated_numbers(facts), limits)
         if not issues:
             draft = _finalize(draft, facts, hook_type)

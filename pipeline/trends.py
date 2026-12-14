@@ -254,7 +254,12 @@ def score_candidates(ctx: StageContext, cands: list[Candidate], covered: str = "
         ),
         system=SCORE_SYSTEM, temperature=0.2,
     )
-    by_i = {int(r["i"]): r for r in result.get("items", []) if isinstance(r, dict) and "i" in r}
+    by_i = {}
+    for r in json_items(result, "items"):
+        try:
+            by_i[int(r["i"])] = r
+        except (KeyError, TypeError, ValueError):
+            continue
     scored: list[Candidate] = []
     for i, c in enumerate(batch):
         r = by_i.get(i)
@@ -263,8 +268,8 @@ def score_candidates(ctx: StageContext, cands: list[Candidate], covered: str = "
         if r.get("covered"):
             log.info("trends: skipping '%s' (repeats a covered question: %s)", c.title, r.get("angle", ""))
             continue
-        c.niche_relevance = float(r.get("niche_relevance", 0))
-        c.hook_potential = float(r.get("hook_potential", 0))
+        c.niche_relevance = _num(r.get("niche_relevance"))
+        c.hook_potential = _num(r.get("hook_potential"))
         c.angle = str(r.get("angle", "")).strip()
         c.search_queries = [str(q) for q in r.get("search_queries", [])][:3]
         c.category = str(r.get("category", ""))
@@ -286,6 +291,19 @@ Return JSON: {{"topics": [{{"title": "<topic>", "angle": "<question the video an
 "category": "<one of: {categories}>"}}]}}"""
 
 
+def json_items(result: Any, key: str) -> list[dict[str, Any]]:
+    """The dicts in result[key]; models sometimes answer with the bare list instead."""
+    items = result.get(key, []) if isinstance(result, dict) else result
+    return [t for t in items if isinstance(t, dict)] if isinstance(items, list) else []
+
+
+def _num(v: Any, default: float = 0.0) -> float:
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return default
+
+
 def evergreen_candidates(ctx: StageContext, ledger: Ledger) -> list[Candidate]:
     cfg = ctx.config
     covered = covered_topics(ledger)
@@ -298,10 +316,10 @@ def evergreen_candidates(ctx: StageContext, ledger: Ledger) -> list[Candidate]:
         temperature=0.9,
     )
     out = []
-    for t in result.get("topics", []):
+    for t in json_items(result, "topics"):
         c = Candidate(
             title=str(t.get("title", "")), source="evergreen", sources=["evergreen"],
-            niche_relevance=1.0, hook_potential=float(t.get("hook_potential", 0.5)),
+            niche_relevance=1.0, hook_potential=_num(t.get("hook_potential"), 0.5),
             angle=str(t.get("angle", "")), search_queries=[str(q) for q in t.get("search_queries", [])][:3],
             category=str(t.get("category", "")),
         )

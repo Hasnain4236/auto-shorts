@@ -155,3 +155,20 @@ def test_cut_sounds_finish_and_last_the_video(tmp_path):
     assert out and probe(out).duration == pytest.approx(3.0, abs=0.05)
     assert compose.make_cut_sfx([0.1], 3.0, tmp_path / "none.wav") is None
     subprocess.run([ffmpeg_bin(), "-version"], check=True, capture_output=True)
+
+
+def test_tts_tries_the_other_voice_before_piper(monkeypatch, tmp_path):
+    from pipeline import tts
+
+    tried = []
+
+    def fake(text, voice, rate, out, waits=()):
+        tried.append(voice)
+        if voice == "hi-IN-MadhurNeural":
+            raise RuntimeError("service closed the connection")
+        return [{"text": text}]
+
+    monkeypatch.setattr(tts, "_edge_with_retry", fake)
+    engine, voice, words = tts.synthesise([{"name": "hook", "text": "नमस्ते"}],
+                                          ["hi-IN-MadhurNeural", "hi-IN-SwaraNeural"], 20, tmp_path)
+    assert (engine, voice) == ("edge-tts", "hi-IN-SwaraNeural") and tried == ["hi-IN-MadhurNeural", "hi-IN-SwaraNeural"]
