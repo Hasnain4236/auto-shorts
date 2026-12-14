@@ -68,7 +68,7 @@ def test_cloudflare_request_and_parse(no_env, tmp_path):
     assert Image.open(out).size == (64, 112)
     url, kw = s.calls[0]
     assert url.endswith("/accounts/acc/ai/run/@cf/black-forest-labs/flux-2-klein-4b")
-    assert kw["files"]["prompt"] == (None, "photo of a football") and kw["files"]["height"] == (None, "1344")
+    assert kw["files"]["prompt"][1].startswith("photo of a football") and "no text" in kw["files"]["prompt"][1] and kw["files"]["height"] == (None, "1344")
 
 
 def test_api_error_and_blank_image_are_errors(no_env, tmp_path):

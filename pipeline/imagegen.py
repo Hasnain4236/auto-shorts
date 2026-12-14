@@ -32,6 +32,9 @@ CF_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
 NV_MODEL = "black-forest-labs/flux.2-klein-4b"
 PROVIDERS = ("cloudflare", "nvidia")
 CREDIT = "AI-generated (FLUX.2 klein)"
+# FLUX loves to print jersey names and crests ("Inndia"); say it on every request, not just in
+# the prompt writer's rules, since garbled text and real logos are the giveaways of an AI picture.
+STYLE_SUFFIX = " Plain unbranded clothing and objects, no text, letters, numbers or logos anywhere."
 
 
 class ImageGenError(Exception):
@@ -83,7 +86,7 @@ def _nvidia(prompt: str, width: int, height: int) -> bytes:
 def generate(prompt: str, out: Path, provider_name: str, width: int = 768, height: int = 1344) -> Path:
     """One picture to `out` (JPEG). Raises ImageGenError."""
     make = {"cloudflare": _cloudflare, "nvidia": _nvidia}[provider_name]
-    raw = make(prompt, width, height)
+    raw = make(prompt.rstrip() + STYLE_SUFFIX, width, height)
     tmp = out.with_suffix(".part")
     tmp.write_bytes(raw)
     try:

@@ -5,7 +5,7 @@
 1. Confirms IG_ACCESS_TOKEN works and shows which Instagram account it posts to.
 2. Renews it for another 60 days (Instagram allows this once a token is a day old) and
    writes the new token, IG_USER_ID and IG_TOKEN_SET (today's date) into .env.
-3. Runs push_secrets.py so GitHub Actions gets them.
+3. Copies them to GitHub Actions secrets (only a token that was just checked to work).
 Re-run it every ~50 days; the daily learning report on Telegram reminds you.
 Token values are never printed.
 """
@@ -49,8 +49,15 @@ def main() -> int:
     set_key(str(env_file), "IG_USER_ID", me["id"], quote_mode="never")
     set_key(str(env_file), "IG_TOKEN_SET", date.today().isoformat(), quote_mode="never")
     if len(sys.argv) > 1:
-        return subprocess.call([sys.executable, str(ROOT / "scripts" / "push_secrets.py"), sys.argv[1]])
-    print("Saved to .env. Run scripts/push_secrets.py <owner/repo> to copy it to GitHub.")
+        for name, value in (("IG_ACCESS_TOKEN", token), ("IG_USER_ID", me["id"]),
+                            ("IG_TOKEN_SET", date.today().isoformat())):
+            r = subprocess.run(["gh", "secret", "set", name, "--repo", sys.argv[1]], input=value, text=True,
+                               capture_output=True)
+            print(f"  {'ok' if r.returncode == 0 else 'FAILED'}  {name}")
+            if r.returncode != 0:
+                return 1
+        return 0
+    print("Saved to .env. Run this again with <owner/repo> to copy it to GitHub.")
     return 0
 
 

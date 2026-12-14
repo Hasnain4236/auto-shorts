@@ -21,7 +21,8 @@ NAMES = [
     "REDDIT_CLIENT_ID", "REDDIT_CLIENT_SECRET", "REDDIT_USER_AGENT",
     "YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN",
     "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID",
-    "IG_ACCESS_TOKEN", "IG_USER_ID", "IG_TOKEN_SET",
+    # Instagram is pushed by scripts/instagram_token.py once the token is checked to work, so a
+    # dead token in .env never reaches CI (it would fail and alert on every run).
     "CF_ACCOUNT_ID", "CF_API_TOKEN",
 ]
 
