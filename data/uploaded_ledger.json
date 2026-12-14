@@ -2347,5 +2347,30 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-14T00:19:19+00:00",
+    "topic": "How do automated traffic management systems use computer vision to optimize signal timers?",
+    "title": "Automated Traffic Signals Cut Up to 20% Wait Time",
+    "run_id": "2026-12-14_how-do-automated-traffic-management-systems-use-co",
+    "youtube_id": "zCZ394WQ1PY",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम रोज़ लाल बत्ती पर बहुत टाइम खोते हो।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 97,
+      "duration_s": 36.91,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "hi-IN-SwaraNeural"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
