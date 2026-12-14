@@ -141,3 +141,22 @@ def test_forced_arms_for_test_runs(monkeypatch):
     assert experiment.forced_arms() == {"ai_images": "on", "voice": "voxcpm:woman"}
     monkeypatch.setenv("FORCE_ARMS", "")
     assert experiment.forced_arms() == {}
+
+
+def test_faster_voice_gets_more_words(tmp_path, monkeypatch):
+    from pipeline import experiment
+    from pipeline.stages import StageContext
+    from pipeline.state import RunState
+
+    cfg = _cfg(tmp_path)
+    cfg.raw["content"]["target_words"] = [140, 185]
+    cfg.raw["video"]["duration_s"] = [45, 60]
+    cfg.raw["video"]["voice_pace"] = {"voxcpm:man": 1.3}
+    cfg.raw.setdefault("learning", {})["test_length"] = False
+    ctx = StageContext(run_dir=tmp_path, config=cfg, state=RunState(tmp_path, {}))
+    monkeypatch.setenv("FORCE_ARMS", "voice=voxcpm:man")
+    cfg.raw["video"]["voice"] = ["hi-IN-SwaraNeural", "voxcpm:man"]
+    assert experiment.length_settings(ctx)["target_words"] == [182, 240]
+    ctx2 = StageContext(run_dir=tmp_path, config=cfg, state=RunState(tmp_path, {}))
+    monkeypatch.setenv("FORCE_ARMS", "voice=hi-IN-SwaraNeural")
+    assert experiment.length_settings(ctx2)["target_words"] == [140, 185]

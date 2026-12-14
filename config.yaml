@@ -102,6 +102,8 @@ video:
   # English: "en-IN-NeerjaNeural". "voxcpm:<name>" = VoxCPM2 cloning assets/voices/voxcpm_<name>.wav
   # (pipeline/voxcpm.py; ~10 min of CPU per video, falls back to Edge if unavailable).
   voice: ["hi-IN-MadhurNeural", "hi-IN-SwaraNeural", "voxcpm:man"]   # voxcpm:woman dropped: user found it bad
+  # VoxCPM2 speaks ~3.4 words/s vs ~2.6 for Edge at its rate, so its scripts get more words
+  voice_pace: {"voxcpm:man": 1.3, "voxcpm:woman": 1.3}
   voice_rate_pct: 25            # starting speed; auto-adjusted to fit duration_s
   music_dir: "assets/music"     # royalty-free tracks I add
   font: "assets/fonts/Inter-Bold.ttf"

@@ -89,6 +89,7 @@ def english(cfg):
     cfg.raw["channel"]["script_language"] = ""
     cfg.raw["content"].update(target_words=[130, 160], hook_max_words=8, cta_max_words=8)
     cfg.raw.setdefault("learning", {})["test_length"] = False   # no random "short" arm in tests
+    cfg.raw["video"]["voice"] = "en-IN-NeerjaNeural"             # word targets are tuned on Edge voices
     return cfg
 
 

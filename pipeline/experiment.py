@@ -40,16 +40,25 @@ def choice(ctx: StageContext, dimension: str, options: list[str]) -> str:
     return exp[dimension]
 
 
+def voice(ctx: StageContext) -> str:
+    """This video's voice (one of video.voice). Chosen before the script, because a faster voice
+    needs more words to fill the same time (video.voice_pace)."""
+    voices = ctx.config.get("video.voice", "en-IN-NeerjaNeural")
+    return choice(ctx, "voice", voices) if isinstance(voices, list) else voices
+
+
 def length_settings(ctx: StageContext) -> dict[str, Any]:
-    """Duration window and spoken-word range for this video's length arm."""
+    """Duration window and spoken-word range for this video's length arm and voice."""
     cfg = ctx.config
     min_s, max_s = cfg.get("video.duration_s", [45, 60])
     min_w, max_w = cfg.get("content.target_words", [130, 160])
+    # words per second relative to the Edge voices the word targets were tuned on
+    pace = float((cfg.get("video.voice_pace") or {}).get(voice(ctx), 1.0))
     if cfg.get("learning.test_length", True) and choice(ctx, "length", LENGTHS) == "short":
-        k = sum(SHORT_S) / (min_s + max_s)
+        k = sum(SHORT_S) / (min_s + max_s) * pace
         return {"duration_s": list(SHORT_S), "target_words": [round(min_w * k), round(max_w * k)],
                 "beats": [4, 5]}
-    return {"duration_s": [min_s, max_s], "target_words": [min_w, max_w],
+    return {"duration_s": [min_s, max_s], "target_words": [round(min_w * pace), round(max_w * pace)],
             "beats": cfg.get("content.beats", [5, 7])}
 
 

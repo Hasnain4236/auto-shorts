@@ -164,8 +164,8 @@ def run(ctx: StageContext) -> list[Path]:
     cfg = ctx.config
     script = read_json(ctx.path("script.json"))
     voices = cfg.get("video.voice", "en-IN-NeerjaNeural")
-    # several voices: the learning loop tests which one gets more views
-    voice = experiment.choice(ctx, "voice", voices) if isinstance(voices, list) else voices
+    # several voices: the learning loop tests which one gets more views (chosen before the script)
+    voice = experiment.voice(ctx)
     rate = int(cfg.get("video.voice_rate_pct", 8))
     min_s, max_s = experiment.length_settings(ctx)["duration_s"]
     target = (min_s + max_s) / 2
