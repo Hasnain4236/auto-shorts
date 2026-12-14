@@ -109,6 +109,18 @@ video:
   # breaks the rules is dropped (that beat gets stock footage), never fatal.
   graphics: true
   max_graphics: 2
+  cut_sfx: true                 # a soft whoosh on each cut (made by FFmpeg, nothing to license)
+
+images:
+  # AI pictures of exactly what's said (FLUX.2 [klein] 4B, Apache-2.0), offered next to the
+  # stock clips; the vision model picks (pipeline/imagegen.py). Skipped while no provider is set up.
+  enabled: true
+  # cloudflare: free 10,000 neurons/day, production allowed; needs CF_ACCOUNT_ID + CF_API_TOKEN.
+  # nvidia: testing only (its trial terms forbid production use); set IMAGEGEN_PROVIDER=nvidia locally.
+  provider: cloudflare
+  size: [768, 1344]
+  max_per_video: 8
+  label: "AI image"             # small corner tag on AI pictures; "" for none
 
 upload:
   youtube: true
@@ -139,6 +151,7 @@ learning:
   # that earn more views rank higher in trends. A summary goes to Telegram after each pull.
   test_length: true      # alternate ~30-40 s "short" videos with standard ones
   category_weight: 0.4   # how strongly past views per category steer topic choice
+  test_ai_images: true   # videos with and without AI pictures are compared on views
   telegram_report: true
 
 paths:

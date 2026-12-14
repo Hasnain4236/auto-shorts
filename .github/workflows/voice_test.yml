@@ -1,0 +1,47 @@
+name: Voice test
+
+# Manual only: makes the same Hinglish line with several open voice models (one job each) and
+# sends every sample to Telegram with how long it took on this machine.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [edge, kokoro, chatterbox, voxcpm, omnivoice]
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - name: Install ${{ matrix.engine }}
+        run: |
+          pip install -q requests soundfile
+          case "${{ matrix.engine }}" in
+            edge)       pip install -q edge-tts ;;
+            kokoro)     pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q kokoro ;;
+            chatterbox) pip install -q chatterbox-tts ;;
+            voxcpm)     pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q voxcpm ;;
+            omnivoice)  pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q omnivoice ;;
+          esac
+      - name: Make and send the samples
+        run: python scripts/voice_test.py ${{ matrix.engine }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-${{ matrix.engine }}
+          path: voice_samples/
+          if-no-files-found: ignore

@@ -5,6 +5,7 @@ its choices, and in the ledger's features, so `learn` can compare them later):
   hook_type  counterintuitive | stakes | question             (script)
   voice      one of video.voice                                (tts)
   length     short (~30-40 s) | standard (video.duration_s)    (script word count, tts, qa)
+  ai_images  on | off: AI pictures offered next to stock         (footage; only once a provider is set up)
   category   what the topic is about                            (trends: a ranking bonus,
                                                                  not a pick; trends must stay topical)
 Choice = epsilon-greedy on each option's average view score (pipeline/learn.py choose_arm):

@@ -14,6 +14,10 @@ Graphics (video.graphics): a beat the writer gave a "graphic" (a number, compari
 process) gets an animated graphic instead of stock, on the shot where the number is spoken
 (pipeline/graphics.py).
 
+AI pictures (images.enabled, pipeline/imagegen.py): each shot also gets one FLUX picture of
+exactly what is said, judged by the vision model next to the stock candidates. Videos with and
+without them are an experiment arm (ai_images), so the learning loop sees which gets more views.
+
 Outputs: clips/ (shot media), footage.json
 """
 from __future__ import annotations
@@ -24,11 +28,11 @@ import shutil
 from pathlib import Path
 from typing import Any
 
-from pipeline import graphics, http
+from pipeline import experiment, graphics, http, imagegen
 from pipeline.cards import render_card
 from pipeline.config import env
 from pipeline.llm import LLMError
-from pipeline.media import black_segments, font_path
+from pipeline.media import black_segments, font_path, run_ffmpeg
 from pipeline.stages import StageContext
 from pipeline.state import atomic_write_json, read_json
 
@@ -303,6 +307,13 @@ poor picks. Score high only when the image shows the video's actual subject (fro
 title) or exactly what the narrator describes; an image that merely matches a side word
 ("balcony", "scientist", "clock") while the video is about something else scores 5 or less.
 Reject close-ups of people's bodies, generic lab/office stock and staged lifestyle shots.
+Images marked (AI image) were drawn for that exact shot. Prefer the AI image over any stock
+video or photo that only matches a side word or shows a generic scene. A real photo beats it
+only when it shows the specific real thing named (that satellite, animal, place, instrument);
+a real video beats it only when it shows the subject itself just as clearly (motion holds
+viewers, which matters most in the opening shot). Score an AI image 4 or less if it is
+scientifically wrong, has garbled text, extra fingers/limbs, melted or impossible shapes, or
+looks fake.
 Reject images that are unrelated, mostly
 text/logos/watermarks, nearly black or blank, show a recognisable real person or celebrity,
 or are distressing. Do not pick the same image for two shots.
@@ -353,6 +364,24 @@ def mix_shortlist(pool: list[dict[str, Any]], photos: int = 2) -> list[dict[str,
     return head + [c for c in pool if c not in head]
 
 
+def _thumb_bytes(c: dict[str, Any]) -> bytes | None:
+    if c.get("thumb_path"):   # an AI picture on disk: send a small copy
+        try:
+            import io
+
+            from PIL import Image
+
+            with Image.open(c["thumb_path"]) as im:
+                im = im.convert("RGB")
+                im.thumbnail((360, 640))
+                buf = io.BytesIO()
+                im.save(buf, "JPEG", quality=80)
+            return buf.getvalue()
+        except Exception:
+            return None
+    return _fetch_thumb(c["thumb"]) if c.get("thumb") else None
+
+
 def _fetch_thumb(url: str) -> bytes | None:
     try:
         r = http.session().get(url, timeout=15)
@@ -374,12 +403,14 @@ def vision_pick_batch(ctx: StageContext, items: list[dict[str, Any]], title: str
         for it in chunk:
             nums = []
             for c in it["cands"][:SHORTLIST]:
-                data = _fetch_thumb(c.get("thumb", "")) if c.get("thumb") else None
+                data = _thumb_bytes(c)
                 if data:
-                    nums.append(f"{len(images)} (photo)" if c.get("kind") == "photo" else str(len(images)))
+                    mark = {"photo": " (photo)", "ai": " (AI image)"}.get(c.get("kind"), "")
+                    nums.append(f"{len(images)}{mark}")
                     images.append(data)
                     owners.append((it["idx"], c))
-            lines.append(f'Shot {it["idx"]}: narrator says "{it["narration"]}" (headline: "{it["headline"]}"). '
+            opening = " (the opening shot)" if it.get("opening") else ""
+            lines.append(f'Shot {it["idx"]}{opening}: narrator says "{it["narration"]}" (headline: "{it["headline"]}"). '
                          f'Candidate images: {", ".join(nums) or "none"}')
         if not images:
             raise LLMError("no candidate thumbnails could be fetched")
@@ -408,9 +439,18 @@ def vision_pick_batch(ctx: StageContext, items: list[dict[str, Any]], title: str
     return picks
 
 
+def with_ai(pool: list[dict[str, Any]], ai: dict[str, Any] | None) -> list[dict[str, Any]]:
+    """The shot's AI picture goes into the shortlist the vision model sees."""
+    if not ai:
+        return pool
+    return pool[: SHORTLIST - 1] + [ai] + pool[SHORTLIST - 1:]
+
+
 def select_footage(ctx: StageContext, shots: list[dict[str, Any]], words: list[dict[str, Any]],
-                   title: str) -> dict[int, dict[str, Any] | None]:
-    """Two rounds: specific keywords, then broader 2-word queries for shots nothing fitted."""
+                   title: str, ai: dict[int, dict[str, Any]] | None = None) -> dict[int, dict[str, Any] | None]:
+    """Two rounds: specific keywords, then broader 2-word queries for shots nothing fitted.
+    `ai`: {shot index: AI picture candidate}, offered in the first round."""
+    ai = ai or {}
     chosen: dict[int, dict[str, Any] | None] = {i: None for i in range(len(shots))}
     used: set[str] = set()
     for rnd in range(2):
@@ -423,16 +463,22 @@ def select_footage(ctx: StageContext, shots: list[dict[str, Any]], words: list[d
             # The first second decides the swipe: the hook always gets moving video.
             pool = gather_pool(ctx, list(dict.fromkeys(q for q in queries if q)), used, shot["end"] - shot["start"],
                                photos=shot.get("slot") != "hook")
+            if rnd == 0:
+                pool = with_ai(pool, ai.get(i))
             if pool:
                 items.append({"idx": i, "narration": shot_narration(shot, words) or shot["on_screen_text"],
-                              "headline": shot["on_screen_text"], "cands": pool, "need": shot["end"] - shot["start"]})
+                              "headline": shot["on_screen_text"], "cands": pool, "need": shot["end"] - shot["start"],
+                              "opening": shot.get("slot") == "hook"})
         if not items:
             continue
         try:
             picks = vision_pick_batch(ctx, items, title)
         except LLMError as e:
             log.warning("footage: vision check unavailable (%s); using tag matching", e)
-            picks = {it["idx"]: choose(it["cands"], it["cands"][0]["query"], it["need"], used) for it in items}
+            # the AI picture was drawn for exactly this shot, so it beats a tag match
+            picks = {it["idx"]: ai.get(it["idx"]) if rnd == 0 and ai.get(it["idx"]) else
+                     choose([c for c in it["cands"] if c.get("kind") != "ai"] or it["cands"], it["cands"][0]["query"],
+                            it["need"], used) for it in items}
         for idx, cand in picks.items():
             base = cand["id"].rsplit("_", 1)[0] if cand else None
             if cand and base not in used:
@@ -458,51 +504,147 @@ def run(ctx: StageContext) -> list[Path]:
     facts_path = ctx.path("facts.json")
     topic = read_json(facts_path).get("topic", "") if facts_path.exists() else ""
     title = f"{script['title']} (topic: {topic})" if topic else script["title"]
-    found = select_footage(ctx, [shots[n] for n in stock], timing.get("words", []), title) if stock else {}
+    ai = make_ai_candidates(ctx, [shots[n] for n in stock], timing.get("words", []), script["title"], topic,
+                            clips_dir, font) if stock else {}
+    found = select_footage(ctx, [shots[n] for n in stock], timing.get("words", []), title, ai) if stock else {}
     chosen = {n: found.get(k) for k, n in enumerate(stock)}
+    # Stock and photos first, so graphics can be drawn over them and empty shots can reuse them.
     for n, shot in enumerate(shots):
+        if not shot.get("graphic"):
+            _fill_shot(n, shot, chosen.get(n), clips_dir, cache)
+    for n, shot in enumerate(shots):
+        if not shot.get("graphic"):
+            continue
         need = shot["end"] - shot["start"]
-        if shot.get("graphic"):
-            dest = clips_dir / f"{n:02d}_{shot['slot']}.mp4"
-            try:
-                # a little longer than the shot, so compose never has to loop it
-                graphics.render(shot["graphic"], dest, need + 0.5, fps, font, palette_idx=n,
-                                start_at=shot.get("graphic_at", 0.3))
-                shot.update(kind="graphic", file=dest.name, attribution=None)
-                log.info("footage: %-7s %.1fs graphic: %s", shot["slot"], need, graphics.spec_text(shot["graphic"]))
-                continue
-            except Exception as e:
-                log.warning("footage: graphic for %s failed (%s); using a text card", shot["slot"], e)
-            chosen[n] = None
-        picked = chosen.get(n)
-        if picked:
-            try:
-                photo = picked.get("kind") == "photo"
-                ext = ".jpg" if photo else ".mp4"
-                cached = download(picked["url"], cache / f"{picked['id']}{ext}")
-                if photo:
-                    picked["width"], picked["height"] = check_photo(cached)
-                # Specks on black, a starless night, a long fade-in: on a phone that reads as a dead
-                # screen (and QA rejects the whole video for it), so a text card goes there instead.
-                elif black_segments(cached, seconds=need + 1.0):
-                    raise ValueError("clip is mostly black where it would be shown")
-                dest = clips_dir / f"{n:02d}_{shot['slot']}{ext}"
-                shutil.copyfile(cached, dest)
-                shot.update(kind="photo" if photo else "stock", file=dest.name, query=picked["query"],
-                            width=picked["width"], height=picked["height"], clip_duration=picked["duration"],
-                            vision=picked.get("vision"),
-                            attribution={k: picked.get(k, "") for k in ("provider", "author", "page_url", "licence")})
-                log.info("footage: %-7s %.1fs '%s' -> %s %sx%s %s", shot["slot"], need, picked["query"],
-                         picked["provider"], picked["width"], picked["height"],
-                         (picked.get("vision") or {}).get("reason", ""))
-                continue
-            except Exception as e:
-                log.warning("footage: can't use the clip for %s (%s); using a text card", shot["slot"], e)
-        dest = clips_dir / f"{n:02d}_{shot['slot']}.jpg"
-        render_card(shot["on_screen_text"] or script["title"], dest, font, palette_idx=n)
-        shot.update(kind="card", file=dest.name, attribution=None)
-        log.info("footage: %-7s %.1fs no fitting stock clip -> text card", shot["slot"], need)
+        dest = clips_dir / f"{n:02d}_{shot['slot']}.mp4"
+        try:
+            backdrop = _still_of(shots, n, clips_dir)
+            # a little longer than the shot, so compose never has to loop it
+            graphics.render(shot["graphic"], dest, need + 0.5, fps, font, palette_idx=n,
+                            start_at=shot.get("graphic_at", 0.3), backdrop=backdrop)
+            shot.update(kind="graphic", file=dest.name, attribution=None)
+            log.info("footage: %-7s %.1fs graphic: %s%s", shot["slot"], need, graphics.spec_text(shot["graphic"]),
+                     " (on a photo of the subject)" if backdrop else "")
+        except Exception as e:
+            log.warning("footage: graphic for %s failed (%s)", shot["slot"], e)
+            shot["kind"] = None
+    for n, shot in enumerate(shots):
+        if shot.get("kind") is None:
+            if not reuse_visual(shots, n):
+                dest = clips_dir / f"{n:02d}_{shot['slot']}.jpg"
+                render_card(shot["on_screen_text"] or script["title"], dest, font, palette_idx=n)
+                shot.update(kind="card", file=dest.name, attribution=None)
+                log.info("footage: %-7s no visual at all -> text card", shot["slot"])
 
     out = ctx.path("footage.json")
     atomic_write_json(out, {"shots": shots})
     return [out, clips_dir]
+
+
+def make_ai_candidates(ctx: StageContext, shots: list[dict[str, Any]], words: list[dict[str, Any]], title: str,
+                       topic: str, clips_dir: Path, font: Path) -> dict[int, dict[str, Any]]:
+    """{shot index: candidate} of AI pictures, or {} when they're off, not set up, or failing."""
+    cfg = ctx.config
+    name = imagegen.provider(cfg)
+    if not name:
+        if cfg.get("images.enabled", False):
+            log.info("footage: AI pictures are on but no image provider is set up; skipping them")
+        return {}
+    if cfg.get("learning.test_ai_images", True) and experiment.choice(ctx, "ai_images", ["on", "off"]) == "off":
+        log.info("footage: this video tests no AI pictures (ai_images=off)")
+        return {}
+    info = [{"idx": k, "narration": shot_narration(s, words) or s["on_screen_text"], "headline": s["on_screen_text"],
+             "keywords": s.get("keywords")} for k, s in enumerate(shots)][: int(cfg.get("images.max_per_video", 8))]
+    try:
+        prompts = imagegen.write_prompts(ctx.llm, title, topic, info)
+    except Exception as e:
+        log.warning("footage: couldn't write AI picture prompts (%s)", e)
+        return {}
+    out_dir = ctx.path("ai_images")
+    out_dir.mkdir(exist_ok=True)
+    w, h = cfg.get("images.size", [768, 1344])
+    made = imagegen.make_all(prompts, out_dir, name, (int(w), int(h)))
+    ctx.state.add_quota(f"images.{name}", len(made))
+    log.info("footage: %d/%d AI pictures made (%s)", len(made), len(prompts), name)
+    label = None
+    if made and cfg.get("images.label"):
+        try:
+            label = imagegen.label_png(str(cfg.get("images.label")), clips_dir / "ai_label.png", font).name
+        except Exception as e:
+            log.warning("footage: AI label failed (%s)", e)
+    return {k: {"id": f"ai-{k}", "kind": "ai", "provider": "flux", "path": str(p), "thumb_path": str(p),
+                "url": "", "width": int(w), "height": int(h), "duration": 0.0, "query": prompts[k][:80],
+                "prompt": prompts[k], "relevance": 1.0, "label": label, "author": imagegen.CREDIT,
+                "page_url": "", "licence": "AI-generated"} for k, p in made.items()}
+
+
+def reuse_visual(shots: list[dict[str, Any]], n: int) -> bool:
+    """A shot nothing fitted gets another shot's on-topic photo/clip instead of a plain text
+    card; compose shows it with a different framing (variant), and the headline still shows.
+    Prefers a donor used least and not right next to this shot."""
+    donors = [k for k, s in enumerate(shots) if s.get("kind") in ("stock", "photo", "ai") and not s.get("reused_from")]
+    if not donors:
+        return False
+    uses = {k: sum(1 for s in shots if s.get("reused_from") == shots[k]["slot"]) for k in donors}
+    k = max(donors, key=lambda d: (-uses[d], min(abs(d - n), 4)))
+    d = shots[k]
+    shots[n].update({key: d.get(key) for key in ("kind", "file", "width", "height", "clip_duration", "query",
+                                                  "attribution", "label")},
+                    variant=1, reused_from=d["slot"])
+    log.info("footage: %-7s no fitting visual -> reusing %s's %s, reframed", shots[n]["slot"], d["slot"], d["kind"])
+    return True
+
+
+def _still_of(shots: list[dict[str, Any]], n: int, clips_dir: Path) -> Path | None:
+    """A still of the nearest photo/clip, for a graphic's backdrop."""
+    donors = sorted((k for k, s in enumerate(shots) if s.get("kind") in ("stock", "photo", "ai")),
+                    key=lambda k: abs(k - n))
+    if not donors:
+        return None
+    d = shots[donors[0]]
+    src = clips_dir / d["file"]
+    if d["kind"] in ("photo", "ai"):
+        return src
+    still = clips_dir / f"{n:02d}_backdrop.jpg"
+    try:
+        run_ffmpeg(["-ss", "1", "-i", str(src), "-frames:v", "1", "-q:v", "3", str(still)], desc="backdrop still")
+        return still
+    except Exception:
+        return None
+
+
+def _fill_shot(n: int, shot: dict[str, Any], picked: dict[str, Any] | None, clips_dir: Path, cache: Path) -> None:
+    """Download the picked photo/clip into the shot; leaves kind None if there's nothing usable."""
+    need = shot["end"] - shot["start"]
+    shot["kind"] = None
+    if not picked:
+        return
+    if picked.get("kind") == "ai":
+        dest = clips_dir / f"{n:02d}_{shot['slot']}.jpg"
+        shutil.copyfile(picked["path"], dest)
+        shot.update(kind="ai", file=dest.name, query=picked["query"], prompt=picked["prompt"], width=picked["width"],
+                    height=picked["height"], clip_duration=0.0, vision=picked.get("vision"), label=picked.get("label"),
+                    attribution={"provider": "flux", "author": imagegen.CREDIT, "page_url": "", "licence": "AI-generated"})
+        log.info("footage: %-7s %.1fs AI picture: %s | %s", shot["slot"], need, picked["prompt"][:70],
+                 (picked.get("vision") or {}).get("reason", ""))
+        return
+    try:
+        photo = picked.get("kind") == "photo"
+        ext = ".jpg" if photo else ".mp4"
+        cached = download(picked["url"], cache / f"{picked['id']}{ext}")
+        if photo:
+            picked["width"], picked["height"] = check_photo(cached)
+        # Specks on black, a starless night, a long fade-in: on a phone that reads as a dead
+        # screen (and QA rejects the whole video for it), so another visual goes there instead.
+        elif black_segments(cached, seconds=need + 1.0):
+            raise ValueError("clip is mostly black where it would be shown")
+        dest = clips_dir / f"{n:02d}_{shot['slot']}{ext}"
+        shutil.copyfile(cached, dest)
+        shot.update(kind="photo" if photo else "stock", file=dest.name, query=picked["query"],
+                    width=picked["width"], height=picked["height"], clip_duration=picked["duration"],
+                    vision=picked.get("vision"),
+                    attribution={k: picked.get(k, "") for k in ("provider", "author", "page_url", "licence")})
+        log.info("footage: %-7s %.1fs '%s' -> %s %sx%s %s", shot["slot"], need, picked["query"],
+                 picked["provider"], picked["width"], picked["height"], (picked.get("vision") or {}).get("reason", ""))
+    except Exception as e:
+        log.warning("footage: can't use the clip for %s (%s)", shot["slot"], e)

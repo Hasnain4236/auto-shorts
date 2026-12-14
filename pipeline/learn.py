@@ -221,7 +221,7 @@ def score_videos(rows: list[dict[str, Any]]) -> None:
 
 
 # What `learn` compares. "language" is only measured (the channel picks it in config).
-DIMENSIONS = ["hook_type", "voice", "length", "category", "language"]
+DIMENSIONS = ["hook_type", "voice", "length", "category", "language", "ai_images"]
 
 
 def feature(row: dict[str, Any], dimension: str) -> str | None:

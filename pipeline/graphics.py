@@ -259,14 +259,33 @@ def frame(spec: dict[str, Any], t: float, font_path: Path, seconds: float, palet
     return img
 
 
+def backdrop_from(image: Path, palette_idx: int = 0) -> Image.Image:
+    """A photo of the video's subject, blurred, darkened and tinted, so the graphic sits on the
+    topic itself instead of a flat gradient, and the numbers stay readable on top."""
+    from PIL import ImageFilter, ImageOps
+
+    with Image.open(image) as im:
+        photo = ImageOps.fit(im.convert("RGB"), (W, H))
+    photo = photo.filter(ImageFilter.GaussianBlur(18))
+    tint = _gradient((W, H), *PALETTES[palette_idx % len(PALETTES)])
+    return Image.blend(Image.eval(photo, lambda v: int(v * 0.45)), tint, 0.35)
+
+
 def render(spec: dict[str, Any], out: Path, seconds: float, fps: int, font_path: Path,
-           palette_idx: int = 0, start_at: float = 0.3) -> Path:
-    """Render the graphic to an H.264 MP4 of exactly `seconds` at 1080x1920."""
+           palette_idx: int = 0, start_at: float = 0.3, backdrop: Path | None = None) -> Path:
+    """Render the graphic to an H.264 MP4 of exactly `seconds` at 1080x1920. `backdrop`: an
+    image of the subject to draw it on (else a colour gradient)."""
     problems = validate_spec(spec)
     if problems:
         raise ValueError("bad graphic: " + "; ".join(problems))
     frames = max(1, round(seconds * fps))
-    bg = _gradient((W, H), *PALETTES[palette_idx % len(PALETTES)])
+    bg = None
+    if backdrop:
+        try:
+            bg = backdrop_from(backdrop, palette_idx)
+        except Exception:
+            bg = None
+    bg = bg or _gradient((W, H), *PALETTES[palette_idx % len(PALETTES)])
     cmd = [ffmpeg_bin(), "-y", "-hide_banner", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
            "-s", f"{W}x{H}", "-r", str(fps), "-i", "-", "-frames:v", str(frames), "-c:v", "libx264",
            "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(out)]

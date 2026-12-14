@@ -47,9 +47,12 @@ def build_description(ctx: StageContext, script: dict[str, Any]) -> str:
     meta = read_json(ctx.path("compose.json")) if ctx.path("compose.json").exists() else {}
     if meta.get("music_attribution"):
         desc += "\n\n" + meta["music_attribution"]
-    credits = photo_credits(read_json(ctx.path("footage.json"))["shots"]) if ctx.path("footage.json").exists() else []
+    shots = read_json(ctx.path("footage.json"))["shots"] if ctx.path("footage.json").exists() else []
+    credits = photo_credits(shots)
     if credits:
         desc += "\n\nPhotos: " + "; ".join(credits)
+    if any(s.get("kind") == "ai" for s in shots):
+        desc += "\n\nSome pictures in this video are AI-generated illustrations."
     return desc[:5000]
 
 
