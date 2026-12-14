@@ -142,10 +142,18 @@ def telegram(method: str, data: dict, files: dict | None = None) -> None:
     if not token or not chat:
         print("(no Telegram secrets; not sent)")
         return
-    r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data={"chat_id": chat, **data},
-                      files=files, timeout=120)
-    if r.status_code != 200:
-        print(f"Telegram {method} failed: HTTP {r.status_code}")
+    for attempt in range(3):   # Telegram sometimes resets the connection; never fail the test over it
+        try:
+            for f in (files or {}).values():
+                f[1].seek(0)
+            r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data={"chat_id": chat, **data},
+                              files=files, timeout=120)
+            if r.status_code == 200:
+                return
+            print(f"Telegram {method} failed: HTTP {r.status_code}")
+        except requests.RequestException as e:
+            print(f"Telegram {method} failed: {type(e).__name__}")
+        time.sleep(5 * (attempt + 1))
 
 
 def main() -> int:

@@ -99,8 +99,9 @@ video:
   resolution: [1080, 1920]
   fps: 30
   # edge-tts voice, or a list: each video gets one of them (the analytics record which).
-  # English: "en-IN-NeerjaNeural"
-  voice: ["hi-IN-MadhurNeural", "hi-IN-SwaraNeural"]
+  # English: "en-IN-NeerjaNeural". "voxcpm:<name>" = VoxCPM2 cloning assets/voices/voxcpm_<name>.wav
+  # (pipeline/voxcpm.py; ~10 min of CPU per video, falls back to Edge if unavailable).
+  voice: ["hi-IN-MadhurNeural", "hi-IN-SwaraNeural", "voxcpm:woman", "voxcpm:man"]
   voice_rate_pct: 25            # starting speed; auto-adjusted to fit duration_s
   music_dir: "assets/music"     # royalty-free tracks I add
   font: "assets/fonts/Inter-Bold.ttf"
