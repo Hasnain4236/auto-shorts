@@ -2372,5 +2372,30 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-14T05:34:54+00:00",
+    "topic": "How do grandmasters use statistical calculation engines to analyze chess opening novelties?",
+    "title": "Engine 20‑Move Opening Book",
+    "run_id": "2026-12-14_how-do-grandmasters-use-statistical-calculation-en",
+    "youtube_id": "33A8cKsTQNk",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "पहला चाल गलत हुआ तो खेल हार सकते हो।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 93,
+      "duration_s": 29.19,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "length": "short",
+        "hook_type": "stakes",
+        "voice": "voxcpm:man"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
