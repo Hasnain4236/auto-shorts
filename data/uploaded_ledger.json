@@ -2397,5 +2397,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-14T07:02:11+00:00",
+    "topic": "How do atmospheric temperature drops condense water vapor into localized rainfall?",
+    "title": "Why Rain Can Wait Six Hours",
+    "run_id": "2026-12-14_how-do-atmospheric-temperature-drops-condense-wate",
+    "youtube_id": "j8NSYshVtcw",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "आपकी छत छह घंटे सूखी रह सकती है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 140,
+      "duration_s": 38.8,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
