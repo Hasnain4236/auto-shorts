@@ -35,6 +35,15 @@ class VoxError(RuntimeError):
     pass
 
 
+def model_args() -> list[str]:
+    """Local model files when CI has them (VOXCPM_MODEL / VOXCPM_MMPROJ, kept in the Actions
+    cache); otherwise llama.cpp downloads them from Hugging Face."""
+    m, mm = os.environ.get("VOXCPM_MODEL", ""), os.environ.get("VOXCPM_MMPROJ", "")
+    if m and mm and Path(m).exists() and Path(mm).exists():
+        return ["-m", m, "-mm", mm]
+    return ["-hf", MODEL]
+
+
 def server_exe() -> str | None:
     return os.environ.get("LLAMA_SERVER") or shutil.which("llama-server")
 
@@ -53,7 +62,7 @@ def server(log_path: Path, port: int = 8089, timeout_s: float = 1500) -> Iterato
     if not exe:
         raise VoxError("llama-server not found (set LLAMA_SERVER)")
     with log_path.open("w", encoding="utf-8") as logf:
-        proc = subprocess.Popen([exe, "-hf", MODEL, "--host", "127.0.0.1", "--port", str(port),
+        proc = subprocess.Popen([exe, *model_args(), "--host", "127.0.0.1", "--port", str(port),
                                  "-t", str(os.cpu_count() or 4)], stdout=logf, stderr=subprocess.STDOUT)
         base = f"http://127.0.0.1:{port}"
         try:

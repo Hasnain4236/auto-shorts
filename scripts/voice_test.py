@@ -85,6 +85,30 @@ def voxcpm_cpp():
         yield f"VoxCPM2 fast build (llama.cpp), same {name} voice", p
 
 
+def pipeline():
+    """The exact code the daily videos run: pipeline/voxcpm.py (llama-server, cloned voice, seed
+    retries) and pipeline/align.py (the script's words timed to the audio)."""
+    import json
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from pipeline import voxcpm
+    from pipeline.align import Aligner
+
+    hook, rest = TEXT.split("? ", 1)
+    segs = [{"name": "hook", "text": hook + "?"}, {"name": "beat1", "text": rest}]
+    for name in ("woman", "man"):
+        work = OUT / f"pipeline_{name}"
+        work.mkdir(parents=True, exist_ok=True)
+        voxcpm.synthesise(segs, name, work)
+        aligner = Aligner("hi")
+        words = [w for s in segs for w in aligner.segment_words(s["text"], work / f"{s['name']}.mp3")]
+        print(json.dumps(words[:8], ensure_ascii=False))
+        out = OUT / f"pipeline_{name}.mp3"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(work / "hook.mp3"), "-i", str(work / "beat1.mp3"),
+                        "-filter_complex", "[0:a][1:a]concat=n=2:v=0:a=1", "-b:a", "128k", str(out)], check=True)
+        yield f"VoxCPM2 via the daily-video code ({name}), {len(words)} words timed", out
+
+
 def omnivoice():
     import soundfile as sf
     import torch
@@ -100,6 +124,7 @@ def omnivoice():
 
 
 ENGINES = {"edge": edge, "kokoro": kokoro, "chatterbox": chatterbox, "voxcpm": voxcpm, "voxcpm_cpp": voxcpm_cpp,
+           "pipeline": pipeline,
            "omnivoice": omnivoice}
 
 

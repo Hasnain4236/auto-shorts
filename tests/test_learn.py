@@ -113,3 +113,22 @@ def test_report_names_best_and_worst():
           "guidance": {"summary": "Sports physics wins."}}
     text = learn.report(pb, [{"title": "Curving ball", "views_3d": 900, "age_days": 4}])
     assert "best sports" in text and "worst ai_software" in text and "Curving ball" in text
+
+
+def test_new_option_gets_two_trials_not_every_video(tmp_path):
+    from datetime import datetime, timezone
+
+    cfg = _cfg(tmp_path)
+    cfg.raw.setdefault("learning", {})["explore_rate"] = 0.0
+    atomic_write_json(tmp_path / "playbook.json", {"arms": {"voice": {
+        "hi-IN-SwaraNeural": {"n": 15, "mean": 0.7}, "hi-IN-MadhurNeural": {"n": 21, "mean": 0.6}}}})
+    options = ["hi-IN-SwaraNeural", "hi-IN-MadhurNeural", "voxcpm:woman"]
+    rng = random.Random(1)
+    assert learn.choose_arm(cfg, "voice", options, rng) == "voxcpm:woman"        # brand new: try it
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    atomic_write_json(cfg.ledger_path, [{"ts": now, "features": {"voice": "voxcpm:woman"}},
+                                        {"ts": "2026-01-01T00:00:00+00:00", "features": {"voice": "voxcpm:woman"}}])
+    assert learn.choose_arm(cfg, "voice", options, rng) == "voxcpm:woman"        # 1 recent trial: one more
+    entries = learn.Ledger(cfg.ledger_path).entries + [{"ts": now, "features": {"voice": "voxcpm:woman"}}]
+    atomic_write_json(cfg.ledger_path, entries)
+    assert learn.choose_arm(cfg, "voice", options, rng) == "hi-IN-SwaraNeural"   # 2 trials waiting: back to the best

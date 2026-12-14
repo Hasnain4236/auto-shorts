@@ -63,12 +63,35 @@ def arm_means(config: Config, dimension: str) -> dict[str, dict[str, float]]:
     return load_playbook(config).get("arms", {}).get(dimension, {})
 
 
+def recent_trials(config: Config, dimension: str, days: int = 4) -> dict[str, int]:
+    """Videos already made with each option that are still too new to have a score. They count
+    as trials, so a new option gets a couple of videos rather than every video until its first
+    ones are old enough to score (3 days = 24 videos)."""
+    path = getattr(config, "ledger_path", None)
+    if not path or not Path(path).exists():
+        return {}
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    counts: dict[str, int] = {}
+    for row in Ledger(Path(path)).entries:
+        try:
+            if datetime.fromisoformat(str(row.get("ts", ""))) < cutoff:
+                continue
+        except ValueError:
+            continue
+        value = feature(row, dimension)
+        if value:
+            counts[value] = counts.get(value, 0) + 1
+    return counts
+
+
 def choose_arm(config: Config, dimension: str, options: list[str], rng: random.Random | None = None) -> str:
-    """Epsilon-greedy: explore with prob learning.explore_rate or while any arm has < 2 samples."""
+    """Epsilon-greedy: explore with prob learning.explore_rate, or while an option has fewer than
+    2 videos (scored, or made in the last few days and waiting for their score)."""
     rng = rng or random.Random()
     arms = arm_means(config, dimension)
     eps = float(config.get("learning.explore_rate", 0.3))
-    under = [o for o in options if arms.get(o, {}).get("n", 0) < 2]
+    trials = recent_trials(config, dimension)
+    under = [o for o in options if arms.get(o, {}).get("n", 0) + trials.get(o, 0) < 2]
     if under:
         return rng.choice(under)
     if rng.random() < eps:

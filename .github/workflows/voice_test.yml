@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [edge, kokoro, chatterbox, voxcpm, voxcpm_cpp, omnivoice]
+        engine: [edge, kokoro, chatterbox, voxcpm, voxcpm_cpp, pipeline, omnivoice]
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -47,6 +47,17 @@ jobs:
               curl -sSL -o llama.tgz "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-ubuntu-x64.tar.gz"
               mkdir -p llama && tar -xzf llama.tgz -C llama
               echo "LLAMA_TTS=$(find "$PWD/llama" -name llama-tts -type f | head -1)" >> "$GITHUB_ENV" ;;
+            pipeline)
+              pip install -q -r requirements.txt
+              curl -sSL -o llama.tgz "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-ubuntu-x64.tar.gz"
+              mkdir -p llama && tar -xzf llama.tgz -C llama
+              echo "LLAMA_SERVER=$(find "$PWD/llama" -name llama-server -type f | head -1)" >> "$GITHUB_ENV"
+              mkdir -p ~/voxcpm2
+              for f in VoxCPM2-Q8_0.gguf mmproj-VoxCPM2-BF16.gguf; do
+                curl -sSL --retry 3 -o ~/voxcpm2/$f "https://huggingface.co/ggml-org/VoxCPM2-GGUF/resolve/main/$f"
+              done
+              echo "VOXCPM_MODEL=$HOME/voxcpm2/VoxCPM2-Q8_0.gguf" >> "$GITHUB_ENV"
+              echo "VOXCPM_MMPROJ=$HOME/voxcpm2/mmproj-VoxCPM2-BF16.gguf" >> "$GITHUB_ENV" ;;
             omnivoice)  pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q omnivoice ;;
           esac
       - name: Make and send the samples
