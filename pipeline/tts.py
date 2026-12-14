@@ -7,6 +7,10 @@ captions stage uses directly (faster-whisper is only needed for the offline fall
 If the total length falls outside video.duration_s, the speaking rate is adjusted
 and the voice re-synthesised (max 2 retries).
 
+Voices named "voxcpm:<name>" use VoxCPM2 on the CPU (pipeline/voxcpm.py), cloning
+assets/voices/voxcpm_<name>.wav. It has no rate setting and no word timings, so the length is
+fitted with a tempo change and the script's words are timed against the audio (pipeline/align.py).
+
 Outputs: voice.mp3 (loudness-normalised to -16 LUFS), timing.json
 """
 from __future__ import annotations
@@ -20,7 +24,7 @@ import time
 from pathlib import Path
 from typing import Any
 
-from pipeline import experiment
+from pipeline import experiment, hinglish
 from pipeline.media import MediaError, probe, run_ffmpeg
 from pipeline.stages import StageContext
 from pipeline.state import atomic_write_json, read_json
@@ -96,6 +100,14 @@ def synthesise(segs: list[dict[str, str]], voices: list[str], rate_pct: int, wor
     Every segment uses the same voice.
     """
     for voice in voices:
+        if voice.startswith("voxcpm:"):
+            from pipeline import voxcpm
+
+            try:
+                return "voxcpm", voice, voxcpm.synthesise(segs, voice.split(":", 1)[1], work)
+            except Exception as e:
+                log.error("VoxCPM2 failed with %s (%s)", voice, e)
+            continue
         try:
             return "edge-tts", voice, [_edge_with_retry(s["text"], voice, rate_pct, work / f"{s['name']}.mp3")
                                        for s in segs]
@@ -103,6 +115,24 @@ def synthesise(segs: list[dict[str, str]], voices: list[str], rate_pct: int, wor
             log.error("edge-tts failed with %s (%s)", voice, e)
     log.error("edge-tts unavailable; falling back to offline Piper")
     return "piper", voices[0], [_piper_segment(s["text"], work / f"{s['name']}.mp3") for s in segs]
+
+
+MAX_TEMPO, MIN_TEMPO = 1.3, 0.9   # beyond these a tempo change starts to sound unnatural
+
+
+def fit_tempo(segs: list[dict[str, str]], work: Path, dur: float, min_s: float, max_s: float) -> float:
+    """For a voice without a rate setting: speed every segment up (or down a little) so the
+    total lands in the duration window. Returns the factor used (1.0 = untouched)."""
+    if min_s <= dur <= max_s - 0.5:
+        return 1.0
+    factor = round(min(MAX_TEMPO, max(MIN_TEMPO, dur / ((min_s + max_s) / 2))), 3)
+    for s in segs:
+        path = work / f"{s['name']}.mp3"
+        tmp = path.with_name(path.stem + ".tempo.mp3")
+        run_ffmpeg(["-i", str(path), "-filter:a", f"atempo={factor}", "-c:a", "libmp3lame", "-b:a", "192k", str(tmp)],
+                   desc="voice tempo")
+        tmp.replace(path)
+    return factor
 
 
 def assemble(segs: list[dict[str, str]], seg_words: list[list[dict[str, Any]]], work: Path, out: Path) -> dict[str, Any]:
@@ -159,6 +189,15 @@ def run(ctx: StageContext) -> list[Path]:
         rate = max(-10, min(35, new_rate))
         log.info("tts: outside %s–%ss, retrying at %s", min_s, max_s, _rate_str(rate))
 
+    if engine == "voxcpm":
+        from pipeline.align import Aligner
+
+        tempo = fit_tempo(segs, work, dur, min_s, max_s)
+        aligner = Aligner("hi" if hinglish.is_hinglish(cfg) else cfg.get("channel.language", "en"))
+        seg_words = [aligner.segment_words(s["text"], work / f"{s['name']}.mp3") for s in segs]
+        timing = assemble(segs, seg_words, work, out)
+        log.info("tts: VoxCPM2 %.1fs after tempo x%s, %d words timed", timing["duration"], tempo, len(timing["words"]))
+        rate = 0
     timing.update(engine=engine, voice=voice, rate=_rate_str(rate))
     tpath = ctx.path("timing.json")
     atomic_write_json(tpath, timing)
