@@ -74,6 +74,17 @@ def voxcpm():
         yield f"VoxCPM2 voice designed from a description: {name}", p
 
 
+def voxcpm_cpp():
+    """VoxCPM2 through llama.cpp (8-bit, no PyTorch), cloning the reference voices in assets/voices."""
+    tts = os.environ.get("LLAMA_TTS", "llama-tts")
+    for name in ("man", "woman"):
+        p = OUT / f"voxcpm_cpp_{name}.wav"
+        subprocess.run([tts, "-hf", "ggml-org/VoxCPM2-GGUF:Q8_0", "--tts-speaker-file",
+                        f"assets/voices/voxcpm_{name}.wav", "-p", TEXT, "--output", str(p),
+                        "-t", str(os.cpu_count() or 4)], check=True)
+        yield f"VoxCPM2 fast build (llama.cpp), same {name} voice", p
+
+
 def omnivoice():
     import soundfile as sf
     import torch
@@ -88,7 +99,8 @@ def omnivoice():
         yield f"OmniVoice voice designed from attributes: {name}", p
 
 
-ENGINES = {"edge": edge, "kokoro": kokoro, "chatterbox": chatterbox, "voxcpm": voxcpm, "omnivoice": omnivoice}
+ENGINES = {"edge": edge, "kokoro": kokoro, "chatterbox": chatterbox, "voxcpm": voxcpm, "voxcpm_cpp": voxcpm_cpp,
+           "omnivoice": omnivoice}
 
 
 def seconds(path: Path) -> float:
@@ -122,7 +134,7 @@ def main() -> int:
             if mp3 != path:
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-b:a", "128k", str(mp3)], check=True)
             dur = seconds(mp3)
-            note = " incl. loading the model" if i == 0 and engine != "edge" else ""
+            note = " incl. downloading/loading the model" if i == 0 and engine != "edge" else ""
             caption = f"🎙 {label}\n{dur:.1f} s of speech, made in {took:.0f} s on the GitHub machine{note}"
             print(caption)
             with mp3.open("rb") as f:

@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [edge, kokoro, chatterbox, voxcpm, omnivoice]
+        engine: [edge, kokoro, chatterbox, voxcpm, voxcpm_cpp, omnivoice]
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -42,6 +42,11 @@ jobs:
             kokoro)     pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q kokoro ;;
             chatterbox) pip install -q chatterbox-tts ;;
             voxcpm)     pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q voxcpm ;;
+            voxcpm_cpp)
+              # llama.cpp's ready-made Linux CPU build (pinned), runs VoxCPM2 without PyTorch
+              curl -sSL -o llama.tgz "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-ubuntu-x64.tar.gz"
+              mkdir -p llama && tar -xzf llama.tgz -C llama
+              echo "LLAMA_TTS=$(find "$PWD/llama" -name llama-tts -type f | head -1)" >> "$GITHUB_ENV" ;;
             omnivoice)  pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q omnivoice ;;
           esac
       - name: Make and send the samples
