@@ -13,6 +13,7 @@ untried options first, then mostly the best one, sometimes a random one to keep 
 """
 from __future__ import annotations
 
+import os
 from typing import Any
 
 from pipeline.learn import arm_means, choose_arm
@@ -24,10 +25,17 @@ LENGTHS = ["short", "standard"]
 SHORT_S = (30, 40)
 
 
+def forced_arms() -> dict[str, str]:
+    """FORCE_ARMS="ai_images=on,voice=voxcpm:woman": fixed choices for a test (dry) run."""
+    pairs = (kv.split("=", 1) for kv in os.environ.get("FORCE_ARMS", "").split(",") if "=" in kv)
+    return {k.strip(): v.strip() for k, v in pairs}
+
+
 def choice(ctx: StageContext, dimension: str, options: list[str]) -> str:
     exp = ctx.state.data.setdefault("experiment", {})
     if exp.get(dimension) not in options:
-        exp[dimension] = choose_arm(ctx.config, dimension, options)
+        forced = forced_arms().get(dimension)
+        exp[dimension] = forced if forced in options else choose_arm(ctx.config, dimension, options)
         ctx.state.save()
     return exp[dimension]
 

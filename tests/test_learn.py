@@ -132,3 +132,12 @@ def test_new_option_gets_two_trials_not_every_video(tmp_path):
     entries = learn.Ledger(cfg.ledger_path).entries + [{"ts": now, "features": {"voice": "voxcpm:woman"}}]
     atomic_write_json(cfg.ledger_path, entries)
     assert learn.choose_arm(cfg, "voice", options, rng) == "hi-IN-SwaraNeural"   # 2 trials waiting: back to the best
+
+
+def test_forced_arms_for_test_runs(monkeypatch):
+    from pipeline import experiment
+
+    monkeypatch.setenv("FORCE_ARMS", "ai_images=on, voice=voxcpm:woman,bad")
+    assert experiment.forced_arms() == {"ai_images": "on", "voice": "voxcpm:woman"}
+    monkeypatch.setenv("FORCE_ARMS", "")
+    assert experiment.forced_arms() == {}
