@@ -2527,5 +2527,31 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-15T10:46:19+00:00",
+    "topic": "How do polarized 3D glasses split optical images to trick brain depth perception?",
+    "title": "3D Glasses Kaise Depth Banate Hain?",
+    "run_id": "2026-12-15_how-do-polarized-3d-glasses-split-optical-images-t",
+    "youtube_id": "w0EBRIegBHk",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "बिना glasses 3D film flat दिखेगा",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 149,
+      "duration_s": 56.29,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-MadhurNeural",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
