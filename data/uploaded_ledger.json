@@ -2553,5 +2553,31 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-15T12:13:00+00:00",
+    "topic": "What gas escapes chopped onions to trigger instant human tears?",
+    "title": "Pyaaz Kaate To Aankhein Kyun Jalti Hain?",
+    "run_id": "2026-12-15_what-gas-escapes-chopped-onions-to-trigger-instant",
+    "youtube_id": "QWNiD6bfLJM",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "प्याज़ काटने पर आँखें अक्सर रोती हैं",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 122,
+      "duration_s": 35.18,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
