@@ -2449,5 +2449,31 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-15T02:54:34+00:00",
+    "topic": "Why do deep underground coal mine explosions occur spontaneously?",
+    "title": "Coal Mine Blast Kyun Hota Hai?",
+    "run_id": "2026-12-15_why-do-deep-underground-coal-mine-explosions-occur",
+    "youtube_id": "37Zr5dbxfrQ",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "भूगर्भ में छुपा खतरा अचानक फट सकता है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 102,
+      "duration_s": 38.83,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
