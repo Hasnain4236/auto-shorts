@@ -2501,5 +2501,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-15T08:14:27+00:00",
+    "topic": "How do woven blanket fibers trap insulating dead air to retain body heat?",
+    "title": "Kambal Dabaane Se Thand Kyun Lagti Hai?",
+    "run_id": "2026-12-15_how-do-woven-blanket-fibers-trap-insulating-dead-a",
+    "youtube_id": "qA4D7776ev4",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "कंबल दबा दिया तो सर्दी में कपकपाओगे",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 96,
+      "duration_s": 36.4,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
