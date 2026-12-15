@@ -2475,5 +2475,31 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-15T05:50:17+00:00",
+    "topic": "Why do modern car automatic transmissions optimize gear shifts to maximize fuel efficiency?",
+    "title": "Automatic Gears Fuel Kyun Bachate Hain?",
+    "run_id": "2026-12-15_why-do-modern-car-automatic-transmissions-optimize",
+    "youtube_id": "rl9BSi1N-mE",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ज़्यादा गियर असल में पेट्रोल बचाते हैं आज",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 93,
+      "duration_s": 33.8,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
