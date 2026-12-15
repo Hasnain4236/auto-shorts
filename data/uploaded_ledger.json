@@ -2579,5 +2579,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-15T22:23:15+00:00",
+    "topic": "How do sports scientists measure and reduce injury risks in women's FA Cup fixtures?",
+    "title": "Period Tracking Helps Win Women's World Cup",
+    "run_id": "2026-12-15_how-do-sports-scientists-measure-and-reduce-injury",
+    "youtube_id": "OrhG1iecGdg",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "मिस्ड गोल? पीरियड थकान मारती है।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 93,
+      "duration_s": 37.9,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
