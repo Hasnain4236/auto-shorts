@@ -2605,5 +2605,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-16T00:57:46+00:00",
+    "topic": "Why do global stock markets crash rapidly during automated sell-offs?",
+    "title": "High‑Frequency Algorithms Can Shake Markets",
+    "run_id": "2026-12-16_why-do-global-stock-markets-crash-rapidly-during-a",
+    "youtube_id": "hsZ9SdyiXck",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "हाई‑फ्रीक्वेंसी एल्गोरिदम बाजार को हिला सकते हैं",
+      "hook_type": "counterintuitive",
+      "trend_source": "google_trends",
+      "words": 97,
+      "duration_s": 37.07,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "on"
+      },
+      "category": "history_inventions",
+      "language": "hinglish"
+    }
   }
 ]
