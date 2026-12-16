@@ -2657,5 +2657,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-16T06:15:17+00:00",
+    "topic": "What defensive chemical weapon are onions unleashing when your knife hits them?",
+    "title": "Pyaaz Rulata Kyun Hai Lehsun Nahi?",
+    "run_id": "2026-12-16_what-defensive-chemical-weapon-are-onions-unleashi",
+    "youtube_id": "xC-wVBa6AdY",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक कट से तुम्हारी आँखें जल उठेंगी",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 107,
+      "duration_s": 38.16,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
