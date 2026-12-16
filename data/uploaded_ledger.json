@@ -2631,5 +2631,31 @@
       "category": "history_inventions",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-16T04:08:28+00:00",
+    "topic": "Why does a cricket fast bowler's wrist position dictate seam orientation?",
+    "title": "Wrist Twist Se Ball Kaise Swing Karta Hai?",
+    "run_id": "2026-12-16_why-does-a-cricket-fast-bowler-s-wrist-position-di",
+    "youtube_id": "Ng-fTjSN3-4",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "क्या wrist की एक twist से ball घूमता है?",
+      "hook_type": "question",
+      "trend_source": "google_trends",
+      "words": 114,
+      "duration_s": 38.63,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "question",
+        "ai_images": "on"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
