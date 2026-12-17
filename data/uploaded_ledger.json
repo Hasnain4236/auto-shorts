@@ -2813,5 +2813,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-17T18:23:34+00:00",
+    "topic": "How do physics engines simulate vehicle suspension stress on rough potholes?",
+    "title": "Flatbed Truck Pothole Mein Kaise Tooti Hai?",
+    "run_id": "2026-12-17_how-do-physics-engines-simulate-vehicle-suspension",
+    "youtube_id": "3Okw-FLLdzk",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "क्या एक गड्ढा ट्रक को तोड़ सकता है?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 128,
+      "duration_s": 33.34,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
