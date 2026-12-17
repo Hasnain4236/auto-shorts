@@ -2839,5 +2839,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-17T19:39:26+00:00",
+    "topic": "Why does a soccer ball curve in mid-air during free kicks?",
+    "title": "Free Kick Curve: Magnus Effect Explained",
+    "run_id": "2026-12-17_why-does-a-soccer-ball-curve-in-mid-air-during-fre",
+    "youtube_id": "i9jvA7kmNLk",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "फ्री किक मिस किया? मैच हार जाओगे।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 121,
+      "duration_s": 32.72,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
