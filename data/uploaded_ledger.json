@@ -2683,5 +2683,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-17T09:09:03+00:00",
+    "topic": "Why do chili peppers trick human mouth nerve receptors into sensing burning heat?",
+    "title": "Mirchi Kyun Jalaati Hai? Brain Ka Dhoka",
+    "run_id": "2026-12-17_why-do-chili-peppers-trick-human-mouth-nerve-recep",
+    "youtube_id": "gU-dVmw_CLQ",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तीखा खाकर मुँह जलता है, पर असली आग नहीं",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 104,
+      "duration_s": 37.09,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
