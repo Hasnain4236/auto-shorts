@@ -2761,5 +2761,31 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-17T15:56:57+00:00",
+    "topic": "How do cricket players use spin to manipulate ball trajectory?",
+    "title": "Cricket Me Ball Kaise Spin Hoti Hai?",
+    "run_id": "2026-12-17_how-do-cricket-players-use-spin-to-manipulate-ball",
+    "youtube_id": "CyMDVKnW95w",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "गलत अंदाज़ा लगाया तो विकेट गिर सकता है।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 144,
+      "duration_s": 36.17,
+      "voice": "voxcpm:man",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
