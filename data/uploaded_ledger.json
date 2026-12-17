@@ -2787,5 +2787,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-17T17:16:50+00:00",
+    "topic": "How do engineers conduct safety audits on deep underground mines?",
+    "title": "Asansol Mine Blast Ke Baad Safety Kaise Hoti Hai?",
+    "run_id": "2026-12-17_how-do-engineers-conduct-safety-audits-on-deep-und",
+    "youtube_id": "R2QjfU_1uo0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Asansol धमाके के बाद बदल रही है खदानों की सुरक्षा।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 93,
+      "duration_s": 36.88,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
