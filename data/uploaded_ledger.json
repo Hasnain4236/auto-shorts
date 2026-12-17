@@ -2735,5 +2735,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-17T14:33:00+00:00",
+    "topic": "How does dense fog reduce visibility to near zero?",
+    "title": "Fog scatters light, visibility drops below 50m",
+    "run_id": "2026-12-17_how-does-dense-fog-reduce-visibility-to-near-zero",
+    "youtube_id": "ikmwz_jUShc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "धुंध में दृश्यता 50 मीटर से कम",
+      "hook_type": "counterintuitive",
+      "trend_source": "google_trends",
+      "words": 104,
+      "duration_s": 36.76,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "on"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
