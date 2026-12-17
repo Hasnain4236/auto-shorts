@@ -2709,5 +2709,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-17T11:35:01+00:00",
+    "topic": "How do off-road SUV air suspension systems automatically raise chassis ground clearance?",
+    "title": "SUV Apne Aap Uncha Kaise Hota?",
+    "run_id": "2026-12-17_how-do-off-road-suv-air-suspension-systems-automat",
+    "youtube_id": "wVdnwOyHkGA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "SUV अपने आप ऊंचा कैसे होता?",
+      "hook_type": "question",
+      "trend_source": "youtube",
+      "words": 97,
+      "duration_s": 36.59,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "question",
+        "ai_images": "on"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
