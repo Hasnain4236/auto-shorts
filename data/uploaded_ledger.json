@@ -2995,5 +2995,31 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-18T18:14:21+00:00",
+    "topic": "Why do modern sports franchises use exponential growth models for asset valuation?",
+    "title": "Why Sports Teams Valuations Explode",
+    "run_id": "2026-12-18_why-do-modern-sports-franchises-use-exponential-gr",
+    "youtube_id": "w8ltcHvJrK0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "गलत bet हुई, तो investors के crores डूब जाएंगे।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 128,
+      "duration_s": 36.38,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
