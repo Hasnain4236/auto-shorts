@@ -3021,5 +3021,31 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-18T21:07:34+00:00",
+    "topic": "How do sandbox game engines simulate infinite procedural world generation?",
+    "title": "Ek Beej Se Vishal Minecraft Duniya Kaise Banti Hai",
+    "run_id": "2026-12-18_how-do-sandbox-game-engines-simulate-infinite-proc",
+    "youtube_id": "5w0Lc7oHOPA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारा पूरा गेम एक छोटे बीज से उगता है",
+      "hook_type": "counterintuitive",
+      "trend_source": "youtube",
+      "words": 156,
+      "duration_s": 38.91,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
