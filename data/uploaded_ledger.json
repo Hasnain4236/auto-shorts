@@ -2891,5 +2891,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-18T11:19:06+00:00",
+    "topic": "Why does chocolate melt at the exact internal temperature of human mouths?",
+    "title": "Chocolate Muh Mein Kyun Pighalti Haath Mein Nahi?",
+    "run_id": "2026-12-18_why-does-chocolate-melt-at-the-exact-internal-temp",
+    "youtube_id": "0SbRsT9jxY8",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "चॉकलेट हाथ में ठोस, मुँह में पिघली क्यों?",
+      "hook_type": "counterintuitive",
+      "trend_source": "youtube",
+      "words": 123,
+      "duration_s": 34.64,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
