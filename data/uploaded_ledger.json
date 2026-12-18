@@ -2865,5 +2865,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-18T09:00:49+00:00",
+    "topic": "Why does coriander taste like soap to a specific percentage of people?",
+    "title": "Dhaniya Sabun Jaisa Kyun Lagta? Gene Ka Sach",
+    "run_id": "2026-12-18_why-does-coriander-taste-like-soap-to-a-specific-p",
+    "youtube_id": "6m5g9nwsAxo",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "आपके जीन्स तय करते हैं: खाना स्वाद या साबुन?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 109,
+      "duration_s": 39.3,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
