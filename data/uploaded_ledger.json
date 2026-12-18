@@ -2917,5 +2917,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-18T13:49:02+00:00",
+    "topic": "How does cocoa butter crystal polymorphism give chocolate its shiny snap and smooth melt?",
+    "title": "Chocolate Snap Kyun Hoti Hai? Form V Ka Khel",
+    "run_id": "2026-12-18_how-does-cocoa-butter-crystal-polymorphism-give-ch",
+    "youtube_id": "KLdxnfeYz7M",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Why does some chocolate feel gritty?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 150,
+      "duration_s": 51.98,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
