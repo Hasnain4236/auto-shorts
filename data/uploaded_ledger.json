@@ -2943,5 +2943,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-18T15:41:51+00:00",
+    "topic": "How do car crumple zones deform to dissipate high-speed crash impact forces?",
+    "title": "Car Crash Mein Tum Kaise Bachte Ho?",
+    "run_id": "2026-12-18_how-do-car-crumple-zones-deform-to-dissipate-high",
+    "youtube_id": "3P5ca3psS9Q",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Crash में तुम बचोगे या metal?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 165,
+      "duration_s": 56.26,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
