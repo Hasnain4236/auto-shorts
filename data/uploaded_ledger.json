@@ -2969,5 +2969,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-18T16:51:31+00:00",
+    "topic": "How do next-gen AI coding models optimize code execution to slash compute costs?",
+    "title": "Google Ka Naya AI Code Sasta Kaise Hua?",
+    "run_id": "2026-12-18_how-do-next-gen-ai-coding-models-optimize-code-exe",
+    "youtube_id": "UFlW0s7PtGk",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Bad code can quietly drain your coding budget.",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 127,
+      "duration_s": 38.3,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
