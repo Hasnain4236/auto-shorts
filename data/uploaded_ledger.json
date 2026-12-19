@@ -3099,5 +3099,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-19T12:57:47+00:00",
+    "topic": "How do specific electromagnetic frequencies oscillate water molecules?",
+    "title": "Microwave Heating: Molecular Rotation & Collisions",
+    "run_id": "2026-12-19_how-do-specific-electromagnetic-frequencies-oscill",
+    "youtube_id": "h8ZBnjhp5eA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "माइक्रोवेव अणुओं को घुमाकर गर्म करता है",
+      "hook_type": "counterintuitive",
+      "trend_source": "evergreen",
+      "words": 112,
+      "duration_s": 39.88,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-MadhurNeural",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
