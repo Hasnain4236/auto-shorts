@@ -3047,5 +3047,31 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-19T09:16:26+00:00",
+    "topic": "Why does old chocolate develop a mysterious white powdery coating on its surface?",
+    "title": "Old Chocolate Pe Safed Powder Kyun?",
+    "run_id": "2026-12-19_why-does-old-chocolate-develop-a-mysterious-white",
+    "youtube_id": "sFVUpaHQvWM",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "वो सफेद परत पुरानी चॉकलेट पर क्यों जमती है?",
+      "hook_type": "question",
+      "trend_source": "youtube",
+      "words": 240,
+      "duration_s": 57.58,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "standard",
+        "hook_type": "question",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
