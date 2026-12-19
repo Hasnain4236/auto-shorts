@@ -3125,5 +3125,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-19T15:14:53+00:00",
+    "topic": "How does a chemical gas travel through the air to trigger tear ducts instantly?",
+    "title": "Pyaz Kaatne Par Aankhen Kyun Jalti Hain Lens Ke Saath Bhi?",
+    "run_id": "2026-12-19_how-does-a-chemical-gas-travel-through-the-air-to",
+    "youtube_id": "DTCt4x0at3k",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "प्याज काटते ही आँखें जलती हैं, आखिर क्यों बिल्कुल आज?",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 127,
+      "duration_s": 35.42,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
