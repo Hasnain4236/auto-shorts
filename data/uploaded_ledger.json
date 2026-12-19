@@ -3203,5 +3203,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-19T19:03:50+00:00",
+    "topic": "How do sports scientists quantify player performance and market valuation data?",
+    "title": "Football Mein xG Data Kaise Kaam Karta Hai?",
+    "run_id": "2026-12-19_how-do-sports-scientists-quantify-player-performan",
+    "youtube_id": "9yXQKTHgpGc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "शॉट एक जैसा, पर probabilities अलग क्यों होती हैं?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 132,
+      "duration_s": 36.4,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
