@@ -3073,5 +3073,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-19T10:42:43+00:00",
+    "topic": "How do train dynamic braking systems convert kinetic energy back into electric power?",
+    "title": "Train Brake Se Bijli Kaise Banti Hai",
+    "run_id": "2026-12-19_how-do-train-dynamic-braking-systems-convert-kinet",
+    "youtube_id": "DsSFUiMQeMQ",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ट्रेन रुकी तो बिजली बर्बाद होती है?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 121,
+      "duration_s": 34.64,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
