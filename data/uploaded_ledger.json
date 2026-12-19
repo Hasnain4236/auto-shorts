@@ -3151,5 +3151,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-19T15:53:26+00:00",
+    "topic": "What exact physical chain reaction turns a hard corn kernel into a fluffy white cloud?",
+    "title": "Microwave Kernel Blast Kyun Hota Hai?",
+    "run_id": "2026-12-19_what-exact-physical-chain-reaction-turns-a-hard-co",
+    "youtube_id": "nv8w4ZorpdE",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारा microwave kernel को अंदर से blast कर देता है",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 130,
+      "duration_s": 35.13,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
