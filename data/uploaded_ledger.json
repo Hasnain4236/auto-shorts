@@ -3177,5 +3177,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-19T17:24:31+00:00",
+    "topic": "What distinct volatile sulfur compounds are missing from garlic that make onions uniquely irritating to human tear ducts?",
+    "title": "Pyaj Rulaye, Lahsun Kyun Nahi?",
+    "run_id": "2026-12-19_what-distinct-volatile-sulfur-compounds-are-missin",
+    "youtube_id": "yNEhAGrf-f0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "कच्चा लहसुन कभी आपकी आँखों में आंसू क्यों नहीं लाता?",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 152,
+      "duration_s": 56.11,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
