@@ -3229,5 +3229,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-20T09:12:23+00:00",
+    "topic": "How does high salt concentration in brine preserve food via osmosis?",
+    "title": "Namak Khana Sadne Se Kaise Bachata Hai?",
+    "run_id": "2026-12-20_how-does-high-salt-concentration-in-brine-preserve",
+    "youtube_id": "XpDr1KfjMgc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "नमक बैक्टीरिया के शरीर का पानी सुखा देता है।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 147,
+      "duration_s": 35.16,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
