@@ -3281,5 +3281,31 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-20T18:57:14+00:00",
+    "topic": "How do women's football teams optimize stamina and recovery cycles?",
+    "title": "Women Footballers Kaise Karti Hain Stamina Manage?",
+    "run_id": "2026-12-20_how-do-women-s-football-teams-optimize-stamina-and",
+    "youtube_id": "fMgr-bUTmg4",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Kya periods mein workout karna bilkul impossible hai?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 100,
+      "duration_s": 36.92,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "hi-IN-MadhurNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
