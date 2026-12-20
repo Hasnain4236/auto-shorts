@@ -3255,5 +3255,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-20T13:00:14+00:00",
+    "topic": "How do urban drainage systems prevent catastrophic street flooding during flash floods?",
+    "title": "Sadak Baarish Mein Kyun Doob Jaati Hai",
+    "run_id": "2026-12-20_how-do-urban-drainage-systems-prevent-catastrophic",
+    "youtube_id": "aksVy9-elD0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "सड़क का पानी कभी-कभी आपकी गली को डुबो सकता है।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 134,
+      "duration_s": 37.34,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
