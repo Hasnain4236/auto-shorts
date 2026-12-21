@@ -3333,5 +3333,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-21T16:30:44+00:00",
+    "topic": "Why do plane windows have curved corners instead of sharp 90-degree angles?",
+    "title": "Why Are Airplane Windows Round?",
+    "run_id": "2026-12-21_why-do-plane-windows-have-curved-corners-instead-o",
+    "youtube_id": "MqXu_yLscJA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "अगर खिड़की गोल न हो, तो plane टूट सकता है!",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 130,
+      "duration_s": 33.82,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
