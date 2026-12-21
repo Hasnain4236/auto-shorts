@@ -3359,5 +3359,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-21T18:26:02+00:00",
+    "topic": "How do speakers generate invisible sound waves that physically crash into and destroy background noise?",
+    "title": "Headphones Shor Kaise Mita Dete Hain?",
+    "run_id": "2026-12-21_how-do-speakers-generate-invisible-sound-waves-tha",
+    "youtube_id": "0l8BRx0wfLY",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "कान का पर्दा फटने से पहले शोर मर जाता है?",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 130,
+      "duration_s": 38.62,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
