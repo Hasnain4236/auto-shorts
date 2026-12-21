@@ -3411,5 +3411,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-21T22:19:32+00:00",
+    "topic": "Why do soccer players use the outside of the boot to bend shots?",
+    "title": "Soccer Me Trivela Kick Kyun Marte Hain?",
+    "run_id": "2026-12-21_why-do-soccer-players-use-the-outside-of-the-boot",
+    "youtube_id": "yCAIE5o5lvA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "सीधे दौड़ते हुए गेंद हवा में कैसे मुड़ जाती है?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 148,
+      "duration_s": 50.51,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
