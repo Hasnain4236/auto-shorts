@@ -3307,5 +3307,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-21T10:02:30+00:00",
+    "topic": "What exact chemical reaction shoots irritating gas into your eyes?",
+    "title": "Pyaj Kate Waqt Ansu Kyun Aate Hain?",
+    "run_id": "2026-12-21_what-exact-chemical-reaction-shoots-irritating-gas",
+    "youtube_id": "QCm4U0xnNDM",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "प्याज काटते वक्त आपकी आँखों में जलन होती है.",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 123,
+      "duration_s": 37.34,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
