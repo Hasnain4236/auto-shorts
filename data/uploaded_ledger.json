@@ -3385,5 +3385,31 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-21T21:28:44+00:00",
+    "topic": "How do silent sheets of glass on a roof turn invisible light rays into raw electrical power?",
+    "title": "Solar Panel Kaise Kaam Karta Hai?",
+    "run_id": "2026-12-21_how-do-silent-sheets-of-glass-on-a-roof-turn-invis",
+    "youtube_id": "Glim5DhSePw",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "घर की बिजली एक झटके में कट सकती है।",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 123,
+      "duration_s": 32.72,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
