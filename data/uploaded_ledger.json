@@ -3437,5 +3437,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-21T23:27:19+00:00",
+    "topic": "What volatile chemical compounds give distinct confectionary flavors their intense aroma?",
+    "title": "Chocolate Ki Khushboo Ka Chemical Secret",
+    "run_id": "2026-12-21_what-volatile-chemical-compounds-give-distinct-con",
+    "youtube_id": "wXuCUta7N8A",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "हर मीठी खुशबू के पीछे छुपा है गजब का विज्ञान!",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 134,
+      "duration_s": 35.13,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
