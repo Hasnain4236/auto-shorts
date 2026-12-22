@@ -3593,5 +3593,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-22T20:57:10+00:00",
+    "topic": "How do AI agents autonomously communicate and negotiate with each other?",
+    "title": "AI Agents Ki Secret Bhasha",
+    "run_id": "2026-12-22_how-do-ai-agents-autonomously-communicate-and-nego",
+    "youtube_id": "QKS5QgpU38c",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "AI agents secret code बनाते, हम नहीं समझ पाते अब",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 182,
+      "duration_s": 48.9,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
