@@ -3489,5 +3489,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-22T14:52:57+00:00",
+    "topic": "How does virtual IPTV stream television channels directly over broadband without a set-top box?",
+    "title": "Broadband Se TV Kaise Chalta Hai Bina Box Ke?",
+    "run_id": "2026-12-22_how-does-virtual-iptv-stream-television-channels-d",
+    "youtube_id": "ikpahhDwVVg",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "आपका broadband एक छुपा TV टावर जैसा है।",
+      "hook_type": "counterintuitive",
+      "trend_source": "google_trends",
+      "words": 229,
+      "duration_s": 52.73,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "standard",
+        "hook_type": "counterintuitive",
+        "ai_images": "on"
+      },
+      "category": "phones_gadgets",
+      "language": "hinglish"
+    }
   }
 ]
