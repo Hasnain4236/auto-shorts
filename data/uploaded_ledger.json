@@ -3515,5 +3515,31 @@
       "category": "phones_gadgets",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-22T16:41:55+00:00",
+    "topic": "What specific chemical defense mechanism targets human eyes when cutting onions?",
+    "title": "Pyaaz kaate hi aankhen kyun roti hain?",
+    "run_id": "2026-12-22_what-specific-chemical-defense-mechanism-targets-h",
+    "youtube_id": "zIPKNDJ8RCc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "प्याज काटते ही आँखें क्यों रोती हैं?",
+      "hook_type": "question",
+      "trend_source": "evergreen",
+      "words": 190,
+      "duration_s": 57.56,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "standard",
+        "hook_type": "question",
+        "ai_images": "on"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
