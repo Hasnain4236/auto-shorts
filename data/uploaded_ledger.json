@@ -3541,5 +3541,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-22T17:59:18+00:00",
+    "topic": "How does the counter-intuitive Mpemba effect cause hot water to turn to ice quicker under specific conditions?",
+    "title": "Garam Pani Pehle Kyun Jamta Hai?",
+    "run_id": "2026-12-22_how-does-the-counter-intuitive-mpemba-effect-cause",
+    "youtube_id": "zikKRNPIS7E",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "गरम पानी पहले जमे तो आप हारोगे",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 126,
+      "duration_s": 36.86,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
