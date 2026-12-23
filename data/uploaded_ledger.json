@@ -3619,5 +3619,31 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-23T09:29:02+00:00",
+    "topic": "How do corporate private equity acquisitions transfer sports franchise ownership?",
+    "title": "Private Equity Kaise Khareedta Hai Cricket Franchise?",
+    "run_id": "2026-12-23_how-do-corporate-private-equity-acquisitions-trans",
+    "youtube_id": "wdXGT8Ptr1c",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "आपकी टीम का मालिक बदल गया क्या होगा",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 126,
+      "duration_s": 35.11,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "history_inventions",
+      "language": "hinglish"
+    }
   }
 ]
