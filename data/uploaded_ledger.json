@@ -3671,5 +3671,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-23T16:19:15+00:00",
+    "topic": "How do telecom networks route secure SMS and OTP alerts instantly?",
+    "title": "OTP Kaise Turant Pahunchta Hai?",
+    "run_id": "2026-12-23_how-do-telecom-networks-route-secure-sms-and-otp-a",
+    "youtube_id": "HHzrz0PJESg",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "OTP सेकंड में कैसे पहुँचता है? आज अभी देखें।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 122,
+      "duration_s": 36.4,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "phones_gadgets",
+      "language": "hinglish"
+    }
   }
 ]
