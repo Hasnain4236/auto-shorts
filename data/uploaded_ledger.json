@@ -3697,5 +3697,31 @@
       "category": "phones_gadgets",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-23T19:48:44+00:00",
+    "topic": "How do specialized synthetic fibers pull sweat away from your skin using capillary action?",
+    "title": "Quick Dry Kapde Kaise Kaam Karte Hain",
+    "run_id": "2026-12-23_how-do-specialized-synthetic-fibers-pull-sweat-awa",
+    "youtube_id": "hgvQShGqfjM",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "पसीना आधे शरीर पर लगे तो बेचैनी",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 124,
+      "duration_s": 33.66,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
