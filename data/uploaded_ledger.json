@@ -3645,5 +3645,31 @@
       "category": "history_inventions",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-23T12:10:16+00:00",
+    "topic": "How do car active suspension systems prevent roll over on sharp turns?",
+    "title": "Car Tez Mod Pe Kyun Nahi Palatati?",
+    "run_id": "2026-12-23_how-do-car-active-suspension-systems-prevent-roll",
+    "youtube_id": "Hv2ZS0m2jek",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तेज़ मोड़ पे गाड़ी पलट जाए तोह?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 93,
+      "duration_s": 38.78,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "hi-IN-MadhurNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
