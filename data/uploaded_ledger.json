@@ -3723,5 +3723,31 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-24T12:08:14+00:00",
+    "topic": "Why does burning solid camphor vaporize completely without leaving behind any ash residue?",
+    "title": "Camphor Burning: Kapoor bina raakh gaayab kyun hota hai?",
+    "run_id": "2026-12-24_why-does-burning-solid-camphor-vaporize-completely",
+    "youtube_id": "cIdfsmopTM0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "बिना राख छोड़े पूरी चीज़ हवा में गायब हो गई!",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 138,
+      "duration_s": 37.36,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
