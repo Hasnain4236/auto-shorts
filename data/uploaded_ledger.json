@@ -3749,5 +3749,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-24T14:35:38+00:00",
+    "topic": "How do massive reverse osmosis plants filter salt out of seawater for city drinking water?",
+    "title": "How Seawater Filters Feed Entire Cities",
+    "run_id": "2026-12-24_how-do-massive-reverse-osmosis-plants-filter-salt",
+    "youtube_id": "g7IOERUlx20",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "समुद्र का पानी पूरे city की प्यास बुझाता है।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 140,
+      "duration_s": 35.07,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
