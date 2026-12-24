@@ -3775,5 +3775,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-24T20:19:55+00:00",
+    "topic": "How does seam orientation force a fast cricket ball to swing in humid air?",
+    "title": "Cricket Ball Swing Kaise Hota Hai?",
+    "run_id": "2026-12-24_how-does-seam-orientation-force-a-fast-cricket-bal",
+    "youtube_id": "rKdJ-ynMkNc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "हवा में स्विंग होता कैसे है?",
+      "hook_type": "question",
+      "trend_source": "google_trends",
+      "words": 118,
+      "duration_s": 37.16,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "question",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
