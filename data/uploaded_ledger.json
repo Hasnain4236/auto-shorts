@@ -3879,5 +3879,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-25T17:28:07+00:00",
+    "topic": "How do sudden winter hailstorms form during western disturbances?",
+    "title": "Achanak Baraste Yeh Pathar Kahan Se Aate Hain?",
+    "run_id": "2026-12-25_how-do-sudden-winter-hailstorms-form-during-wester",
+    "youtube_id": "q9ViCj3nU4Y",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "अचानक आसमान से बरसते ये पत्थर कहाँ से आते हैं?",
+      "hook_type": "counterintuitive",
+      "trend_source": "google_trends",
+      "words": 99,
+      "duration_s": 37.31,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "hi-IN-MadhurNeural",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
