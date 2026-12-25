@@ -3827,5 +3827,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-25T12:00:49+00:00",
+    "topic": "How does spiral rifling inside a gun barrel force bullets to fly straight?",
+    "title": "Rifle Bullet Hawa Mein Ulatti Kyun Nahi?",
+    "run_id": "2026-12-25_how-does-spiral-rifling-inside-a-gun-barrel-force",
+    "youtube_id": "LHOvp4_QuWo",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक सीधी जाती bullet हवा में क्यों उलटने लगती है?",
+      "hook_type": "counterintuitive",
+      "trend_source": "youtube",
+      "words": 141,
+      "duration_s": 35.07,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
