@@ -3905,5 +3905,31 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-25T20:12:40+00:00",
+    "topic": "What exact chemical defense mechanism shoots irritating gas straight into your eyes?",
+    "title": "Piyaz Katte Waqt Ankhon Mein Ansu Kyun Aate Hain?",
+    "run_id": "2026-12-25_what-exact-chemical-defense-mechanism-shoots-irrit",
+    "youtube_id": "Ax1q_c9SGqc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "पियाज काटते ही आँखों में गैस क्यों छूटती है?",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 103,
+      "duration_s": 39.25,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "hi-IN-MadhurNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
