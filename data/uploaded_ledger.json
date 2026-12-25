@@ -3931,5 +3931,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-25T21:51:20+00:00",
+    "topic": "How do powerful magnetic fields keep heavy locomotives from touching the rails?",
+    "title": "Maglev Train Bina Patri Ko Chhuye Kaise Chalti Hai",
+    "run_id": "2026-12-25_how-do-powerful-magnetic-fields-keep-heavy-locomot",
+    "youtube_id": "MTups5bQg7Q",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ये heavy train बिना पटरी को छुए कैसे भागती है?",
+      "hook_type": "question",
+      "trend_source": "evergreen",
+      "words": 127,
+      "duration_s": 36.38,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "question",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
