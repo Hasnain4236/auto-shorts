@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24T09:28:11+00:00",
+  "updated": "2026-12-25T09:33:51+00:00",
   "videos": [
     {
       "video_id": "dwui52-Bc1A",
-      "age_days": 45,
+      "age_days": 46,
       "topic": "How do firecrackers produce bright colors and loud sound when lit?",
       "title": "How Fireworks Paint the Sky and Make the Bang",
       "features": {
@@ -435,11 +435,11 @@
           0.2667
         ]
       ],
-      "score": 0.665
+      "score": 0.667
     },
     {
       "video_id": "5BeLvrJd-Yw",
-      "age_days": 45,
+      "age_days": 46,
       "topic": "Why do artificial intelligence models consume enormous amounts of electric power?",
       "title": "Could AI Data Centers Dry Up Wells?",
       "features": {
@@ -466,11 +466,11 @@
       "engagedViews": 9,
       "views_3d": 34,
       "retention": [],
-      "score": 0.495
+      "score": 0.496
     },
     {
       "video_id": "QYHa4KCSXFk",
-      "age_days": 45,
+      "age_days": 46,
       "topic": "How do video games realistically simulate car crashes and physics?",
       "title": "Your Game Car Has Invisible Bones",
       "features": {
@@ -497,11 +497,11 @@
       "engagedViews": 2,
       "views_3d": 4,
       "retention": [],
-      "score": 0.183
+      "score": 0.177
     },
     {
       "video_id": "qMSyWWvmUr4",
-      "age_days": 45,
+      "age_days": 46,
       "topic": "How do western disturbances trigger sudden winter rain and snowfall in Northern India?",
       "title": "Why Winter Rain Appears Out of Nowhere in North India",
       "features": {
@@ -933,11 +933,11 @@
           0.1429
         ]
       ],
-      "score": 0.507
+      "score": 0.501
     },
     {
       "video_id": "ME8luHOBffM",
-      "age_days": 44,
+      "age_days": 45,
       "topic": "How do console upgrades like PS5 Pro boost gaming performance?",
       "title": "How PS5 Pro uses AI to boost game performance",
       "features": {
@@ -1369,11 +1369,11 @@
           0.25
         ]
       ],
-      "score": 0.583
+      "score": 0.578
     },
     {
       "video_id": "d5VUTY6jOIc",
-      "age_days": 44,
+      "age_days": 45,
       "topic": "Why does heavy topspin cause a tennis ball to dip rapidly?",
       "title": "Why Heavy Topspin Makes a Tennis Ball Plummet",
       "features": {
@@ -1805,11 +1805,11 @@
           0.0286
         ]
       ],
-      "score": 0.679
+      "score": 0.682
     },
     {
       "video_id": "xjM6fPqGsXE",
-      "age_days": 44,
+      "age_days": 45,
       "topic": "How does Tesla's Cybertruck achieve its unique exoskeleton design?",
       "title": "How Cybertruck’s Steel Skin Becomes an Exoskeleton",
       "features": {
@@ -1836,11 +1836,11 @@
       "engagedViews": 3,
       "views_3d": 6,
       "retention": [],
-      "score": 0.206
+      "score": 0.208
     },
     {
       "video_id": "qgLX8F_Bmz0",
-      "age_days": 44,
+      "age_days": 45,
       "topic": "How do games simulate massive physics interactions simultaneously?",
       "title": "How Games Fake Massive Crashes Without Lag",
       "features": {
@@ -1867,11 +1867,11 @@
       "engagedViews": 0,
       "views_3d": 1,
       "retention": [],
-      "score": 0.037
+      "score": 0.035
     },
     {
       "video_id": "imUguEcHgHA",
-      "age_days": 44,
+      "age_days": 45,
       "topic": "How do game mods change game mechanics and assets?",
       "title": "How One Mod Turns a Block Into a Gun",
       "features": {
@@ -1898,11 +1898,11 @@
       "engagedViews": 3,
       "views_3d": 5,
       "retention": [],
-      "score": 0.19
+      "score": 0.187
     },
     {
       "video_id": "S0SJM1RWXNA",
-      "age_days": 43,
+      "age_days": 44,
       "topic": "Why does the setting sun appear deep red and enlarged near horizon?",
       "title": "Why the sunset looks huge and red",
       "features": {
@@ -1929,11 +1929,11 @@
       "engagedViews": 8,
       "views_3d": 21,
       "retention": [],
-      "score": 0.51
+      "score": 0.503
     },
     {
       "video_id": "ModCG3HQ41Y",
-      "age_days": 43,
+      "age_days": 44,
       "topic": "Why does a lit oil lamp flame always point upward regardless of tilt?",
       "title": "Why a Tilted Lamp Flame Always Points Up",
       "features": {
@@ -2365,11 +2365,11 @@
           0.1
         ]
       ],
-      "score": 0.499
+      "score": 0.496
     },
     {
       "video_id": "Y9qovqaYmBo",
-      "age_days": 43,
+      "age_days": 44,
       "topic": "How do modern sedans achieve such high fuel efficiency?",
       "title": "How Modern Sedans Sip Fuel: Hidden Tricks",
       "features": {
@@ -2396,11 +2396,11 @@
       "engagedViews": 1,
       "views_3d": 2,
       "retention": [],
-      "score": 0.088
+      "score": 0.084
     },
     {
       "video_id": "PyXbiJ_QzBU",
-      "age_days": 43,
+      "age_days": 44,
       "topic": "How do wearable devices monitor brain health and activity?",
       "title": "Why Your Brain Headset Can't Read Memories",
       "features": {
@@ -2427,11 +2427,11 @@
       "engagedViews": 2,
       "views_3d": 7,
       "retention": [],
-      "score": 0.241
+      "score": 0.247
     },
     {
       "video_id": "4sVWz4fWwoA",
-      "age_days": 43,
+      "age_days": 44,
       "topic": "How does haptic feedback make video games feel more real?",
       "title": "How Controllers Make You Feel Every Crash",
       "features": {
@@ -2458,11 +2458,11 @@
       "engagedViews": 1,
       "views_3d": 2,
       "retention": [],
-      "score": 0.074
+      "score": 0.071
     },
     {
       "video_id": "CuX6_Jp-m-w",
-      "age_days": 43,
+      "age_days": 44,
       "topic": "How does AI analyze vast data for open-source intelligence?",
       "title": "How AI Reads Millions of Posts and Misses the Truth",
       "features": {
@@ -2493,7 +2493,7 @@
     },
     {
       "video_id": "lqNVFbyIrB4",
-      "age_days": 43,
+      "age_days": 44,
       "topic": "How do game pre-loads work and why are they so big?",
       "title": "Why Game Pre-Loads Take Up So Much Space",
       "features": {
@@ -2520,11 +2520,11 @@
       "engagedViews": 1,
       "views_3d": 4,
       "retention": [],
-      "score": 0.149
+      "score": 0.143
     },
     {
       "video_id": "CdaX0BvbvuY",
-      "age_days": 42,
+      "age_days": 43,
       "topic": "Why is pure 24-karat gold too soft for jewelry, requiring metal alloying?",
       "title": "Why Pure Gold Bends Like a Paperclip",
       "features": {
@@ -2956,11 +2956,11 @@
           0.2
         ]
       ],
-      "score": 0.713
+      "score": 0.714
     },
     {
       "video_id": "8NOetqGZEc4",
-      "age_days": 42,
+      "age_days": 43,
       "topic": "How do AI video generators synthesize realistic human motion from text prompts?",
       "title": "How AI Turns Text Into Realistic Human Motion",
       "features": {
@@ -2987,11 +2987,11 @@
       "engagedViews": 0,
       "views_3d": 1,
       "retention": [],
-      "score": 0.051
+      "score": 0.049
     },
     {
       "video_id": "6DTANoIkGQM",
-      "age_days": 42,
+      "age_days": 43,
       "topic": "Why does the human brain constantly notice repeating numbers like 11:11?",
       "title": "Why Your Brain Keeps Spotting 11:11",
       "features": {
@@ -3018,11 +3018,11 @@
       "engagedViews": 1,
       "views_3d": 3,
       "retention": [],
-      "score": 0.099
+      "score": 0.095
     },
     {
       "video_id": "B_fewtmL4rU",
-      "age_days": 42,
+      "age_days": 43,
       "topic": "How do open-world games like GTA create such vast, seamless maps?",
       "title": "How open worlds load seamlessly",
       "features": {
@@ -3049,11 +3049,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.022
+      "score": 0.021
     },
     {
       "video_id": "_WCTT-PjFKs",
-      "age_days": 42,
+      "age_days": 43,
       "topic": "Why does AI-generated video sometimes look 'sloppy' or 'uncanny'?",
       "title": "The Real Reason AI Faces Creep You Out",
       "features": {
@@ -3080,11 +3080,11 @@
       "engagedViews": 7,
       "views_3d": 7,
       "retention": [],
-      "score": 0.32
+      "score": 0.324
     },
     {
       "video_id": "rPG-I_MErjw",
-      "age_days": 42,
+      "age_days": 43,
       "topic": "How do meteorologists predict heavy rain and floods accurately?",
       "title": "How radar and supercomputers predict heavy rain",
       "features": {
@@ -3111,11 +3111,11 @@
       "engagedViews": 6,
       "views_3d": 11,
       "retention": [],
-      "score": 0.337
+      "score": 0.334
     },
     {
       "video_id": "J1yRRzCoimY",
-      "age_days": 41,
+      "age_days": 42,
       "topic": "How do racing games mathematically calculate tire grip and drifting physics?",
       "title": "How Games Mathematically Calculate Tire Grip and Drifting",
       "features": {
@@ -3142,11 +3142,11 @@
       "engagedViews": 4,
       "views_3d": 7,
       "retention": [],
-      "score": 0.284
+      "score": 0.287
     },
     {
       "video_id": "4BPmOU7qQKo",
-      "age_days": 41,
+      "age_days": 42,
       "topic": "How do warm ocean waters trigger spinning cyclone storms in Bay of Bengal?",
       "title": "How Warm Bay of Bengal Water Fuels Cyclones",
       "features": {
@@ -3578,11 +3578,11 @@
           0.1
         ]
       ],
-      "score": 0.456
+      "score": 0.449
     },
     {
       "video_id": "3d2oftbaMXg",
-      "age_days": 41,
+      "age_days": 42,
       "topic": "How do server CPUs package dozens of smaller chiplets into one processor?",
       "title": "How server CPUs pack multiple chiplets into one",
       "features": {
@@ -3609,11 +3609,11 @@
       "engagedViews": 0,
       "views_3d": 2,
       "retention": [],
-      "score": 0.08
+      "score": 0.077
     },
     {
       "video_id": "Rp7gnYoBkCE",
-      "age_days": 41,
+      "age_days": 42,
       "topic": "How does the Magnus effect cause a kicked soccer ball to curve in mid-air?",
       "title": "Why a Spinning Soccer Ball Curves in Mid‑Air",
       "features": {
@@ -4045,11 +4045,11 @@
           0.0593
         ]
       ],
-      "score": 0.913
+      "score": 0.912
     },
     {
       "video_id": "OZojJgWbxKY",
-      "age_days": 41,
+      "age_days": 42,
       "topic": "How do \"agentic workflows\" make new AI models like Gemini 4 faster?",
       "title": "Why Your New AI Feels Twice as Fast",
       "features": {
@@ -4076,11 +4076,11 @@
       "engagedViews": 9,
       "views_3d": 18,
       "retention": [],
-      "score": 0.568
+      "score": 0.564
     },
     {
       "video_id": "prcItmRs6lg",
-      "age_days": 41,
+      "age_days": 42,
       "topic": "How do GTA games simulate realistic city traffic and NPC behavior?",
       "title": "How GTA fakes realistic traffic without true AI",
       "features": {
@@ -4107,11 +4107,11 @@
       "engagedViews": 3,
       "views_3d": 7,
       "retention": [],
-      "score": 0.396
+      "score": 0.401
     },
     {
       "video_id": "e-OG6Bk75rw",
-      "age_days": 41,
+      "age_days": 42,
       "topic": "How do game engines render massive open worlds so fast?",
       "title": "How Games Render Massive Worlds So Fast",
       "features": {
@@ -4142,7 +4142,7 @@
     },
     {
       "video_id": "ri_pcy2pH3Y",
-      "age_days": 41,
+      "age_days": 42,
       "topic": "How does Minecraft generate infinite, unique worlds?",
       "title": "How a Tiny Seed Creates Virtually Unlimited Minecraft Worlds",
       "features": {
@@ -4574,11 +4574,11 @@
           0.042300000000000004
         ]
       ],
-      "score": 0.667
+      "score": 0.665
     },
     {
       "video_id": "x20B2JIGp5Y",
-      "age_days": 40,
+      "age_days": 41,
       "topic": "How does Indian Railways' algorithm calculate real-time waitlist seat confirmations?",
       "title": "Why Two Strangers Share One Train Berth",
       "features": {
@@ -5010,11 +5010,11 @@
           0.1333
         ]
       ],
-      "score": 0.676
+      "score": 0.678
     },
     {
       "video_id": "G7cWq3Hrnys",
-      "age_days": 40,
+      "age_days": 41,
       "topic": "How does ball seam orientation and surface turbulence create swing in cricket?",
       "title": "Why a Cricket Ball Swings Mid‑Air",
       "features": {
@@ -5434,7 +5434,7 @@
     },
     {
       "video_id": "GEMv-T-LTe0",
-      "age_days": 40,
+      "age_days": 41,
       "topic": "How do OS updates change how your phone hardware works?",
       "title": "How an OS Update Improves Your Phone's Performance",
       "features": {
@@ -5461,11 +5461,11 @@
       "engagedViews": 3,
       "views_3d": 8,
       "retention": [],
-      "score": 0.417
+      "score": 0.415
     },
     {
       "video_id": "1AdlVaMFCiY",
-      "age_days": 40,
+      "age_days": 41,
       "topic": "How do polar vortex and El Niño affect global winter weather?",
       "title": "Why This Winter Feels So Extreme",
       "features": {
@@ -5492,11 +5492,11 @@
       "engagedViews": 3,
       "views_3d": 4,
       "retention": [],
-      "score": 0.25
+      "score": 0.244
     },
     {
       "video_id": "-s-XN0h0Q0U",
-      "age_days": 40,
+      "age_days": 41,
       "topic": "How do smartphone cameras capture such detailed photos?",
       "title": "How Your Phone Captures Impressive Photo Detail",
       "features": {
@@ -5523,11 +5523,11 @@
       "engagedViews": 7,
       "views_3d": 30,
       "retention": [],
-      "score": 0.517
+      "score": 0.513
     },
     {
       "video_id": "UjUoqQxemjc",
-      "age_days": 40,
+      "age_days": 41,
       "topic": "Why do apps sometimes fail on new streaming devices?",
       "title": "Why new streaming devices can break apps",
       "features": {
@@ -5554,11 +5554,11 @@
       "engagedViews": 3,
       "views_3d": 4,
       "retention": [],
-      "score": 0.269
+      "score": 0.262
     },
     {
       "video_id": "PrX4bd4dOkI",
-      "age_days": 40,
+      "age_days": 41,
       "topic": "How do game updates add new features without breaking old ones?",
       "title": "How Game Updates Add Features Without Breaking Old Saves",
       "features": {
@@ -5585,11 +5585,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.04
+      "score": 0.038
     },
     {
       "video_id": "d-RdxMhUcj4",
-      "age_days": 40,
+      "age_days": 41,
       "topic": "How does air traffic control prevent mid-air collisions?",
       "title": "Why Planes Rarely Crash Into Each Other",
       "features": {
@@ -6021,11 +6021,11 @@
           0.0377
         ]
       ],
-      "score": 0.688
+      "score": 0.69
     },
     {
       "video_id": "ugkxzCwGTac",
-      "age_days": 39,
+      "age_days": 40,
       "topic": "How do VR headsets trick your brain into feeling real motion sickness?",
       "title": "Why VR Headsets Make You Feel Sick",
       "features": {
@@ -6052,11 +6052,11 @@
       "engagedViews": 4,
       "views_3d": 4,
       "retention": [],
-      "score": 0.218
+      "score": 0.21
     },
     {
       "video_id": "st7191pVH7A",
-      "age_days": 39,
+      "age_days": 40,
       "topic": "How does E20 ethanol-blended petrol affect internal combustion engine performance?",
       "title": "E20 petrol: why some engines struggle and others win",
       "features": {
@@ -6083,11 +6083,11 @@
       "engagedViews": 7,
       "views_3d": 20,
       "retention": [],
-      "score": 0.512
+      "score": 0.506
     },
     {
       "video_id": "U31mJH26law",
-      "age_days": 39,
+      "age_days": 40,
       "topic": "Why do butterfly wings show brilliant shiny colors without containing actual dye?",
       "title": "How Butterfly Wings Shine Blue Without Any Dye",
       "features": {
@@ -6114,11 +6114,11 @@
       "engagedViews": 3,
       "views_3d": 4,
       "retention": [],
-      "score": 0.222
+      "score": 0.213
     },
     {
       "video_id": "pxTjwlKji6c",
-      "age_days": 39,
+      "age_days": 40,
       "topic": "Why do fast spinning car wheels appear to turn backwards in videos and games?",
       "title": "Why Spinning Wheels Look Backwards on Screen",
       "features": {
@@ -6145,11 +6145,11 @@
       "engagedViews": 6,
       "views_3d": 15,
       "retention": [],
-      "score": 0.412
+      "score": 0.408
     },
     {
       "video_id": "6A0EBGSxHQc",
-      "age_days": 39,
+      "age_days": 40,
       "topic": "How do elite sprinters store and release elastic energy in their Achilles tendon?",
       "title": "How Sprinters Use Their Achilles Like a Spring",
       "features": {
@@ -6174,13 +6174,13 @@
       "comments": 0,
       "subscribersGained": 0,
       "engagedViews": 1,
-      "views_3d": null,
+      "views_3d": 5,
       "retention": [],
-      "score": 0.416
+      "score": 0.338
     },
     {
       "video_id": "Epg0JImGzvI",
-      "age_days": 39,
+      "age_days": 40,
       "topic": "How does vapor chamber cooling dissipate extreme heat in modern gaming GPUs?",
       "title": "Why a fan can hurt your GPU cooling",
       "features": {
@@ -6207,11 +6207,11 @@
       "engagedViews": 2,
       "views_3d": 7,
       "retention": [],
-      "score": 0.293
+      "score": 0.291
     },
     {
       "video_id": "mnMpcb7PKfg",
-      "age_days": 39,
+      "age_days": 40,
       "topic": "Why does a knuckleball shot in soccer wobble unpredictably in mid-air?",
       "title": "Why This Soccer Shot Dances in Mid-Air",
       "features": {
@@ -6238,11 +6238,11 @@
       "engagedViews": 4,
       "views_3d": 18,
       "retention": [],
-      "score": 0.422
+      "score": 0.416
     },
     {
       "video_id": "P53JUVdO3mI",
-      "age_days": 39,
+      "age_days": 40,
       "topic": "How do VR displays create immersive 3D worlds?",
       "title": "How VR Headsets Turn Phones Into 3D Worlds",
       "features": {
@@ -6269,11 +6269,11 @@
       "engagedViews": 8,
       "views_3d": 17,
       "retention": [],
-      "score": 0.418
+      "score": 0.412
     },
     {
       "video_id": "TeJA6ELg5pA",
-      "age_days": 38,
+      "age_days": 39,
       "topic": "Why do banana leaves instantly shed water droplets without getting wet at all?",
       "title": "Why some leaves repel water",
       "features": {
@@ -6300,11 +6300,11 @@
       "engagedViews": 7,
       "views_3d": 22,
       "retention": [],
-      "score": 0.53
+      "score": 0.523
     },
     {
       "video_id": "LeVNvSmRstQ",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do giant inflatable aircraft evacuation slides inflate completely within six seconds of deployment?",
       "title": "The Hidden System That Empties Planes in Ninety Seconds",
       "features": {
@@ -6736,11 +6736,11 @@
           0.09230000000000001
         ]
       ],
-      "score": 0.791
+      "score": 0.792
     },
     {
       "video_id": "ZTVKnmYoY7w",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How does AI de-age actors realistically for movies?",
       "title": "How Deep Learning Helps De-Age Movie Stars",
       "features": {
@@ -7172,11 +7172,11 @@
           0.8
         ]
       ],
-      "score": 0.573
+      "score": 0.571
     },
     {
       "video_id": "_taYb9T7g1g",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "Why do cricket pitches change so much over five days?",
       "title": "Why cricket pitches change over five days",
       "features": {
@@ -7608,11 +7608,11 @@
           0.0652
         ]
       ],
-      "score": 0.791
+      "score": 0.793
     },
     {
       "video_id": "qKKRXe0rcC0",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "How do meteorologists measure runway visibility during dense winter fog?",
       "title": "How Airports Measure Runway Fog With Lasers",
       "features": {
@@ -7639,11 +7639,11 @@
       "engagedViews": 8,
       "views_3d": 6,
       "retention": [],
-      "score": 0.36
+      "score": 0.359
     },
     {
       "video_id": "4FJ0qfrNyb0",
-      "age_days": 22,
+      "age_days": 23,
       "topic": "Why does capsaicin in spicy food trick your brain into feeling actual physical heat?",
       "title": "Why Spicy Food Feels Like Real Fire",
       "features": {
@@ -8075,11 +8075,11 @@
           0.2787
         ]
       ],
-      "score": 0.76
+      "score": 0.759
     },
     {
       "video_id": "MCWg6-0s9vc",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "Why does a police siren change pitch as it drives past?",
       "title": "Why Sirens Slide From High to Low",
       "features": {
@@ -8515,7 +8515,7 @@
     },
     {
       "video_id": "Co4_3Olq95k",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do aging Earth observation satellites safely burn up in the atmosphere?",
       "title": "How NASA Decommissions a Satellite",
       "features": {
@@ -8947,11 +8947,11 @@
           0.2889
         ]
       ],
-      "score": 0.784
+      "score": 0.782
     },
     {
       "video_id": "bIlWuIV4pOo",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How can sound actually cancel out other sound using more sound?",
       "title": "Why Your Headphones Can Make Noise Louder",
       "features": {
@@ -9383,11 +9383,11 @@
           0.07139999999999999
         ]
       ],
-      "score": 0.569
+      "score": 0.567
     },
     {
       "video_id": "qJ4204AbWpw",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do stadium floodlights mimic natural daylight using physics?",
       "title": "Stadium Floodlights Kaise Daylight Copy Karte Hain?",
       "features": {
@@ -9417,11 +9417,11 @@
       "engagedViews": 1,
       "views_3d": 3,
       "retention": [],
-      "score": 0.134
+      "score": 0.129
     },
     {
       "video_id": "ppPGA-yOci0",
-      "age_days": 21,
+      "age_days": 22,
       "topic": "How do super overs break cricket ties mathematically?",
       "title": "Super Over Tie Breaker Kaise Kaam Karta Hai",
       "features": {
@@ -9440,427 +9440,427 @@
         "category": "sports",
         "language": "hinglish"
       },
-      "views": 1180,
+      "views": 1181,
       "estimatedMinutesWatched": 187,
       "averageViewDuration": 17,
-      "averageViewPercentage": 50.74999999999999,
+      "averageViewPercentage": 50.74000000000001,
       "likes": 10,
       "shares": 0,
       "comments": 0,
       "subscribersGained": 0,
-      "engagedViews": 538,
+      "engagedViews": 539,
       "views_3d": 1172,
-      "hook_hold": 1.0818,
-      "mid_hold": 0.4368,
-      "end_hold": 0.223,
+      "hook_hold": 1.0816,
+      "mid_hold": 0.436,
+      "end_hold": 0.22260000000000002,
       "biggest_drop_at": 0.13,
       "retention": [
         [
           0.01,
-          1.171
+          1.1706999999999999
         ],
         [
           0.02,
-          1.1543
+          1.1540000000000001
         ],
         [
           0.03,
-          1.1208
+          1.1206
         ],
         [
           0.04,
-          1.0948
+          1.0946
         ],
         [
           0.05,
-          1.0818
+          1.0816
         ],
         [
           0.06,
-          1.0725
+          1.0724
         ],
         [
           0.07,
-          1.0688
+          1.0686
         ],
         [
           0.08,
-          1.0632
+          1.0631
         ],
         [
           0.09,
-          1.0613
+          1.0612000000000001
         ],
         [
           0.1,
-          1.0502
+          1.0501
         ],
         [
           0.11,
-          1.0446
+          1.0445
         ],
         [
           0.12,
-          1.0409
+          1.0408
         ],
         [
           0.13,
-          0.9758
+          0.9759
         ],
         [
           0.14,
-          0.9405
+          0.9406
         ],
         [
           0.15,
-          0.9015000000000001
+          0.9017000000000001
         ],
         [
           0.16,
-          0.8625
+          0.8626999999999999
         ],
         [
           0.17,
-          0.8197
+          0.82
         ],
         [
           0.18,
-          0.79
+          0.7904000000000001
         ],
         [
           0.19,
-          0.7398
+          0.7403
         ],
         [
           0.2,
-          0.7175
+          0.718
         ],
         [
           0.21,
-          0.7026
+          0.7031999999999999
         ],
         [
           0.22,
-          0.6914
+          0.6920000000000001
         ],
         [
           0.23,
-          0.684
+          0.6846
         ],
         [
           0.24,
-          0.6690999999999999
+          0.6698000000000001
         ],
         [
           0.25,
-          0.6506000000000001
+          0.6512
         ],
         [
           0.26,
-          0.6394
+          0.6401
         ],
         [
           0.27,
-          0.6078
+          0.6085
         ],
         [
           0.28,
-          0.5818
+          0.5826
         ],
         [
           0.29,
-          0.5595
+          0.5603
         ],
         [
           0.3,
-          0.5483
+          0.5492
         ],
         [
           0.31,
-          0.5446
+          0.5455
         ],
         [
           0.32,
-          0.539
+          0.5399
         ],
         [
           0.33,
-          0.5297
+          0.5306000000000001
         ],
         [
           0.34,
-          0.5167
+          0.5176
         ],
         [
           0.35,
-          0.5036999999999999
+          0.5046
         ],
         [
           0.36,
-          0.5
+          0.5009
         ],
         [
           0.37,
-          0.4963
+          0.4972
         ],
         [
           0.38,
-          0.4926
+          0.4935
         ],
         [
           0.39,
-          0.48700000000000004
+          0.4879
         ],
         [
           0.4,
-          0.4833
+          0.4842
         ],
         [
           0.41,
-          0.4777
+          0.47869999999999996
         ],
         [
           0.42,
-          0.4721
+          0.47119999999999995
         ],
         [
           0.43,
-          0.4721
+          0.47119999999999995
         ],
         [
           0.44,
-          0.46649999999999997
+          0.4675
         ],
         [
           0.45,
-          0.4647
+          0.4657
         ],
         [
           0.46,
-          0.4572
+          0.45640000000000003
         ],
         [
           0.47,
-          0.4517
+          0.4508
         ],
         [
           0.48,
-          0.44799999999999995
+          0.4471
         ],
         [
           0.49,
-          0.44049999999999995
+          0.4397
         ],
         [
           0.5,
-          0.4368
+          0.436
         ],
         [
           0.51,
-          0.4349
+          0.4341
         ],
         [
           0.52,
-          0.43119999999999997
+          0.4304
         ],
         [
           0.53,
-          0.4294
+          0.4286
         ],
         [
           0.54,
-          0.4294
+          0.4286
         ],
         [
           0.55,
-          0.4257
+          0.4249
         ],
         [
           0.56,
-          0.41450000000000004
+          0.41369999999999996
         ],
         [
           0.57,
-          0.3996
+          0.39890000000000003
         ],
         [
           0.58,
-          0.3922
+          0.39149999999999996
         ],
         [
           0.59,
-          0.38659999999999994
+          0.3859
         ],
         [
           0.6,
-          0.37920000000000004
+          0.3785
         ],
         [
           0.61,
-          0.3643
+          0.3636
         ],
         [
           0.62,
-          0.3643
+          0.3636
         ],
         [
           0.63,
-          0.3625
+          0.3618
         ],
         [
           0.64,
-          0.36060000000000003
+          0.3599
         ],
         [
           0.65,
-          0.35869999999999996
+          0.35810000000000003
         ],
         [
           0.66,
-          0.36060000000000003
+          0.3599
         ],
         [
           0.67,
-          0.35869999999999996
+          0.35810000000000003
         ],
         [
           0.68,
-          0.35869999999999996
+          0.35810000000000003
         ],
         [
           0.69,
-          0.3532
+          0.3525
         ],
         [
           0.7,
-          0.3494
+          0.3488
         ],
         [
           0.71,
-          0.3494
+          0.3488
         ],
         [
           0.72,
-          0.3457
+          0.34509999999999996
         ],
         [
           0.73,
-          0.34009999999999996
+          0.3395
         ],
         [
           0.74,
-          0.33640000000000003
+          0.3358
         ],
         [
           0.75,
-          0.32899999999999996
+          0.3284
         ],
         [
           0.76,
-          0.32530000000000003
+          0.3247
         ],
         [
           0.77,
-          0.32530000000000003
+          0.3247
         ],
         [
           0.78,
-          0.32530000000000003
+          0.3247
         ],
         [
           0.79,
-          0.32530000000000003
+          0.3247
         ],
         [
           0.8,
-          0.3197
+          0.3191
         ],
         [
           0.81,
-          0.3086
+          0.308
         ],
         [
           0.82,
-          0.2993
+          0.2987
         ],
         [
           0.83,
-          0.2955
+          0.295
         ],
         [
           0.84,
-          0.29
+          0.2894
         ],
         [
           0.85,
-          0.2807
+          0.2801
         ],
         [
           0.86,
-          0.2788
+          0.2783
         ],
         [
           0.87,
-          0.2732
+          0.2727
         ],
         [
           0.88,
-          0.27140000000000003
+          0.2709
         ],
         [
           0.89,
-          0.2695
+          0.26899999999999996
         ],
         [
           0.9,
-          0.2677
+          0.2672
         ],
         [
           0.91,
-          0.2621
+          0.2616
         ],
         [
           0.92,
-          0.2602
+          0.2597
         ],
         [
           0.93,
-          0.24719999999999998
+          0.2468
         ],
         [
           0.94,
-          0.2379
+          0.2375
         ],
         [
           0.95,
-          0.223
+          0.22260000000000002
         ],
         [
           0.96,
-          0.21559999999999999
+          0.2152
         ],
         [
           0.97,
-          0.2119
+          0.2115
         ],
         [
           0.98,
-          0.21
+          0.2096
         ],
         [
           0.99,
-          0.2082
+          0.2078
         ],
         [
           1.0,
-          0.2082
+          0.2078
         ]
       ],
-      "score": 0.92
+      "score": 0.917
     },
     {
       "video_id": "6hytbQUyNjo",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do streaming platforms mathematically calculate your music taste profile to find your 'Audio Twin'?",
       "title": "Spotify Audio Twin Kaise Milta Hai",
       "features": {
@@ -10295,11 +10295,11 @@
           0.0571
         ]
       ],
-      "score": 0.709
+      "score": 0.708
     },
     {
       "video_id": "L2zSza8cUZ0",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "What chemical chain reaction happens when you cut an onion that triggers your tear glands?",
       "title": "Pyaz Katne Par Kyun Aate Hain Aansu?",
       "features": {
@@ -10734,11 +10734,11 @@
           0.0375
         ]
       ],
-      "score": 0.84
+      "score": 0.837
     },
     {
       "video_id": "BTqfRxA6D30",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do cricket bats generate more kinetic energy than tennis rackets?",
       "title": "Tennis Racket Se Six Kyun Nahi Lagta?",
       "features": {
@@ -11173,11 +11173,11 @@
           0.0711
         ]
       ],
-      "score": 0.857
+      "score": 0.855
     },
     {
       "video_id": "7uaQNkFc6fw",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do sports leagues use algorithms for player auctions?",
       "title": "IPL Auction: Why Age and Nationality Change Player Price",
       "features": {
@@ -11207,11 +11207,11 @@
       "engagedViews": 8,
       "views_3d": 37,
       "retention": [],
-      "score": 0.585
+      "score": 0.582
     },
     {
       "video_id": "1Bc6WN3Lr6w",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "Why does a hard corn kernel completely invert and turn inside out with a loud pop when you heat it up?",
       "title": "Popcorn Phatkar 50x Bada Kyun Hota Hai?",
       "features": {
@@ -11650,7 +11650,7 @@
     },
     {
       "video_id": "4Om5YYL2Esk",
-      "age_days": 20,
+      "age_days": 21,
       "topic": "How do chess grandmasters calculate millions of moves ahead in seconds?",
       "title": "Gukesh vs Sindarov: Engine Sees Millions of Moves",
       "features": {
@@ -11669,7 +11669,7 @@
         "category": "sports",
         "language": "hinglish"
       },
-      "views": 286,
+      "views": 289,
       "estimatedMinutesWatched": 6,
       "averageViewDuration": 7,
       "averageViewPercentage": 20,
@@ -11881,11 +11881,11 @@
           0.1
         ]
       ],
-      "score": 0.73
+      "score": 0.731
     },
     {
       "video_id": "AgDXR6KS7TY",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "Why does artificial turf get much hotter than real grass fields?",
       "title": "Nakli Ghass Itna Garam Kyun?",
       "features": {
@@ -12324,7 +12324,7 @@
     },
     {
       "video_id": "P5-j-0bVy34",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How do giant cruise ships stay upright in rough seas using stabilizers?",
       "title": "Cruise Ship Lehar Mein Kyun Nahi Palat Ta?",
       "features": {
@@ -12759,11 +12759,11 @@
           0.0919
         ]
       ],
-      "score": 0.87
+      "score": 0.869
     },
     {
       "video_id": "6EUF3cruMlo",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How can the vacuum of space be freezing cold if sunlight carries immense heat?",
       "title": "Space Thanda Kyun Sun Garam Hai",
       "features": {
@@ -12797,7 +12797,7 @@
     },
     {
       "video_id": "R0EhQ6HaIIs",
-      "age_days": 19,
+      "age_days": 20,
       "topic": "How do cricket selectors use data metrics to spot teenage prodigies?",
       "title": "Selectors Data Se Teen Stars Kaise Dhundhte Hain?",
       "features": {
@@ -13232,11 +13232,11 @@
           0.0417
         ]
       ],
-      "score": 0.622
+      "score": 0.623
     },
     {
       "video_id": "86JqyAFpMu4",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "Why does curving a soccer kick make it bend sharply around wall defenders?",
       "title": "Free Kick Bend Kyun Hota Hai",
       "features": {
@@ -13675,7 +13675,7 @@
     },
     {
       "video_id": "hRA4bHVoYQQ",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "How do rare-earth neodymium magnets create exceptionally strong magnetic pull forces?",
       "title": "Neodymium Magnet 18x Stronger Than Ferrite",
       "features": {
@@ -13703,7 +13703,7 @@
       "comments": 0,
       "subscribersGained": 0,
       "engagedViews": 36,
-      "views_3d": 155,
+      "views_3d": null,
       "hook_hold": 1.0278,
       "mid_hold": 0.25,
       "end_hold": 0.0833,
@@ -14110,11 +14110,11 @@
           0.0556
         ]
       ],
-      "score": 0.756
+      "score": 0.764
     },
     {
       "video_id": "-iB1ATOcMz4",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "How do underwater earthquakes generate massive tsunami waves across deep oceans?",
       "title": "Tsunami Se Bachna Hai? Ye Mechanism Jaan Lo",
       "features": {
@@ -14549,11 +14549,11 @@
           0.051
         ]
       ],
-      "score": 0.86
+      "score": 0.859
     },
     {
       "video_id": "bmpXWpa0ngI",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "How do cinematic multiverse narrative timelines use visual data mapping algorithms to track complex plots?",
       "title": "Avengers Doomsday Timeline Kaise Track Hoti Hai?",
       "features": {
@@ -14908,7 +14908,7 @@
     },
     {
       "video_id": "kUltqamPVos",
-      "age_days": 18,
+      "age_days": 19,
       "topic": "What invisible electromagnetic waves vibrate water molecules to cook your food from within?",
       "title": "Microwave Thanda Center Kyun Chhod Deta Hai?",
       "features": {
@@ -14938,11 +14938,11 @@
       "engagedViews": 4,
       "views_3d": 42,
       "retention": [],
-      "score": 0.571
+      "score": 0.568
     },
     {
       "video_id": "z2OBZyUGUY4",
-      "age_days": 17,
+      "age_days": 18,
       "topic": "Why do dark black clothes absorb dramatically more solar heat than white clothes?",
       "title": "Kale Kapde Dhoop Mein Kyun Garam?",
       "features": {
@@ -14972,11 +14972,11 @@
       "engagedViews": 9,
       "views_3d": 62,
       "retention": [],
-      "score": 0.635
+      "score": 0.634
     },
     {
       "video_id": "eIJccwLchIg",
-      "age_days": 17,
+      "age_days": 18,
       "topic": "What chemical chain reaction is triggered when you cut plant cells?",
       "title": "Pyaaz Katne Se Aankhon Mein Jaln Kyun Hoti Hai?",
       "features": {
@@ -15006,11 +15006,11 @@
       "engagedViews": 2,
       "views_3d": 29,
       "retention": [],
-      "score": 0.582
+      "score": 0.578
     },
     {
       "video_id": "ndSxRuBPs10",
-      "age_days": 17,
+      "age_days": 18,
       "topic": "Why do microwaves heat up the water inside your food while leaving the plate cool?",
       "title": "Microwave Mein Plate Thandi Kyun Rehti Hai?",
       "features": {
@@ -15044,7 +15044,7 @@
     },
     {
       "video_id": "j4P9QTNNTY0",
-      "age_days": 17,
+      "age_days": 18,
       "topic": "How do magnetic fields deflect charged particles in particle accelerators and space?",
       "title": "Ye Adrishya Takat Particles Ko Modti Hai",
       "features": {
@@ -15074,11 +15074,11 @@
       "engagedViews": 1,
       "views_3d": 0,
       "retention": [],
-      "score": 0.078
+      "score": 0.075
     },
     {
       "video_id": "J9yDfOuhFb4",
-      "age_days": 16,
+      "age_days": 17,
       "topic": "How does scuffing one side of a cricket ball create dramatic reverse swing?",
       "title": "Ek Kharoch Se Ball Ulti Mudti Hai?",
       "features": {
@@ -15513,11 +15513,11 @@
           0.0877
         ]
       ],
-      "score": 0.846
+      "score": 0.844
     },
     {
       "video_id": "pbX7w7VtECA",
-      "age_days": 16,
+      "age_days": 17,
       "topic": "Why does the seam of a cricket ball cause sudden direction changes?",
       "title": "Cricket Ball Seam Kyun Mudti Hai",
       "features": {
@@ -15952,11 +15952,11 @@
           0.1
         ]
       ],
-      "score": 0.752
+      "score": 0.751
     },
     {
       "video_id": "HVcVjUUvSt0",
-      "age_days": 16,
+      "age_days": 17,
       "topic": "How does the Elo rating algorithm calculate rankings and win probabilities for teams?",
       "title": "Elo Rating: 100 Points Ka Gap Matlab Kya?",
       "features": {
@@ -15986,11 +15986,11 @@
       "engagedViews": 7,
       "views_3d": 18,
       "retention": [],
-      "score": 0.467
+      "score": 0.459
     },
     {
       "video_id": "AvPDz-Ldq10",
-      "age_days": 16,
+      "age_days": 17,
       "topic": "How does thermal energy transfer and mix in liquids?",
       "title": "Garam Thanda Pani Kyun Nahi Mix Hota Turant",
       "features": {
@@ -16020,11 +16020,11 @@
       "engagedViews": 5,
       "views_3d": 28,
       "retention": [],
-      "score": 0.583
+      "score": 0.579
     },
     {
       "video_id": "zPn4pZv4IUo",
-      "age_days": 16,
+      "age_days": 17,
       "topic": "How do physics engines simulate real-time vehicle suspension deformation over potholes?",
       "title": "Truck Gadhe Mein Kyun Toot Ta Hai BeamNG",
       "features": {
@@ -16054,11 +16054,11 @@
       "engagedViews": 1,
       "views_3d": 4,
       "retention": [],
-      "score": 0.213
+      "score": 0.204
     },
     {
       "video_id": "aKw9DPZtSvk",
-      "age_days": 15,
+      "age_days": 16,
       "topic": "How does instant Polaroid film self-develop printed photos in seconds without liquid tanks?",
       "title": "Instant Photo Seconds Mein Kaise Banti Hai?",
       "features": {
@@ -16493,11 +16493,11 @@
           0.0043
         ]
       ],
-      "score": 0.83
+      "score": 0.827
     },
     {
       "video_id": "Y_FiA-ArbL0",
-      "age_days": 15,
+      "age_days": 16,
       "topic": "How do candy factories control sugar crystallization to make glass-smooth hard candies?",
       "title": "Candy Factory Ka Sugar Secret",
       "features": {
@@ -16527,11 +16527,11 @@
       "engagedViews": 5,
       "views_3d": 60,
       "retention": [],
-      "score": 0.608
+      "score": 0.609
     },
     {
       "video_id": "w0dVfMx3mDE",
-      "age_days": 15,
+      "age_days": 16,
       "topic": "How does VAR use optical tracking to judge handball offside decisions?",
       "title": "Football VAR Kaise Kaam Karta Hai?",
       "features": {
@@ -16762,11 +16762,11 @@
           0.1
         ]
       ],
-      "score": 0.576
+      "score": 0.572
     },
     {
       "video_id": "G8w2e8OiUrI",
-      "age_days": 15,
+      "age_days": 16,
       "topic": "Why is pure gold naturally yellow while most other metals are silver?",
       "title": "Gold Asli Me Yellow Kyun Hota Hai?",
       "features": {
@@ -16796,11 +16796,11 @@
       "engagedViews": 2,
       "views_3d": 5,
       "retention": [],
-      "score": 0.373
+      "score": 0.374
     },
     {
       "video_id": "mxBYQQxwzfA",
-      "age_days": 14,
+      "age_days": 15,
       "topic": "How does Hawk-Eye optical tracking calculate cricket ball trajectories precisely?",
       "title": "Hawk-Eye 2.6 mm Se LBW Kaise Decide Karta Hai?",
       "features": {
@@ -16830,11 +16830,11 @@
       "engagedViews": 0,
       "views_3d": 4,
       "retention": [],
-      "score": 0.214
+      "score": 0.205
     },
     {
       "video_id": "icwQe0P9sTg",
-      "age_days": 14,
+      "age_days": 15,
       "topic": "How do modern soccer ball panel designs prevent unpredictable airborne knuckleball wobble trajectories?",
       "title": "Free Kick Kyun Bhatakta Hai? Ball Design Ka Secret",
       "features": {
@@ -17269,11 +17269,11 @@
           0.1429
         ]
       ],
-      "score": 0.667
+      "score": 0.668
     },
     {
       "video_id": "ZpRQvacWRKc",
-      "age_days": 14,
+      "age_days": 15,
       "topic": "How do sports scientists measure muscle recovery rates in professional football defenders?",
       "title": "Defender Ki Muscle Recovery 5 Min Mein Kaise Check Hoti Hai",
       "features": {
@@ -17303,11 +17303,11 @@
       "engagedViews": 1,
       "views_3d": 14,
       "retention": [],
-      "score": 0.368
+      "score": 0.363
     },
     {
       "video_id": "usEVgK1jSmc",
-      "age_days": 14,
+      "age_days": 15,
       "topic": "How do microwave radiometers measure atmospheric moisture and temperature remotely?",
       "title": "Microwave Radiometer Badlo Ke Paar Kaise Dekhta Hai",
       "features": {
@@ -17337,11 +17337,11 @@
       "engagedViews": 1,
       "views_3d": 3,
       "retention": [],
-      "score": 0.287
+      "score": 0.28
     },
     {
       "video_id": "vXSchURkHLA",
-      "age_days": 14,
+      "age_days": 15,
       "topic": "How do atmospheric temperature inversions trap dense winter fog near the ground?",
       "title": "Dhundh Mein Gaadi Chalana Janleva Kyun?",
       "features": {
@@ -17371,11 +17371,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.09
+      "score": 0.087
     },
     {
       "video_id": "HSBCnfgssBs",
-      "age_days": 14,
+      "age_days": 15,
       "topic": "How do animators render complex multi-dimensional physics in animated multiverse films?",
       "title": "Favorite Scene Glitch Hone Se Kaise Bachaye",
       "features": {
@@ -17405,11 +17405,11 @@
       "engagedViews": 1,
       "views_3d": 2,
       "retention": [],
-      "score": 0.153
+      "score": 0.147
     },
     {
       "video_id": "Wh5Bio3lhpw",
-      "age_days": 13,
+      "age_days": 14,
       "topic": "How do football stadiums maintain pitch quality in freezing weather?",
       "title": "Stadium Pitch Barf Se Kaise Bachate Hain?",
       "features": {
@@ -17439,11 +17439,11 @@
       "engagedViews": 1,
       "views_3d": 10,
       "retention": [],
-      "score": 0.473
+      "score": 0.469
     },
     {
       "video_id": "j2kEW2kCs3A",
-      "age_days": 13,
+      "age_days": 14,
       "topic": "How do massive hydraulic dollies safely lift and transport entire multistory houses?",
       "title": "Ghar Uthane Ka Raaz: Naram Lakdi?",
       "features": {
@@ -17882,7 +17882,7 @@
     },
     {
       "video_id": "LKAJEgJYcLU",
-      "age_days": 13,
+      "age_days": 14,
       "topic": "How do modern civil engineers design flyovers to withstand severe earthquake loads?",
       "title": "Flyover Bhookamp Mein Kyun Nahi Girta?",
       "features": {
@@ -18225,11 +18225,11 @@
           0.07139999999999999
         ]
       ],
-      "score": 0.536
+      "score": 0.53
     },
     {
       "video_id": "SNQtAPlWtJw",
-      "age_days": 13,
+      "age_days": 14,
       "topic": "How do physics engines simulate destructive shockwaves in giant monster films?",
       "title": "Monster Films Mein Shockwave Kaise Simulate Hoti Hai",
       "features": {
@@ -18259,11 +18259,11 @@
       "engagedViews": 0,
       "views_3d": 1,
       "retention": [],
-      "score": 0.116
+      "score": 0.111
     },
     {
       "video_id": "h83LYfXhyhc",
-      "age_days": 13,
+      "age_days": 14,
       "topic": "How do high-speed camera sensors capture hyper-fast dance movements?",
       "title": "High Speed Camera Dance Freeze Kaise Kaam Karta Hai",
       "features": {
@@ -18293,11 +18293,11 @@
       "engagedViews": 2,
       "views_3d": 6,
       "retention": [],
-      "score": 0.291
+      "score": 0.289
     },
     {
       "video_id": "wfudBXTd3LA",
-      "age_days": 13,
+      "age_days": 14,
       "topic": "How do high-speed camera sensors capture fast aircraft without rolling shutter distortion?",
       "title": "Phone Camera Jet Ko Kyun Bigad Deta?",
       "features": {
@@ -18327,11 +18327,11 @@
       "engagedViews": 5,
       "views_3d": 17,
       "retention": [],
-      "score": 0.491
+      "score": 0.486
     },
     {
       "video_id": "qA9g9e9Fwic",
-      "age_days": 12,
+      "age_days": 13,
       "topic": "Why do Geminid meteors burn up in distinct colorful flashes in Earth's atmosphere?",
       "title": "Geminid Meteors Kyun Rangin Chhamakte Hain?",
       "features": {
@@ -18766,11 +18766,11 @@
           0.1
         ]
       ],
-      "score": 0.662
+      "score": 0.66
     },
     {
       "video_id": "CjVqFyZr9SA",
-      "age_days": 12,
+      "age_days": 13,
       "topic": "Why do car subwoofers create visible standing wave ripples in water bottles?",
       "title": "Car Bass Se Bottle Mein Kyun Bante Hain Ripples?",
       "features": {
@@ -18800,11 +18800,11 @@
       "engagedViews": 1,
       "views_3d": 3,
       "retention": [],
-      "score": 0.183
+      "score": 0.175
     },
     {
       "video_id": "7FHAUfXj9Is",
-      "age_days": 12,
+      "age_days": 13,
       "topic": "How do government databases track nationwide tax compliance?",
       "title": "PF Paisa Track Kaise Hota Hai?",
       "features": {
@@ -18838,7 +18838,7 @@
     },
     {
       "video_id": "hFvkgjeHXoQ",
-      "age_days": 11,
+      "age_days": 12,
       "topic": "Why does striking a soccer ball with topspin cause it to dip sharply?",
       "title": "Topspin Se Ball Kyun Girta Hai?",
       "features": {
@@ -19273,11 +19273,11 @@
           0.035699999999999996
         ]
       ],
-      "score": 0.724
+      "score": 0.726
     },
     {
       "video_id": "p7sltBIm34E",
-      "age_days": 11,
+      "age_days": 12,
       "topic": "How do roadside speed cameras use Doppler radar radio waves to catch speeding cars?",
       "title": "Speed Camera Bina Flash Challan Kaise Karta Hai?",
       "features": {
@@ -19307,11 +19307,11 @@
       "engagedViews": 7,
       "views_3d": 32,
       "retention": [],
-      "score": 0.553
+      "score": 0.546
     },
     {
       "video_id": "FdyjMYSnZK0",
-      "age_days": 11,
+      "age_days": 12,
       "topic": "How do modern tactical drones use computer vision to navigate without GPS?",
       "title": "GPS Fail Ho Jaye To Drone Kaise Udega?",
       "features": {
@@ -19722,11 +19722,11 @@
           0.037000000000000005
         ]
       ],
-      "score": 0.734
+      "score": 0.732
     },
     {
       "video_id": "ojjzguOa_bU",
-      "age_days": 11,
+      "age_days": 12,
       "topic": "What exact chemical chain reaction triggers tears when you slice an onion?",
       "title": "Onion Ka Tear Gas",
       "features": {
@@ -19756,11 +19756,11 @@
       "engagedViews": 2,
       "views_3d": 6,
       "retention": [],
-      "score": 0.333
+      "score": 0.33
     },
     {
       "video_id": "yc8uawIv3Mk",
-      "age_days": 10,
+      "age_days": 11,
       "topic": "How do AI deepfake voice models clone human speech from short audio samples?",
       "title": "Awaaz Clone Sirf 15 Second Mein Kaise?",
       "features": {
@@ -19794,7 +19794,7 @@
     },
     {
       "video_id": "zCZ394WQ1PY",
-      "age_days": 10,
+      "age_days": 11,
       "topic": "How do automated traffic management systems use computer vision to optimize signal timers?",
       "title": "Automated Traffic Signals Cut Up to 20% Wait Time",
       "features": {
@@ -19824,11 +19824,11 @@
       "engagedViews": 7,
       "views_3d": 19,
       "retention": [],
-      "score": 0.483
+      "score": 0.47
     },
     {
       "video_id": "33A8cKsTQNk",
-      "age_days": 10,
+      "age_days": 11,
       "topic": "How do grandmasters use statistical calculation engines to analyze chess opening novelties?",
       "title": "Engine 20‑Move Opening Book",
       "features": {
@@ -20263,11 +20263,11 @@
           0.19440000000000002
         ]
       ],
-      "score": 0.793
+      "score": 0.79
     },
     {
       "video_id": "j8NSYshVtcw",
-      "age_days": 10,
+      "age_days": 11,
       "topic": "How do atmospheric temperature drops condense water vapor into localized rainfall?",
       "title": "Why Rain Can Wait Six Hours",
       "features": {
@@ -20295,14 +20295,13 @@
       "shares": 0,
       "comments": 0,
       "subscribersGained": 0,
-      "engagedViews": 5,
       "views_3d": 14,
       "retention": [],
-      "score": 0.459
+      "score": 0.453
     },
     {
       "video_id": "Igf54n8EFHM",
-      "age_days": 9,
+      "age_days": 10,
       "topic": "Why do sub-zero mountain temperatures freeze water pipes instantly?",
       "title": "Pahadon Mein Pipes Kyun Jam Jate Hain",
       "features": {
@@ -20322,7 +20321,7 @@
         "category": "earth_weather",
         "language": "hinglish"
       },
-      "views": 11,
+      "views": 12,
       "estimatedMinutesWatched": 1,
       "averageViewDuration": 16,
       "averageViewPercentage": 47.15,
@@ -20333,11 +20332,11 @@
       "engagedViews": 7,
       "views_3d": 7,
       "retention": [],
-      "score": 0.45
+      "score": 0.446
     },
     {
       "video_id": "37Zr5dbxfrQ",
-      "age_days": 9,
+      "age_days": 10,
       "topic": "Why do deep underground coal mine explosions occur spontaneously?",
       "title": "Coal Mine Blast Kyun Hota Hai?",
       "features": {
@@ -20368,11 +20367,11 @@
       "engagedViews": 7,
       "views_3d": 23,
       "retention": [],
-      "score": 0.594
+      "score": 0.589
     },
     {
       "video_id": "rl9BSi1N-mE",
-      "age_days": 9,
+      "age_days": 10,
       "topic": "Why do modern car automatic transmissions optimize gear shifts to maximize fuel efficiency?",
       "title": "Automatic Gears Fuel Kyun Bachate Hain?",
       "features": {
@@ -20688,11 +20687,11 @@
           0.0556
         ]
       ],
-      "score": 0.718
+      "score": 0.717
     },
     {
       "video_id": "qA4D7776ev4",
-      "age_days": 9,
+      "age_days": 10,
       "topic": "How do woven blanket fibers trap insulating dead air to retain body heat?",
       "title": "Kambal Dabaane Se Thand Kyun Lagti Hai?",
       "features": {
@@ -20723,11 +20722,11 @@
       "engagedViews": 1,
       "views_3d": 3,
       "retention": [],
-      "score": 0.186
+      "score": 0.178
     },
     {
       "video_id": "w0EBRIegBHk",
-      "age_days": 8,
+      "age_days": 9,
       "topic": "How do polarized 3D glasses split optical images to trick brain depth perception?",
       "title": "3D Glasses Kaise Depth Banate Hain?",
       "features": {
@@ -20758,11 +20757,11 @@
       "engagedViews": 2,
       "views_3d": 5,
       "retention": [],
-      "score": 0.285
+      "score": 0.284
     },
     {
       "video_id": "QWNiD6bfLJM",
-      "age_days": 8,
+      "age_days": 9,
       "topic": "What gas escapes chopped onions to trigger instant human tears?",
       "title": "Pyaaz Kaate To Aankhein Kyun Jalti Hain?",
       "features": {
@@ -21134,11 +21133,11 @@
           0.0417
         ]
       ],
-      "score": 0.757
+      "score": 0.754
     },
     {
       "video_id": "OrhG1iecGdg",
-      "age_days": 8,
+      "age_days": 9,
       "topic": "How do sports scientists measure and reduce injury risks in women's FA Cup fixtures?",
       "title": "Period Tracking Helps Win Women's World Cup",
       "features": {
@@ -21169,11 +21168,11 @@
       "engagedViews": 3,
       "views_3d": 21,
       "retention": [],
-      "score": 0.519
+      "score": 0.509
     },
     {
       "video_id": "hsZ9SdyiXck",
-      "age_days": 8,
+      "age_days": 9,
       "topic": "Why do global stock markets crash rapidly during automated sell-offs?",
       "title": "High‑Frequency Algorithms Can Shake Markets",
       "features": {
@@ -21202,13 +21201,13 @@
       "comments": 0,
       "subscribersGained": 0,
       "engagedViews": 1,
-      "views_3d": null,
+      "views_3d": 3,
       "retention": [],
-      "score": 0.285
+      "score": 0.278
     },
     {
       "video_id": "Ng-fTjSN3-4",
-      "age_days": 8,
+      "age_days": 9,
       "topic": "Why does a cricket fast bowler's wrist position dictate seam orientation?",
       "title": "Wrist Twist Se Ball Kaise Swing Karta Hai?",
       "features": {
@@ -21239,11 +21238,11 @@
       "engagedViews": 8,
       "views_3d": 29,
       "retention": [],
-      "score": 0.564
+      "score": 0.556
     },
     {
       "video_id": "xC-wVBa6AdY",
-      "age_days": 8,
+      "age_days": 9,
       "topic": "What defensive chemical weapon are onions unleashing when your knife hits them?",
       "title": "Pyaaz Rulata Kyun Hai Lehsun Nahi?",
       "features": {
@@ -21274,11 +21273,11 @@
       "engagedViews": 2,
       "views_3d": 4,
       "retention": [],
-      "score": 0.268
+      "score": 0.257
     },
     {
       "video_id": "gU-dVmw_CLQ",
-      "age_days": 7,
+      "age_days": 8,
       "topic": "Why do chili peppers trick human mouth nerve receptors into sensing burning heat?",
       "title": "Mirchi Kyun Jalaati Hai? Brain Ka Dhoka",
       "features": {
@@ -21309,11 +21308,11 @@
       "engagedViews": 0,
       "views_3d": 0,
       "retention": [],
-      "score": 0.116
+      "score": 0.112
     },
     {
       "video_id": "wVdnwOyHkGA",
-      "age_days": 6,
+      "age_days": 7,
       "topic": "How do off-road SUV air suspension systems automatically raise chassis ground clearance?",
       "title": "SUV Apne Aap Uncha Kaise Hota?",
       "features": {
@@ -21341,13 +21340,14 @@
       "shares": 0,
       "comments": 0,
       "subscribersGained": 0,
+      "engagedViews": 2,
       "views_3d": 8,
       "retention": [],
-      "score": 0.38
+      "score": 0.374
     },
     {
       "video_id": "ikmwz_jUShc",
-      "age_days": 6,
+      "age_days": 7,
       "topic": "How does dense fog reduce visibility to near zero?",
       "title": "Fog scatters light, visibility drops below 50m",
       "features": {
@@ -21378,11 +21378,11 @@
       "engagedViews": 2,
       "views_3d": 3,
       "retention": [],
-      "score": 0.317
+      "score": 0.308
     },
     {
       "video_id": "CyMDVKnW95w",
-      "age_days": 6,
+      "age_days": 7,
       "topic": "How do cricket players use spin to manipulate ball trajectory?",
       "title": "Cricket Me Ball Kaise Spin Hoti Hai?",
       "features": {
@@ -21810,11 +21810,11 @@
           0.0101
         ]
       ],
-      "score": 0.819
+      "score": 0.82
     },
     {
       "video_id": "R2QjfU_1uo0",
-      "age_days": 6,
+      "age_days": 7,
       "topic": "How do engineers conduct safety audits on deep underground mines?",
       "title": "Asansol Mine Blast Ke Baad Safety Kaise Hoti Hai?",
       "features": {
@@ -22254,7 +22254,7 @@
     },
     {
       "video_id": "3Okw-FLLdzk",
-      "age_days": 6,
+      "age_days": 7,
       "topic": "How do physics engines simulate vehicle suspension stress on rough potholes?",
       "title": "Flatbed Truck Pothole Mein Kaise Tooti Hai?",
       "features": {
@@ -22690,11 +22690,11 @@
           0.044800000000000006
         ]
       ],
-      "score": 0.829
+      "score": 0.827
     },
     {
       "video_id": "i9jvA7kmNLk",
-      "age_days": 6,
+      "age_days": 7,
       "topic": "Why does a soccer ball curve in mid-air during free kicks?",
       "title": "Free Kick Curve: Magnus Effect Explained",
       "features": {
@@ -23130,11 +23130,11 @@
           0.0909
         ]
       ],
-      "score": 0.693
+      "score": 0.689
     },
     {
       "video_id": "6m5g9nwsAxo",
-      "age_days": 6,
+      "age_days": 7,
       "topic": "Why does coriander taste like soap to a specific percentage of people?",
       "title": "Dhaniya Sabun Jaisa Kyun Lagta? Gene Ka Sach",
       "features": {
@@ -23386,11 +23386,11 @@
           0.0909
         ]
       ],
-      "score": 0.592
+      "score": 0.584
     },
     {
       "video_id": "0SbRsT9jxY8",
-      "age_days": 5,
+      "age_days": 6,
       "topic": "Why does chocolate melt at the exact internal temperature of human mouths?",
       "title": "Chocolate Muh Mein Kyun Pighalti Haath Mein Nahi?",
       "features": {
@@ -23410,7 +23410,7 @@
         "category": "food_chemistry",
         "language": "hinglish"
       },
-      "views": 854,
+      "views": 855,
       "estimatedMinutesWatched": 48,
       "averageViewDuration": 10,
       "averageViewPercentage": 31.209999999999997,
@@ -23826,11 +23826,11 @@
           0.071
         ]
       ],
-      "score": 0.871
+      "score": 0.869
     },
     {
       "video_id": "KLdxnfeYz7M",
-      "age_days": 5,
+      "age_days": 6,
       "topic": "How does cocoa butter crystal polymorphism give chocolate its shiny snap and smooth melt?",
       "title": "Chocolate Snap Kyun Hoti Hai? Form V Ka Khel",
       "features": {
@@ -24170,11 +24170,11 @@
           0.023799999999999998
         ]
       ],
-      "score": 0.774
+      "score": 0.773
     },
     {
       "video_id": "3P5ca3psS9Q",
-      "age_days": 5,
+      "age_days": 6,
       "topic": "How do car crumple zones deform to dissipate high-speed crash impact forces?",
       "title": "Car Crash Mein Tum Kaise Bachte Ho?",
       "features": {
@@ -24205,11 +24205,11 @@
       "engagedViews": 1,
       "views_3d": 17,
       "retention": [],
-      "score": 0.424
+      "score": 0.417
     },
     {
       "video_id": "UFlW0s7PtGk",
-      "age_days": 5,
+      "age_days": 6,
       "topic": "How do next-gen AI coding models optimize code execution to slash compute costs?",
       "title": "Google Ka Naya AI Code Sasta Kaise Hua?",
       "features": {
@@ -24240,11 +24240,11 @@
       "engagedViews": 1,
       "views_3d": 3,
       "retention": [],
-      "score": 0.307
+      "score": 0.299
     },
     {
       "video_id": "w8ltcHvJrK0",
-      "age_days": 5,
+      "age_days": 6,
       "topic": "Why do modern sports franchises use exponential growth models for asset valuation?",
       "title": "Why Sports Teams Valuations Explode",
       "features": {
@@ -24275,11 +24275,11 @@
       "engagedViews": 3,
       "views_3d": 16,
       "retention": [],
-      "score": 0.493
+      "score": 0.487
     },
     {
       "video_id": "5w0Lc7oHOPA",
-      "age_days": 5,
+      "age_days": 6,
       "topic": "How do sandbox game engines simulate infinite procedural world generation?",
       "title": "Ek Beej Se Vishal Minecraft Duniya Kaise Banti Hai",
       "features": {
@@ -24310,11 +24310,11 @@
       "engagedViews": 6,
       "views_3d": 40,
       "retention": [],
-      "score": 0.615
+      "score": 0.611
     },
     {
       "video_id": "sFVUpaHQvWM",
-      "age_days": 5,
+      "age_days": 6,
       "topic": "Why does old chocolate develop a mysterious white powdery coating on its surface?",
       "title": "Old Chocolate Pe Safed Powder Kyun?",
       "features": {
@@ -24750,11 +24750,11 @@
           0.046900000000000004
         ]
       ],
-      "score": 0.907
+      "score": 0.905
     },
     {
       "video_id": "DsSFUiMQeMQ",
-      "age_days": 4,
+      "age_days": 5,
       "topic": "How do train dynamic braking systems convert kinetic energy back into electric power?",
       "title": "Train Brake Se Bijli Kaise Banti Hai",
       "features": {
@@ -25194,7 +25194,7 @@
     },
     {
       "video_id": "h8ZBnjhp5eA",
-      "age_days": 4,
+      "age_days": 5,
       "topic": "How do specific electromagnetic frequencies oscillate water molecules?",
       "title": "Microwave Heating: Molecular Rotation & Collisions",
       "features": {
@@ -25225,11 +25225,11 @@
       "engagedViews": 4,
       "views_3d": 16,
       "retention": [],
-      "score": 0.519
+      "score": 0.512
     },
     {
       "video_id": "DTCt4x0at3k",
-      "age_days": 4,
+      "age_days": 5,
       "topic": "How does a chemical gas travel through the air to trigger tear ducts instantly?",
       "title": "Pyaz Kaatne Par Aankhen Kyun Jalti Hain Lens Ke Saath Bhi?",
       "features": {
@@ -25260,11 +25260,11 @@
       "engagedViews": 8,
       "views_3d": 21,
       "retention": [],
-      "score": 0.535
+      "score": 0.525
     },
     {
       "video_id": "nv8w4ZorpdE",
-      "age_days": 4,
+      "age_days": 5,
       "topic": "What exact physical chain reaction turns a hard corn kernel into a fluffy white cloud?",
       "title": "Microwave Kernel Blast Kyun Hota Hai?",
       "features": {
@@ -25295,11 +25295,11 @@
       "engagedViews": 6,
       "views_3d": 15,
       "retention": [],
-      "score": 0.47
+      "score": 0.463
     },
     {
       "video_id": "yNEhAGrf-f0",
-      "age_days": 4,
+      "age_days": 5,
       "topic": "What distinct volatile sulfur compounds are missing from garlic that make onions uniquely irritating to human tear ducts?",
       "title": "Pyaj Rulaye, Lahsun Kyun Nahi?",
       "features": {
@@ -25330,11 +25330,11 @@
       "engagedViews": 3,
       "views_3d": 10,
       "retention": [],
-      "score": 0.471
+      "score": 0.466
     },
     {
       "video_id": "9yXQKTHgpGc",
-      "age_days": 4,
+      "age_days": 5,
       "topic": "How do sports scientists quantify player performance and market valuation data?",
       "title": "Football Mein xG Data Kaise Kaam Karta Hai?",
       "features": {
@@ -25365,11 +25365,11 @@
       "engagedViews": 3,
       "views_3d": 41,
       "retention": [],
-      "score": 0.66
+      "score": 0.655
     },
     {
       "video_id": "XpDr1KfjMgc",
-      "age_days": 4,
+      "age_days": 5,
       "topic": "How does high salt concentration in brine preserve food via osmosis?",
       "title": "Namak Khana Sadne Se Kaise Bachata Hai?",
       "features": {
@@ -25399,12 +25399,417 @@
       "subscribersGained": 0,
       "engagedViews": 121,
       "views_3d": 302,
-      "retention": [],
-      "score": 0.849
+      "hook_hold": 1.0165,
+      "mid_hold": 0.2231,
+      "end_hold": 0.0909,
+      "biggest_drop_at": 0.13,
+      "retention": [
+        [
+          0.01,
+          1.0661
+        ],
+        [
+          0.02,
+          1.0579
+        ],
+        [
+          0.03,
+          1.0495999999999999
+        ],
+        [
+          0.04,
+          1.0331000000000001
+        ],
+        [
+          0.05,
+          1.0165
+        ],
+        [
+          0.06,
+          1.0165
+        ],
+        [
+          0.07,
+          1.0165
+        ],
+        [
+          0.08,
+          1.0165
+        ],
+        [
+          0.09,
+          1.0165
+        ],
+        [
+          0.1,
+          1.0083
+        ],
+        [
+          0.11,
+          1.0083
+        ],
+        [
+          0.12,
+          1.0
+        ],
+        [
+          0.13,
+          0.8843000000000001
+        ],
+        [
+          0.14,
+          0.8595
+        ],
+        [
+          0.15,
+          0.8264
+        ],
+        [
+          0.16,
+          0.8017
+        ],
+        [
+          0.17,
+          0.8017
+        ],
+        [
+          0.18,
+          0.7603
+        ],
+        [
+          0.19,
+          0.6859999999999999
+        ],
+        [
+          0.2,
+          0.6446
+        ],
+        [
+          0.21,
+          0.5785
+        ],
+        [
+          0.22,
+          0.5041
+        ],
+        [
+          0.23,
+          0.42979999999999996
+        ],
+        [
+          0.24,
+          0.405
+        ],
+        [
+          0.25,
+          0.3967
+        ],
+        [
+          0.26,
+          0.3884
+        ],
+        [
+          0.27,
+          0.3884
+        ],
+        [
+          0.28,
+          0.3636
+        ],
+        [
+          0.29,
+          0.3554
+        ],
+        [
+          0.3,
+          0.3471
+        ],
+        [
+          0.31,
+          0.33880000000000005
+        ],
+        [
+          0.32,
+          0.33880000000000005
+        ],
+        [
+          0.33,
+          0.3223
+        ],
+        [
+          0.34,
+          0.314
+        ],
+        [
+          0.35,
+          0.2893
+        ],
+        [
+          0.36,
+          0.281
+        ],
+        [
+          0.37,
+          0.2727
+        ],
+        [
+          0.38,
+          0.2562
+        ],
+        [
+          0.39,
+          0.2562
+        ],
+        [
+          0.4,
+          0.24789999999999998
+        ],
+        [
+          0.41,
+          0.24789999999999998
+        ],
+        [
+          0.42,
+          0.2562
+        ],
+        [
+          0.43,
+          0.2397
+        ],
+        [
+          0.44,
+          0.2314
+        ],
+        [
+          0.45,
+          0.2314
+        ],
+        [
+          0.46,
+          0.2314
+        ],
+        [
+          0.47,
+          0.2231
+        ],
+        [
+          0.48,
+          0.2231
+        ],
+        [
+          0.49,
+          0.2231
+        ],
+        [
+          0.5,
+          0.2231
+        ],
+        [
+          0.51,
+          0.21489999999999998
+        ],
+        [
+          0.52,
+          0.21489999999999998
+        ],
+        [
+          0.53,
+          0.2066
+        ],
+        [
+          0.54,
+          0.2066
+        ],
+        [
+          0.55,
+          0.2066
+        ],
+        [
+          0.56,
+          0.2066
+        ],
+        [
+          0.57,
+          0.2066
+        ],
+        [
+          0.58,
+          0.2066
+        ],
+        [
+          0.59,
+          0.2066
+        ],
+        [
+          0.6,
+          0.2066
+        ],
+        [
+          0.61,
+          0.19829999999999998
+        ],
+        [
+          0.62,
+          0.19829999999999998
+        ],
+        [
+          0.63,
+          0.1818
+        ],
+        [
+          0.64,
+          0.1818
+        ],
+        [
+          0.65,
+          0.1653
+        ],
+        [
+          0.66,
+          0.14880000000000002
+        ],
+        [
+          0.67,
+          0.14880000000000002
+        ],
+        [
+          0.68,
+          0.1405
+        ],
+        [
+          0.69,
+          0.1405
+        ],
+        [
+          0.7,
+          0.1405
+        ],
+        [
+          0.71,
+          0.124
+        ],
+        [
+          0.72,
+          0.124
+        ],
+        [
+          0.73,
+          0.1157
+        ],
+        [
+          0.74,
+          0.1157
+        ],
+        [
+          0.75,
+          0.1157
+        ],
+        [
+          0.76,
+          0.0992
+        ],
+        [
+          0.77,
+          0.0992
+        ],
+        [
+          0.78,
+          0.0992
+        ],
+        [
+          0.79,
+          0.0992
+        ],
+        [
+          0.8,
+          0.0992
+        ],
+        [
+          0.81,
+          0.0992
+        ],
+        [
+          0.82,
+          0.0992
+        ],
+        [
+          0.83,
+          0.0992
+        ],
+        [
+          0.84,
+          0.0992
+        ],
+        [
+          0.85,
+          0.0992
+        ],
+        [
+          0.86,
+          0.0992
+        ],
+        [
+          0.87,
+          0.0992
+        ],
+        [
+          0.88,
+          0.0992
+        ],
+        [
+          0.89,
+          0.0992
+        ],
+        [
+          0.9,
+          0.0992
+        ],
+        [
+          0.91,
+          0.0909
+        ],
+        [
+          0.92,
+          0.0909
+        ],
+        [
+          0.93,
+          0.0909
+        ],
+        [
+          0.94,
+          0.0909
+        ],
+        [
+          0.95,
+          0.0909
+        ],
+        [
+          0.96,
+          0.0909
+        ],
+        [
+          0.97,
+          0.0909
+        ],
+        [
+          0.98,
+          0.08259999999999999
+        ],
+        [
+          0.99,
+          0.08259999999999999
+        ],
+        [
+          1.0,
+          0.08259999999999999
+        ]
+      ],
+      "score": 0.848
     },
     {
       "video_id": "aksVy9-elD0",
-      "age_days": 3,
+      "age_days": 4,
       "topic": "How do urban drainage systems prevent catastrophic street flooding during flash floods?",
       "title": "Sadak Baarish Mein Kyun Doob Jaati Hai",
       "features": {
@@ -25424,32 +25829,32 @@
         "category": "earth_weather",
         "language": "hinglish"
       },
-      "views": 212,
-      "estimatedMinutesWatched": 15,
+      "views": 219,
+      "estimatedMinutesWatched": 16,
       "averageViewDuration": 9,
-      "averageViewPercentage": 25.08,
+      "averageViewPercentage": 24.59,
       "likes": 3,
       "shares": 0,
       "comments": 0,
       "subscribersGained": 0,
-      "engagedViews": 71,
-      "views_3d": 212,
+      "engagedViews": 75,
+      "views_3d": 219,
       "hook_hold": 1.0,
-      "mid_hold": 0.08449999999999999,
-      "end_hold": 0.042300000000000004,
+      "mid_hold": 0.08,
+      "end_hold": 0.04,
       "biggest_drop_at": 0.15,
       "retention": [
         [
           0.01,
-          1.0282
+          1.0267
         ],
         [
           0.02,
-          1.0282
+          1.0267
         ],
         [
           0.03,
-          1.0282
+          1.0267
         ],
         [
           0.04,
@@ -25485,366 +25890,366 @@
         ],
         [
           0.12,
-          0.9155
+          0.9067000000000001
         ],
         [
           0.13,
-          0.8451000000000001
+          0.84
         ],
         [
           0.14,
-          0.7606
+          0.7467
         ],
         [
           0.15,
-          0.662
+          0.6533
         ],
         [
           0.16,
-          0.6479
+          0.64
         ],
         [
           0.17,
-          0.6197
+          0.6133
         ],
         [
           0.18,
-          0.5634
+          0.5467
         ],
         [
           0.19,
-          0.493
+          0.48
         ],
         [
           0.2,
-          0.4648
+          0.4533
         ],
         [
           0.21,
-          0.4507
+          0.44
         ],
         [
           0.22,
-          0.4225
+          0.4133
         ],
         [
           0.23,
-          0.3803
+          0.37329999999999997
         ],
         [
           0.24,
-          0.36619999999999997
+          0.36
         ],
         [
           0.25,
-          0.3239
+          0.30670000000000003
         ],
         [
           0.26,
-          0.2958
+          0.28
         ],
         [
           0.27,
-          0.2535
+          0.24
         ],
         [
           0.28,
-          0.2394
+          0.2267
         ],
         [
           0.29,
-          0.2254
+          0.2133
         ],
         [
           0.3,
-          0.2113
+          0.2
         ],
         [
           0.31,
-          0.2113
+          0.2
         ],
         [
           0.32,
-          0.2113
+          0.2
         ],
         [
           0.33,
-          0.2113
+          0.2
         ],
         [
           0.34,
-          0.1972
+          0.1867
         ],
         [
           0.35,
-          0.18309999999999998
+          0.17329999999999998
         ],
         [
           0.36,
-          0.16899999999999998
+          0.16
         ],
         [
           0.37,
-          0.16899999999999998
+          0.16
         ],
         [
           0.38,
-          0.16899999999999998
+          0.16
         ],
         [
           0.39,
-          0.1268
+          0.12
         ],
         [
           0.4,
-          0.1268
+          0.12
         ],
         [
           0.41,
-          0.1268
+          0.12
         ],
         [
           0.42,
-          0.1127
+          0.1067
         ],
         [
           0.43,
-          0.1127
+          0.1067
         ],
         [
           0.44,
-          0.0986
+          0.0933
         ],
         [
           0.45,
-          0.0986
+          0.0933
         ],
         [
           0.46,
-          0.08449999999999999
+          0.08
         ],
         [
           0.47,
-          0.08449999999999999
+          0.08
         ],
         [
           0.48,
-          0.08449999999999999
+          0.08
         ],
         [
           0.49,
-          0.08449999999999999
+          0.08
         ],
         [
           0.5,
-          0.08449999999999999
+          0.08
         ],
         [
           0.51,
-          0.0704
+          0.0667
         ],
         [
           0.52,
-          0.0704
+          0.0667
         ],
         [
           0.53,
-          0.0704
+          0.0667
         ],
         [
           0.54,
-          0.0704
+          0.0667
         ],
         [
           0.55,
-          0.0704
+          0.0667
         ],
         [
           0.56,
-          0.0704
+          0.0667
         ],
         [
           0.57,
-          0.0704
+          0.0667
         ],
         [
           0.58,
-          0.0704
+          0.0667
         ],
         [
           0.59,
-          0.0704
+          0.0667
         ],
         [
           0.6,
-          0.0704
+          0.0667
         ],
         [
           0.61,
-          0.0704
+          0.0667
         ],
         [
           0.62,
-          0.0704
+          0.0667
         ],
         [
           0.63,
-          0.0704
+          0.0667
         ],
         [
           0.64,
-          0.0704
+          0.0667
         ],
         [
           0.65,
-          0.0704
+          0.0667
         ],
         [
           0.66,
-          0.0704
+          0.0667
         ],
         [
           0.67,
-          0.0704
+          0.0667
         ],
         [
           0.68,
-          0.0704
+          0.0667
         ],
         [
           0.69,
-          0.0704
+          0.0667
         ],
         [
           0.7,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.71,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.72,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.73,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.74,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.75,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.76,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.77,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.78,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.79,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.8,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.81,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.82,
-          0.056299999999999996
+          0.0533
         ],
         [
           0.83,
-          0.042300000000000004
+          0.04
         ],
         [
           0.84,
-          0.042300000000000004
+          0.04
         ],
         [
           0.85,
-          0.042300000000000004
+          0.04
         ],
         [
           0.86,
-          0.042300000000000004
+          0.04
         ],
         [
           0.87,
-          0.042300000000000004
+          0.04
         ],
         [
           0.88,
-          0.042300000000000004
+          0.04
         ],
         [
           0.89,
-          0.042300000000000004
+          0.04
         ],
         [
           0.9,
-          0.042300000000000004
+          0.04
         ],
         [
           0.91,
-          0.042300000000000004
+          0.04
         ],
         [
           0.92,
-          0.042300000000000004
+          0.04
         ],
         [
           0.93,
-          0.042300000000000004
+          0.04
         ],
         [
           0.94,
-          0.042300000000000004
+          0.04
         ],
         [
           0.95,
-          0.042300000000000004
+          0.04
         ],
         [
           0.96,
-          0.042300000000000004
+          0.04
         ],
         [
           0.97,
-          0.0282
+          0.026699999999999998
         ],
         [
           0.98,
-          0.0282
+          0.026699999999999998
         ],
         [
           0.99,
-          0.0282
+          0.026699999999999998
         ],
         [
           1.0,
-          0.0282
+          0.026699999999999998
         ]
       ],
-      "score": 0.789
+      "score": 0.783
     },
     {
       "video_id": "fMgr-bUTmg4",
-      "age_days": 3,
+      "age_days": 4,
       "topic": "How do women's football teams optimize stamina and recovery cycles?",
       "title": "Women Footballers Kaise Karti Hain Stamina Manage?",
       "features": {
@@ -25864,7 +26269,7 @@
         "category": "sports",
         "language": "hinglish"
       },
-      "views": 18,
+      "views": 19,
       "estimatedMinutesWatched": 1,
       "averageViewDuration": 16,
       "averageViewPercentage": 44.52,
@@ -25873,9 +26278,624 @@
       "comments": 0,
       "subscribersGained": 0,
       "engagedViews": 6,
-      "views_3d": 18,
+      "views_3d": 19,
       "retention": [],
-      "score": 0.564
+      "score": 0.561
+    },
+    {
+      "video_id": "QCm4U0xnNDM",
+      "age_days": 3,
+      "topic": "What exact chemical reaction shoots irritating gas into your eyes?",
+      "title": "Pyaj Kate Waqt Ansu Kyun Aate Hain?",
+      "features": {
+        "hook": "प्याज काटते वक्त आपकी आँखों में जलन होती है.",
+        "hook_type": "stakes",
+        "trend_source": "evergreen",
+        "words": 123,
+        "duration_s": 37.34,
+        "voice": "voxcpm:man",
+        "music": "floating-cities.mp3",
+        "experiment": {
+          "voice": "voxcpm:man",
+          "length": "short",
+          "hook_type": "stakes",
+          "ai_images": "off"
+        },
+        "category": "food_chemistry",
+        "language": "hinglish"
+      },
+      "views": 22,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 13,
+      "averageViewPercentage": 34.33,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 5,
+      "views_3d": 22,
+      "retention": [],
+      "score": 0.581
+    },
+    {
+      "video_id": "MqXu_yLscJA",
+      "age_days": 3,
+      "topic": "Why do plane windows have curved corners instead of sharp 90-degree angles?",
+      "title": "Why Are Airplane Windows Round?",
+      "features": {
+        "hook": "अगर खिड़की गोल न हो, तो plane टूट सकता है!",
+        "hook_type": "stakes",
+        "trend_source": "evergreen",
+        "words": 130,
+        "duration_s": 33.82,
+        "voice": "voxcpm:man",
+        "music": "easy-lemon.mp3",
+        "experiment": {
+          "voice": "voxcpm:man",
+          "length": "short",
+          "hook_type": "stakes",
+          "ai_images": "on"
+        },
+        "category": "vehicles_machines",
+        "language": "hinglish"
+      },
+      "views": 48,
+      "estimatedMinutesWatched": 2,
+      "averageViewDuration": 8,
+      "averageViewPercentage": 24.8,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 8,
+      "views_3d": 48,
+      "retention": [],
+      "score": 0.657
+    },
+    {
+      "video_id": "0l8BRx0wfLY",
+      "age_days": 3,
+      "topic": "How do speakers generate invisible sound waves that physically crash into and destroy background noise?",
+      "title": "Headphones Shor Kaise Mita Dete Hain?",
+      "features": {
+        "hook": "कान का पर्दा फटने से पहले शोर मर जाता है?",
+        "hook_type": "stakes",
+        "trend_source": "evergreen",
+        "words": 130,
+        "duration_s": 38.62,
+        "voice": "voxcpm:man",
+        "music": "inspired.mp3",
+        "experiment": {
+          "voice": "voxcpm:man",
+          "length": "short",
+          "hook_type": "stakes",
+          "ai_images": "off"
+        },
+        "category": "everyday_objects",
+        "language": "hinglish"
+      },
+      "views": 4,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 39,
+      "averageViewPercentage": 102.05,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 1,
+      "views_3d": null,
+      "retention": [],
+      "score": 0.392
+    },
+    {
+      "video_id": "Glim5DhSePw",
+      "age_days": 3,
+      "topic": "How do silent sheets of glass on a roof turn invisible light rays into raw electrical power?",
+      "title": "Solar Panel Kaise Kaam Karta Hai?",
+      "features": {
+        "hook": "घर की बिजली एक झटके में कट सकती है।",
+        "hook_type": "stakes",
+        "trend_source": "evergreen",
+        "words": 123,
+        "duration_s": 32.72,
+        "voice": "voxcpm:man",
+        "music": "easy-lemon.mp3",
+        "experiment": {
+          "voice": "voxcpm:man",
+          "length": "short",
+          "hook_type": "stakes",
+          "ai_images": "off"
+        },
+        "category": "space",
+        "language": "hinglish"
+      },
+      "views": 32,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 9,
+      "averageViewPercentage": 28.360000000000003,
+      "likes": 1,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 7,
+      "views_3d": 32,
+      "retention": [],
+      "score": 0.623
+    },
+    {
+      "video_id": "yCAIE5o5lvA",
+      "age_days": 3,
+      "topic": "Why do soccer players use the outside of the boot to bend shots?",
+      "title": "Soccer Me Trivela Kick Kyun Marte Hain?",
+      "features": {
+        "hook": "सीधे दौड़ते हुए गेंद हवा में कैसे मुड़ जाती है?",
+        "hook_type": "stakes",
+        "trend_source": "google_trends",
+        "words": 148,
+        "duration_s": 50.51,
+        "voice": "hi-IN-SwaraNeural",
+        "music": "wallpaper.mp3",
+        "experiment": {
+          "voice": "hi-IN-SwaraNeural",
+          "length": "standard",
+          "hook_type": "stakes",
+          "ai_images": "off"
+        },
+        "category": "sports",
+        "language": "hinglish"
+      },
+      "views": 147,
+      "estimatedMinutesWatched": 14,
+      "averageViewDuration": 15,
+      "averageViewPercentage": 31.180000000000003,
+      "likes": 0,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 43,
+      "views_3d": 147,
+      "hook_hold": 1.0465,
+      "mid_hold": 0.18600000000000003,
+      "end_hold": 0.0698,
+      "biggest_drop_at": 0.11,
+      "retention": [
+        [
+          0.01,
+          1.0698
+        ],
+        [
+          0.02,
+          1.0465
+        ],
+        [
+          0.03,
+          1.0465
+        ],
+        [
+          0.04,
+          1.0465
+        ],
+        [
+          0.05,
+          1.0465
+        ],
+        [
+          0.06,
+          1.0465
+        ],
+        [
+          0.07,
+          1.0465
+        ],
+        [
+          0.08,
+          1.0232999999999999
+        ],
+        [
+          0.09,
+          1.0
+        ],
+        [
+          0.1,
+          0.9301999999999999
+        ],
+        [
+          0.11,
+          0.8371999999999999
+        ],
+        [
+          0.12,
+          0.7442
+        ],
+        [
+          0.13,
+          0.7209
+        ],
+        [
+          0.14,
+          0.6744
+        ],
+        [
+          0.15,
+          0.6744
+        ],
+        [
+          0.16,
+          0.6512
+        ],
+        [
+          0.17,
+          0.6047
+        ],
+        [
+          0.18,
+          0.6047
+        ],
+        [
+          0.19,
+          0.6047
+        ],
+        [
+          0.2,
+          0.6047
+        ],
+        [
+          0.21,
+          0.5581
+        ],
+        [
+          0.22,
+          0.5115999999999999
+        ],
+        [
+          0.23,
+          0.48840000000000006
+        ],
+        [
+          0.24,
+          0.46509999999999996
+        ],
+        [
+          0.25,
+          0.46509999999999996
+        ],
+        [
+          0.26,
+          0.44189999999999996
+        ],
+        [
+          0.27,
+          0.44189999999999996
+        ],
+        [
+          0.28,
+          0.44189999999999996
+        ],
+        [
+          0.29,
+          0.41859999999999997
+        ],
+        [
+          0.3,
+          0.3953
+        ],
+        [
+          0.31,
+          0.3721
+        ],
+        [
+          0.32,
+          0.3721
+        ],
+        [
+          0.33,
+          0.3721
+        ],
+        [
+          0.34,
+          0.3256
+        ],
+        [
+          0.35,
+          0.3256
+        ],
+        [
+          0.36,
+          0.3256
+        ],
+        [
+          0.37,
+          0.2791
+        ],
+        [
+          0.38,
+          0.25579999999999997
+        ],
+        [
+          0.39,
+          0.23260000000000003
+        ],
+        [
+          0.4,
+          0.23260000000000003
+        ],
+        [
+          0.41,
+          0.25579999999999997
+        ],
+        [
+          0.42,
+          0.25579999999999997
+        ],
+        [
+          0.43,
+          0.25579999999999997
+        ],
+        [
+          0.44,
+          0.25579999999999997
+        ],
+        [
+          0.45,
+          0.23260000000000003
+        ],
+        [
+          0.46,
+          0.23260000000000003
+        ],
+        [
+          0.47,
+          0.18600000000000003
+        ],
+        [
+          0.48,
+          0.18600000000000003
+        ],
+        [
+          0.49,
+          0.18600000000000003
+        ],
+        [
+          0.5,
+          0.18600000000000003
+        ],
+        [
+          0.51,
+          0.1628
+        ],
+        [
+          0.52,
+          0.13949999999999999
+        ],
+        [
+          0.53,
+          0.11630000000000001
+        ],
+        [
+          0.54,
+          0.11630000000000001
+        ],
+        [
+          0.55,
+          0.11630000000000001
+        ],
+        [
+          0.56,
+          0.11630000000000001
+        ],
+        [
+          0.57,
+          0.11630000000000001
+        ],
+        [
+          0.58,
+          0.11630000000000001
+        ],
+        [
+          0.59,
+          0.11630000000000001
+        ],
+        [
+          0.6,
+          0.11630000000000001
+        ],
+        [
+          0.61,
+          0.11630000000000001
+        ],
+        [
+          0.62,
+          0.11630000000000001
+        ],
+        [
+          0.63,
+          0.11630000000000001
+        ],
+        [
+          0.64,
+          0.11630000000000001
+        ],
+        [
+          0.65,
+          0.11630000000000001
+        ],
+        [
+          0.66,
+          0.11630000000000001
+        ],
+        [
+          0.67,
+          0.11630000000000001
+        ],
+        [
+          0.68,
+          0.11630000000000001
+        ],
+        [
+          0.69,
+          0.11630000000000001
+        ],
+        [
+          0.7,
+          0.09300000000000001
+        ],
+        [
+          0.71,
+          0.09300000000000001
+        ],
+        [
+          0.72,
+          0.09300000000000001
+        ],
+        [
+          0.73,
+          0.09300000000000001
+        ],
+        [
+          0.74,
+          0.09300000000000001
+        ],
+        [
+          0.75,
+          0.09300000000000001
+        ],
+        [
+          0.76,
+          0.09300000000000001
+        ],
+        [
+          0.77,
+          0.09300000000000001
+        ],
+        [
+          0.78,
+          0.09300000000000001
+        ],
+        [
+          0.79,
+          0.09300000000000001
+        ],
+        [
+          0.8,
+          0.09300000000000001
+        ],
+        [
+          0.81,
+          0.09300000000000001
+        ],
+        [
+          0.82,
+          0.09300000000000001
+        ],
+        [
+          0.83,
+          0.09300000000000001
+        ],
+        [
+          0.84,
+          0.09300000000000001
+        ],
+        [
+          0.85,
+          0.09300000000000001
+        ],
+        [
+          0.86,
+          0.09300000000000001
+        ],
+        [
+          0.87,
+          0.09300000000000001
+        ],
+        [
+          0.88,
+          0.09300000000000001
+        ],
+        [
+          0.89,
+          0.0698
+        ],
+        [
+          0.9,
+          0.0698
+        ],
+        [
+          0.91,
+          0.0698
+        ],
+        [
+          0.92,
+          0.0698
+        ],
+        [
+          0.93,
+          0.0698
+        ],
+        [
+          0.94,
+          0.0698
+        ],
+        [
+          0.95,
+          0.0698
+        ],
+        [
+          0.96,
+          0.0698
+        ],
+        [
+          0.97,
+          0.0698
+        ],
+        [
+          0.98,
+          0.0698
+        ],
+        [
+          0.99,
+          0.0698
+        ],
+        [
+          1.0,
+          0.0698
+        ]
+      ],
+      "score": 0.795
+    },
+    {
+      "video_id": "wXuCUta7N8A",
+      "age_days": 3,
+      "topic": "What volatile chemical compounds give distinct confectionary flavors their intense aroma?",
+      "title": "Chocolate Ki Khushboo Ka Chemical Secret",
+      "features": {
+        "hook": "हर मीठी खुशबू के पीछे छुपा है गजब का विज्ञान!",
+        "hook_type": "stakes",
+        "trend_source": "youtube",
+        "words": 134,
+        "duration_s": 35.13,
+        "voice": "voxcpm:man",
+        "music": "inspired.mp3",
+        "experiment": {
+          "voice": "voxcpm:man",
+          "length": "short",
+          "hook_type": "stakes",
+          "ai_images": "off"
+        },
+        "category": "food_chemistry",
+        "language": "hinglish"
+      },
+      "views": 6,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 19,
+      "averageViewPercentage": 55.38000000000001,
+      "likes": 1,
+      "shares": 0,
+      "comments": 0,
+      "subscribersGained": 0,
+      "engagedViews": 2,
+      "views_3d": 6,
+      "retention": [],
+      "score": 0.452
     }
   ]
 }

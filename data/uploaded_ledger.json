@@ -3801,5 +3801,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-25T09:47:26+00:00",
+    "topic": "Why is abrasive moon dust so sharp and damaging to space equipment?",
+    "title": "Moon Ki Dust Space Machines Ko Kyun Tabah Karti Hai?",
+    "run_id": "2026-12-25_why-is-abrasive-moon-dust-so-sharp-and-damaging-to",
+    "youtube_id": "PTfcpAT6Lvk",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Moon की धूल आपकी space equipment बर्बाद कर सकती है।",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 138,
+      "duration_s": 35.11,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
