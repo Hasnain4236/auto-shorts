@@ -3853,5 +3853,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-25T14:35:15+00:00",
+    "topic": "Why do comets form massive glowing tails when approaching the sun?",
+    "title": "Comets Ki Glowing Tail Kyun Banti Hai?",
+    "run_id": "2026-12-25_why-do-comets-form-massive-glowing-tails-when-appr",
+    "youtube_id": "9EhGk-6pnew",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "space का काला पत्थर सूरज के पास गरम होता है?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 141,
+      "duration_s": 38.3,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
