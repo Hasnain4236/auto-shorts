@@ -3983,5 +3983,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-26T11:28:04+00:00",
+    "topic": "Why do fast bowlers experience massive kinetic load forces during delivery stride?",
+    "title": "Fast Bowlers Ko Stride Me Injuries Kyun Hoti Hain?",
+    "run_id": "2026-12-26_why-do-fast-bowlers-experience-massive-kinetic-loa",
+    "youtube_id": "siaSuSP_IF8",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Fast bowler की landing knee पर भारी force डालती है!",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 133,
+      "duration_s": 37.98,
+      "voice": "voxcpm:man",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
