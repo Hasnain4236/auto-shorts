@@ -4035,5 +4035,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-26T16:52:53+00:00",
+    "topic": "Why does the full moon appear larger and orange near the horizon?",
+    "title": "Bada Aur Orange Moon Ek Dhokha Kyun Hai?",
+    "run_id": "2026-12-26_why-does-the-full-moon-appear-larger-and-orange-ne",
+    "youtube_id": "pX34svr_law",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ये giant orange moon एक धोखा है?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 142,
+      "duration_s": 37.36,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
