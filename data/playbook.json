@@ -2,168 +2,168 @@
   "arms": {
     "hook_type": {
       "stakes": {
-        "n": 92,
-        "mean": 0.55,
-        "avg_views": 150.4
+        "n": 95,
+        "mean": 0.553,
+        "avg_views": 146.5
       },
       "counterintuitive": {
-        "n": 23,
-        "mean": 0.372,
-        "avg_views": 61.6
+        "n": 24,
+        "mean": 0.378,
+        "avg_views": 59.4
       },
       "question": {
-        "n": 33,
-        "mean": 0.449,
-        "avg_views": 139.5
+        "n": 35,
+        "mean": 0.44,
+        "avg_views": 131.7
       }
     },
     "voice": {
       "en-IN-NeerjaNeural": {
         "n": 55,
-        "mean": 0.406,
+        "mean": 0.412,
         "avg_views": 63.1
       },
       "hi-IN-SwaraNeural": {
         "n": 35,
-        "mean": 0.534,
-        "avg_views": 164.2
+        "mean": 0.54,
+        "avg_views": 165.5
       },
       "hi-IN-MadhurNeural": {
-        "n": 36,
-        "mean": 0.517,
-        "avg_views": 184.0
+        "n": 37,
+        "mean": 0.515,
+        "avg_views": 178.9
       },
       "voxcpm:man": {
-        "n": 22,
-        "mean": 0.652,
-        "avg_views": 182.4
+        "n": 27,
+        "mean": 0.607,
+        "avg_views": 150.9
       }
     },
     "length": {
       "standard": {
-        "n": 66,
-        "mean": 0.427,
-        "avg_views": 93.2
+        "n": 69,
+        "mean": 0.426,
+        "avg_views": 90.0
       },
       "short": {
-        "n": 82,
-        "mean": 0.559,
-        "avg_views": 167.1
+        "n": 85,
+        "mean": 0.56,
+        "avg_views": 161.7
       }
     },
     "category": {
       "food_chemistry": {
-        "n": 24,
-        "mean": 0.61,
-        "avg_views": 207.6
+        "n": 27,
+        "mean": 0.579,
+        "avg_views": 185.0
       },
       "ai_software": {
-        "n": 16,
+        "n": 17,
         "mean": 0.395,
-        "avg_views": 26.2
+        "avg_views": 24.8
       },
       "games": {
         "n": 12,
-        "mean": 0.241,
+        "mean": 0.246,
         "avg_views": 17.8
       },
       "earth_weather": {
         "n": 14,
-        "mean": 0.442,
-        "avg_views": 96.0
+        "mean": 0.448,
+        "avg_views": 96.1
       },
       "sports": {
         "n": 31,
-        "mean": 0.634,
-        "avg_views": 237.1
+        "mean": 0.64,
+        "avg_views": 238.5
       },
       "vehicles_machines": {
-        "n": 19,
-        "mean": 0.575,
-        "avg_views": 190.7
+        "n": 20,
+        "mean": 0.582,
+        "avg_views": 183.1
       },
       "everyday_objects": {
         "n": 12,
-        "mean": 0.468,
-        "avg_views": 40.2
+        "mean": 0.474,
+        "avg_views": 39.4
       },
       "phones_gadgets": {
-        "n": 8,
-        "mean": 0.313,
-        "avg_views": 10.1
+        "n": 9,
+        "mean": 0.326,
+        "avg_views": 10.0
       },
       "human_body": {
         "n": 2,
-        "mean": 0.152,
+        "mean": 0.16,
         "avg_views": 3.5
       },
       "animals_nature": {
         "n": 2,
-        "mean": 0.368,
+        "mean": 0.374,
         "avg_views": 13.0
       },
       "space": {
         "n": 5,
-        "mean": 0.507,
-        "avg_views": 46.0
+        "mean": 0.515,
+        "avg_views": 46.8
       },
       "history_inventions": {
         "n": 3,
-        "mean": 0.557,
+        "mean": 0.56,
         "avg_views": 365.0
       }
     },
     "language": {
       "english": {
         "n": 55,
-        "mean": 0.406,
+        "mean": 0.412,
         "avg_views": 63.1
       },
       "hinglish": {
-        "n": 93,
-        "mean": 0.556,
-        "avg_views": 176.2
+        "n": 99,
+        "mean": 0.549,
+        "avg_views": 166.5
       }
     },
     "ai_images": {
       "off": {
-        "n": 26,
-        "mean": 0.632,
-        "avg_views": 162.6
+        "n": 30,
+        "mean": 0.61,
+        "avg_views": 144.0
       },
       "on": {
-        "n": 15,
-        "mean": 0.438,
-        "avg_views": 26.5
+        "n": 17,
+        "mean": 0.42,
+        "avg_views": 24.4
       }
     }
   },
-  "updated": "2026-12-25T09:33:51+00:00",
-  "videos_analysed": 148,
+  "updated": "2026-12-26T09:08:51+00:00",
+  "videos_analysed": 154,
   "guidance": {
-    "summary": "Channel growth is driven by short (34–39s) Hinglish videos explaining real-world physical phenomena in sports, food chemistry, and heavy machinery using stakes-driven hooks. Videos fail when narrated in English, exceeding 45 seconds, using AI-generated visuals, or covering abstract software, gaming, and gadget topics.",
+    "summary": "High-performing Shorts rely on short (<40s) Hinglish explanations centered on tangible real-world mechanics like sports physics, food chemistry, and heavy machinery. Conversely, standard-length (>45s) English videos focusing on abstract software, video game engines, and phone hardware consistently struggle with low viewer retention and reach.",
     "do": [
-      "Write scripts exclusively in Hinglish and pair them with Hindi voice models or voxcpm:man",
-      "Target tangible real-world mechanics: sports physics (cricket/soccer), food reactions, and heavy machinery",
-      "Keep the total script length tightly tuned between 34 and 39 seconds",
-      "Use real visual footage and keep AI image generation turned off"
+      "Write scripts in Hinglish using native voice models like voxcpm:man, Madhur, or Swara, which consistently yield over double the views of English audio.",
+      "Focus topics on tangible, visible physical phenomena such as sports aerodynamics, food chemistry, and heavy machine mechanisms.",
+      "Keep overall video duration tightly constrained between 33 and 38 seconds to maximize average view percentage and loop potential.",
+      "Use high-stakes opening hooks that present an immediate real-world outcome or direct threat to the viewer."
     ],
     "avoid": [
-      "Stop producing content in English or using en-IN narration voices",
-      "Avoid abstract topics like AI software algorithms, game engine physics, and phone hardware specs",
-      "Stop pacing videos to exceed 45 seconds",
-      "Avoid weak counterintuitive hook formulations that fail to establish clear stakes"
+      "Stop producing videos in English (en-IN-NeerjaNeural voice), which average only 63 views compared to Hinglish's 166 views.",
+      "Avoid standard-length scripts over 45 seconds, which experience massive retention drop-offs near the 10-15% mark.",
+      "Avoid AI-generated images (ai_images: on), as non-AI visuals perform significantly better (0.61 vs 0.42 average score).",
+      "Stop picking abstract software, game rendering mechanics (GTA, Minecraft), and phone hardware topics."
     ],
     "hook_guidance": [
-      "Frame the opening line around immediate stakes or relatable risk (e.g., losing a match, food spoiling, breaking a machine)",
-      "Use clear, urgent questions in the first 3 seconds rather than abstract, passive statements"
+      "Use direct 'stakes' hooks in Hinglish that highlight immediate consequences or loss within the first 2 seconds (e.g., 'टाई होने पर मैच हार सकते हो?').",
+      "Avoid passive counterintuitive hooks or dry technical questions that fail to create urgent curiosity."
     ],
     "pacing_guidance": [
-      "Deliver the central reveal before the 15% mark (under 5 seconds) to prevent immediate drop-off, keeping script length capped under 40 seconds total"
+      "Maintain a fast-paced narrative contained within 30 to 38 seconds to sustain hook hold and push average view percentage past 40%."
     ],
     "topic_guidance": [
-      "Double down on cricket/soccer mechanics, food chemistry secrets, and large vehicle/engineering explainers",
-      "Cut gaming (GTA/Minecraft rendering), phone/VR specs, and AI/software workflow topics entirely"
+      "Double down on Sports (cricket swing, ball seam, soccer curve physics), Food Chemistry (chocolate blooming, popcorn expansion), and Vehicles/Machines (train brakes, ship stabilizers).",
+      "Avoid Gaming, AI/Software, Phones/Gadgets, and Human Body categories, which show low overall scores (0.16–0.40) and minimal view volume."
     ],
     "confidence": "high"
   }

@@ -3957,5 +3957,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-26T09:22:23+00:00",
+    "topic": "Why do comets split into two distinct gas and dust tails near solar winds?",
+    "title": "Comet Ki Do Tails Kyun Hoti Hain?",
+    "run_id": "2026-12-26_why-do-comets-split-into-two-distinct-gas-and-dust",
+    "youtube_id": "mlY5FzktzwQ",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "धूमकेतु की पूंछ हमेशा सूरज से दूर क्यों होती है?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 153,
+      "duration_s": 35.18,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
