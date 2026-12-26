@@ -4061,5 +4061,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-26T18:07:55+00:00",
+    "topic": "How do mountain ropeway gondola systems operate safely during heavy alpine blizzards?",
+    "title": "Gulmarg Gondola Blizzard Me Kyun Band Hota Hai?",
+    "run_id": "2026-12-26_how-do-mountain-ropeway-gondola-systems-operate-sa",
+    "youtube_id": "8LMwix2MfJc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "बीच हवा में फंस जाओ तो क्या होगा?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 198,
+      "duration_s": 52.56,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
