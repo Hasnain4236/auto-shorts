@@ -4009,5 +4009,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-26T15:29:03+00:00",
+    "topic": "How do cricket ranking algorithms compute player ratings across multi-format series?",
+    "title": "Cricket Ranking Algorithms Kaise Kaam Karte Hain?",
+    "run_id": "2026-12-26_how-do-cricket-ranking-algorithms-compute-player-r",
+    "youtube_id": "xKh46mWVunc",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "Cricket ranking algorithms kaise kaam karte hain?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 139,
+      "duration_s": 35.12,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
