@@ -4191,5 +4191,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-27T21:19:35+00:00",
+    "topic": "How do railway switching tracks mechanically guide multi-ton train wheels across intersecting rails without derailing?",
+    "title": "Train Ke Pahiye Patri Se Kyun Nahi Utarte?",
+    "run_id": "2026-12-27_how-do-railway-switching-tracks-mechanically-guide",
+    "youtube_id": "K4E30-GA6u8",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "इतना भारी पहिया पटरी से उतरता क्यों नहीं?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 156,
+      "duration_s": 35.2,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
