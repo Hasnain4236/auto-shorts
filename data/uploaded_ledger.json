@@ -4113,5 +4113,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-27T14:08:27+00:00",
+    "topic": "How do cyber attacks take down core banking digital channels?",
+    "title": "Saraswat Bank Digital Channels Band Kyun Hue?",
+    "run_id": "2026-12-27_how-do-cyber-attacks-take-down-core-banking-digita",
+    "youtube_id": "CVwhxGgLOUo",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "बैंक के डिजिटल दरवाजे अचानक क्यों बंद हो गए?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 132,
+      "duration_s": 35.26,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
