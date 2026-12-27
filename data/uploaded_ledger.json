@@ -4087,5 +4087,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-27T09:46:24+00:00",
+    "topic": "Why does the sweet spot on a wooden cricket bat launch hit balls farthest?",
+    "title": "Cricket Bat Par Sweet Spot Kahan Hota Hai?",
+    "run_id": "2026-12-27_why-does-the-sweet-spot-on-a-wooden-cricket-bat-la",
+    "youtube_id": "qOo6LPEEPPo",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "बैट की किस जगह से बॉल सबसे तेज़ निकलती है?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 154,
+      "duration_s": 35.15,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
