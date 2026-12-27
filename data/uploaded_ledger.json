@@ -4139,5 +4139,31 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-27T15:52:08+00:00",
+    "topic": "What exact chemical chain reaction shoots irritating gas into your eyes the moment you cut an onion?",
+    "title": "Pyaaz Kaatate Waqt Aankh Se Aansoo Kyu Aate Hain?",
+    "run_id": "2026-12-27_what-exact-chemical-chain-reaction-shoots-irritati",
+    "youtube_id": "RSa7lll3890",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "प्यास काटते समय आँख से पानी आना आम बात है।",
+      "hook_type": "counterintuitive",
+      "trend_source": "evergreen",
+      "words": 136,
+      "duration_s": 39.42,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
