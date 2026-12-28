@@ -4295,5 +4295,31 @@
       "category": "human_body",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-28T19:32:39+00:00",
+    "topic": "Why do shooting stars burn up in the upper atmosphere?",
+    "title": "Shooting Star Asal Mein Kyun Jalta Hai?",
+    "run_id": "2026-12-28_why-do-shooting-stars-burn-up-in-the-upper-atmosph",
+    "youtube_id": "pIntep08JPs",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "आसमान का shooting star असल में आग से नहीं बनता।",
+      "hook_type": "counterintuitive",
+      "trend_source": "google_trends",
+      "words": 98,
+      "duration_s": 33.59,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
