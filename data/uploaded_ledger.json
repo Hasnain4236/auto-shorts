@@ -4243,5 +4243,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-28T13:58:31+00:00",
+    "topic": "How do fluid dynamics algorithms simulate real-time water flow and volume depletion in video games?",
+    "title": "Video Games Mein Paani Kaise Banta Hai?",
+    "run_id": "2026-12-28_how-do-fluid-dynamics-algorithms-simulate-real-tim",
+    "youtube_id": "Xy0wp_GMWJU",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "यह पानी असली नहीं है, बल्कि simulated है।",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 128,
+      "duration_s": 37.02,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "ai_software",
+      "language": "hinglish"
+    }
   }
 ]
