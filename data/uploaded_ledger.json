@@ -4321,5 +4321,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-28T21:24:21+00:00",
+    "topic": "How does sudden winter morning fog form when warm air hits cold ground?",
+    "title": "Sardi Mein Achanak Kohra Kaise Banta Hai?",
+    "run_id": "2026-12-28_how-does-sudden-winter-morning-fog-form-when-warm",
+    "youtube_id": "cYA5RMmytAg",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "यह सफेद धुआँ आसमान से नहीं, ज़मीन से आता है।",
+      "hook_type": "counterintuitive",
+      "trend_source": "google_trends",
+      "words": 149,
+      "duration_s": 35.16,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
