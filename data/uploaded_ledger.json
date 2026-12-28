@@ -4217,5 +4217,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-28T10:44:04+00:00",
+    "topic": "How do emergency air brake systems stop massive heavy freight trains quickly?",
+    "title": "Train Ka Air Pipe Phadne Par Kya Hoga?",
+    "run_id": "2026-12-28_how-do-emergency-air-brake-systems-stop-massive-he",
+    "youtube_id": "LuXDnOm6Fzg",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "चलती train का हवा का pipe फट जाए तो?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 102,
+      "duration_s": 36.97,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
