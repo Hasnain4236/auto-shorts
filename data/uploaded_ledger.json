@@ -4269,5 +4269,31 @@
       "category": "ai_software",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-28T17:27:11+00:00",
+    "topic": "How do chess grandmasters calculate complex board states faster than computers?",
+    "title": "Chess Grandmasters board positions ko kaise samajhte hain?",
+    "run_id": "2026-12-28_how-do-chess-grandmasters-calculate-complex-board",
+    "youtube_id": "lizNA2Ig3y4",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक गलत move और पूरा game खत्म हो जाएगा।",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 102,
+      "duration_s": 38.8,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "hi-IN-MadhurNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "human_body",
+      "language": "hinglish"
+    }
   }
 ]
