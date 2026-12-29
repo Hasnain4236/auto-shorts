@@ -4399,5 +4399,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-29T13:08:30+00:00",
+    "topic": "How do hydraulic tractor transmission systems multiply engine torque to pull heavy loads?",
+    "title": "Tractor Itna Bhaari Load Kaise Kheenchta Hai?",
+    "run_id": "2026-12-29_how-do-hydraulic-tractor-transmission-systems-mult",
+    "youtube_id": "3Oh4NBMVhVY",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ट्रैक्टर इतना भारी सामान कैसे खींच लेता है?",
+      "hook_type": "question",
+      "trend_source": "youtube",
+      "words": 101,
+      "duration_s": 35.68,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "question",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
