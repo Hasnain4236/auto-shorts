@@ -4451,5 +4451,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-29T20:38:12+00:00",
+    "topic": "How does water freeze into solid ice crystals at sub-zero lake temperatures?",
+    "title": "Why Dal Lake freezes solid at -11°C",
+    "run_id": "2026-12-29_how-does-water-freeze-into-solid-ice-crystals-at-s",
+    "youtube_id": "-v27-O4jxdg",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "झील पूरी जम जाए तो क्या होगा",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 125,
+      "duration_s": 34.78,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]
