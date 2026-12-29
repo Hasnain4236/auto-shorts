@@ -4503,5 +4503,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-29T22:36:38+00:00",
+    "topic": "Why do Premier League footballs curve dynamically in flight?",
+    "title": "Football Spin Kyun Curve Karta Hai?",
+    "run_id": "2026-12-29_why-do-premier-league-footballs-curve-dynamically",
+    "youtube_id": "bAIe_P7eVcw",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारे शॉट का राज़ हवा में छिपा है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 147,
+      "duration_s": 35.15,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
