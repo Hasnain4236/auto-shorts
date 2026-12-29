@@ -4477,5 +4477,31 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-29T21:49:26+00:00",
+    "topic": "Why do footballs swerve in the air?",
+    "title": "Football Curve Kyun Hoti Hai? Magnus Effect",
+    "run_id": "2026-12-29_why-do-footballs-swerve-in-the-air",
+    "youtube_id": "-74Dttehy2Q",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "तुम्हारा फ्री-किक बेकार जा सकता है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 192,
+      "duration_s": 55.6,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
