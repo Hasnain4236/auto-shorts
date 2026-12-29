@@ -4347,5 +4347,31 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-29T00:08:32+00:00",
+    "topic": "Why does physics prove that your head ages slightly faster than your feet every single day?",
+    "title": "Aapka Sir Jaldi Boodha Kyun Ho Raha Hai?",
+    "run_id": "2026-12-28_why-does-physics-prove-that-your-head-ages-slightl",
+    "youtube_id": "6QHPLQGvfhA",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "आपका सिर आपके पैरों से तेज़ बूढ़ा होता है।",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 189,
+      "duration_s": 53.68,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "space",
+      "language": "hinglish"
+    }
   }
 ]
