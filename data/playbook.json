@@ -2,168 +2,169 @@
   "arms": {
     "hook_type": {
       "stakes": {
-        "n": 102,
-        "mean": 0.548,
-        "avg_views": 139.0
+        "n": 105,
+        "mean": 0.544,
+        "avg_views": 135.5
       },
       "counterintuitive": {
-        "n": 24,
-        "mean": 0.374,
-        "avg_views": 59.5
+        "n": 26,
+        "mean": 0.392,
+        "avg_views": 94.0
       },
       "question": {
-        "n": 36,
-        "mean": 0.447,
-        "avg_views": 130.5
+        "n": 37,
+        "mean": 0.453,
+        "avg_views": 130.7
       }
     },
     "voice": {
       "en-IN-NeerjaNeural": {
         "n": 55,
-        "mean": 0.411,
+        "mean": 0.407,
         "avg_views": 63.1
       },
       "hi-IN-SwaraNeural": {
         "n": 36,
-        "mean": 0.543,
-        "avg_views": 163.4
+        "mean": 0.538,
+        "avg_views": 163.9
       },
       "hi-IN-MadhurNeural": {
-        "n": 38,
-        "mean": 0.518,
-        "avg_views": 178.8
+        "n": 40,
+        "mean": 0.512,
+        "avg_views": 170.4
       },
       "voxcpm:man": {
-        "n": 33,
-        "mean": 0.581,
-        "avg_views": 126.2
+        "n": 37,
+        "mean": 0.588,
+        "avg_views": 143.9
       }
     },
     "length": {
       "standard": {
         "n": 69,
-        "mean": 0.425,
+        "mean": 0.421,
         "avg_views": 90.1
       },
       "short": {
-        "n": 93,
+        "n": 99,
         "mean": 0.555,
-        "avg_views": 151.6
+        "avg_views": 154.5
       }
     },
     "category": {
       "food_chemistry": {
-        "n": 28,
-        "mean": 0.573,
-        "avg_views": 178.7
+        "n": 29,
+        "mean": 0.569,
+        "avg_views": 173.2
       },
       "ai_software": {
         "n": 17,
-        "mean": 0.397,
+        "mean": 0.393,
         "avg_views": 24.9
       },
       "games": {
         "n": 12,
-        "mean": 0.243,
+        "mean": 0.239,
         "avg_views": 17.8
       },
       "earth_weather": {
-        "n": 14,
-        "mean": 0.443,
-        "avg_views": 96.0
+        "n": 15,
+        "mean": 0.437,
+        "avg_views": 90.0
       },
       "sports": {
         "n": 32,
-        "mean": 0.643,
-        "avg_views": 233.9
+        "mean": 0.639,
+        "avg_views": 234.4
       },
       "vehicles_machines": {
-        "n": 22,
-        "mean": 0.587,
-        "avg_views": 175.2
+        "n": 24,
+        "mean": 0.605,
+        "avg_views": 207.7
       },
       "everyday_objects": {
         "n": 13,
-        "mean": 0.472,
+        "mean": 0.467,
         "avg_views": 37.3
       },
       "phones_gadgets": {
         "n": 10,
-        "mean": 0.308,
+        "mean": 0.302,
         "avg_views": 9.6
       },
       "human_body": {
         "n": 2,
-        "mean": 0.154,
+        "mean": 0.15,
         "avg_views": 3.5
       },
       "animals_nature": {
         "n": 2,
-        "mean": 0.372,
+        "mean": 0.367,
         "avg_views": 13.0
       },
       "space": {
-        "n": 6,
-        "mean": 0.536,
-        "avg_views": 43.5
+        "n": 8,
+        "mean": 0.531,
+        "avg_views": 36.5
       },
       "history_inventions": {
         "n": 4,
-        "mean": 0.522,
+        "mean": 0.518,
         "avg_views": 277.5
       }
     },
     "language": {
       "english": {
         "n": 55,
-        "mean": 0.411,
+        "mean": 0.407,
         "avg_views": 63.1
       },
       "hinglish": {
-        "n": 107,
-        "mean": 0.546,
-        "avg_views": 157.4
+        "n": 113,
+        "mean": 0.545,
+        "avg_views": 159.7
       }
     },
     "ai_images": {
       "off": {
-        "n": 38,
-        "mean": 0.594,
-        "avg_views": 122.9
+        "n": 43,
+        "mean": 0.596,
+        "avg_views": 136.4
       },
       "on": {
-        "n": 17,
-        "mean": 0.415,
-        "avg_views": 24.6
+        "n": 18,
+        "mean": 0.414,
+        "avg_views": 23.7
       }
     }
   },
-  "updated": "2026-12-28T10:27:41+00:00",
-  "videos_analysed": 162,
+  "updated": "2026-12-29T10:04:43+00:00",
+  "videos_analysed": 168,
   "guidance": {
-    "summary": "Hinglish explainers under 40 seconds focused on sports mechanics, heavy machinery, and food chemistry generate the highest 3-day views. Scripting in English, exceeding 50 seconds, and covering video game code or abstract software topics consistently lead to low view counts.",
+    "summary": "Videos explaining tangible real-world mechanics in Hinglish (especially sports, vehicles/machines, and food chemistry) under 40 seconds drive the highest views. Abstract digital topics like video game engines, software algorithms, and English-language narrations consistently underperform.",
     "do": [
-      "Write scripts in Hinglish with total durations targeted tightly between 34 and 39 seconds.",
-      "Explain tangible, visual physical mechanics like cricket ball swing, soccer kick curves, train braking, or chocolate melting.",
-      "Use Hinglish voiceovers (MadhurNeural, SwaraNeural, or voxcpm:man) instead of English voices.",
-      "Turn off generic AI image generation in favor of clear real-world visual demonstrations."
+      "Write scripts in Hinglish with clear, everyday phrasing targetting real-world physical phenomena.",
+      "Focus topics around real-world mechanics (sports physics, vehicle engineering, food chemistry).",
+      "Keep video durations under 40 seconds (short duration) to maintain retention and maximize average view percentage.",
+      "Use direct, clear 'stakes' or relatable 'question' framing in the opening line."
     ],
     "avoid": [
-      "Stop producing videos in English, which average less than half the views of Hinglish uploads.",
-      "Avoid standard-length scripts over 50 seconds, as drop-off hits early and severely hurts 3-day performance.",
-      "Eliminate topics on gaming engines (Minecraft, GTA), phone OS/hardware updates, and abstract AI software concepts."
+      "Stop making videos about gaming topics, game engines, and software/AI abstract workflows.",
+      "Stop producing content in English as Hinglish vastly outperforms in both views and score.",
+      "Avoid long script formats (>45 seconds) which suffer from severe drop-offs in the first 15% of the video."
     ],
     "hook_guidance": [
-      "Use direct high-stakes hooks or simple curiosity questions framed in conversational Hinglish (e.g., match loss consequences or physical danger).",
-      "Avoid weak counterintuitive statements that lack clear stakes or tangible visual payoff."
+      "Lead with high-stakes statements or direct intriguing questions (e.g., 'Tsunami se bachna hai?', 'Why a spinning ball bends mid-air?').",
+      "Ensure the visual and textual hook hooks the audience immediately before 5% of the duration to prevent the 10-15% initial retention drop."
     ],
     "pacing_guidance": [
-      "Keep script pacing rapid to fit key explanations within a 34-38 second window, driving average view percentage above 35-50%."
+      "Target 30 to 38 seconds total video length to maximize rewatches and maintain retention above 30-50%.",
+      "Front-load the core scientific reveal within the first 15 seconds to avoid heavy early viewer drop-offs."
     ],
     "topic_guidance": [
-      "Double down on sports science (cricket ties/swing, soccer curve physics) and real-world engineering/machinery (ships, trains, hydraulic lifts).",
-      "Leverage relatable food chemistry explainers (chocolate melting points, salt preservation, popcorn pressure).",
-      "Abandon topics covering game development code, private equity, and obscure weather radiometers."
+      "Double down on Sports science (cricket ball swing, soccer curve kicks) and Vehicles/Machines (cruise stabilizers, bullet rifling, train brakes).",
+      "Leverage everyday Food Chemistry topics (chocolate melting, onion tears, salt preservation).",
+      "Avoid gaming mechanics, consumer phone gadgets, and AI software backends."
     ],
     "confidence": "high"
   }

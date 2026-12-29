@@ -4373,5 +4373,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-29T10:19:05+00:00",
+    "topic": "Why does reverse swing happen only after one side of a cricket ball scuffs?",
+    "title": "Kagiso Rabada Ki Ball Ulta Swing Kyun Karti Hai",
+    "run_id": "2026-12-29_why-does-reverse-swing-happen-only-after-one-side",
+    "youtube_id": "ktUUCaIemIg",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "कगिसो रबाडा की ये बॉल उल्टा कैसे मुड़ जाती है?",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 128,
+      "duration_s": 31.74,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
