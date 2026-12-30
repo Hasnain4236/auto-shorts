@@ -4607,5 +4607,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-30T16:43:16+00:00",
+    "topic": "What cellular structure unleashes eye-irritating sulfur compounds instantly?",
+    "title": "Pyaz Katne Se Pehle Aansu Kyun Aate Hain?",
+    "run_id": "2026-12-30_what-cellular-structure-unleashes-eye-irritating-s",
+    "youtube_id": "anyC7ro0OB4",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "प्याज काटने से पहले आंसू क्यों आते हैं?",
+      "hook_type": "question",
+      "trend_source": "evergreen",
+      "words": 93,
+      "duration_s": 34.5,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "question",
+        "ai_images": "off"
+      },
+      "category": "food_chemistry",
+      "language": "hinglish"
+    }
   }
 ]
