@@ -4529,5 +4529,31 @@
       "category": "sports",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-30T10:23:01+00:00",
+    "topic": "How do airplane wings generate aerodynamic lift to keep massive metal jets airborne?",
+    "title": "Jahaaz Hawa Mein Kaise Tikta Hai?",
+    "run_id": "2026-12-30_how-do-airplane-wings-generate-aerodynamic-lift-to",
+    "youtube_id": "LM3ouGAK7cY",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "विमान हवा से कैसे टिकता है?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 127,
+      "duration_s": 38.16,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
