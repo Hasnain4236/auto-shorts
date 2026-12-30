@@ -4555,5 +4555,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-30T12:36:01+00:00",
+    "topic": "How do virtual vehicle physics simulate catastrophic high-speed crash impacts?",
+    "title": "Crash Physics: Soft-Body Collision Checks",
+    "run_id": "2026-12-30_how-do-virtual-vehicle-physics-simulate-catastroph",
+    "youtube_id": "O9DjSr41Mis",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "गाड़ी टकराई, इंजन कैसे बचता है?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 121,
+      "duration_s": 39.42,
+      "voice": "voxcpm:man",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
