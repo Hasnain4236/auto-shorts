@@ -4581,5 +4581,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-30T15:08:34+00:00",
+    "topic": "How does the physics of a football kick create high-speed movement?",
+    "title": "Football Kick Ki Physics: 45 Degree Ka Raj",
+    "run_id": "2026-12-30_how-does-the-physics-of-a-football-kick-create-hig",
+    "youtube_id": "BbbE92aq1iY",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक परफेक्ट किक मैच जीता सकता है",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 101,
+      "duration_s": 36.86,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
