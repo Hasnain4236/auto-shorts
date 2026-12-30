@@ -4633,5 +4633,31 @@
       "category": "food_chemistry",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-30T18:20:10+00:00",
+    "topic": "How do global health surveillance networks track invisible viral mutations across continents?",
+    "title": "Global Virus Surveillance Kaise Kaam Karta Hai?",
+    "run_id": "2026-12-30_how-do-global-health-surveillance-networks-track-i",
+    "youtube_id": "gl3MEbq661M",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "एक वायरस दुनिया भर में कैसे छुपता है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 122,
+      "duration_s": 36.24,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "human_body",
+      "language": "hinglish"
+    }
   }
 ]
