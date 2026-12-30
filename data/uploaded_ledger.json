@@ -4685,5 +4685,31 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-30T22:45:32+00:00",
+    "topic": "How does the iconic Times Square New Year ball drop work?",
+    "title": "Times Square Ball Drop Kaise Kaam Karta Hai?",
+    "run_id": "2026-12-30_how-does-the-iconic-times-square-new-year-ball-dro",
+    "youtube_id": "NlqsYPKQcL0",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "जानो बॉल ऊपर जाती है, मिडनाइट काउंटडाउन होता है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 121,
+      "duration_s": 33.34,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "on"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
