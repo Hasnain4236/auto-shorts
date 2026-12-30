@@ -4659,5 +4659,31 @@
       "category": "human_body",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-30T20:09:14+00:00",
+    "topic": "How do traditional mud stoves distribute heat evenly for slow cooking?",
+    "title": "Mitti Chulha Aag Kaise Sambhalta Hai",
+    "run_id": "2026-12-30_how-do-traditional-mud-stoves-distribute-heat-even",
+    "youtube_id": "2mZ_SohqoSQ",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "मिट्टी का चूल्हा आग को कैसे संभालता है",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 147,
+      "duration_s": 35.26,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "everyday_objects",
+      "language": "hinglish"
+    }
   }
 ]
