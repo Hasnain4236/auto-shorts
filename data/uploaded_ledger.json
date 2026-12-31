@@ -4711,5 +4711,31 @@
       "category": "everyday_objects",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-31T10:09:51+00:00",
+    "topic": "How does radiative cooling cause extreme ground-level temperature drops during severe winter nights?",
+    "title": "Raate Zameen Barf Kyun Banti Hai?",
+    "run_id": "2026-12-31_how-does-radiative-cooling-cause-extreme-ground-le",
+    "youtube_id": "i1cZzrGQYZE",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "रात को ज़मीन अचानक पाला बन जाती है",
+      "hook_type": "stakes",
+      "trend_source": "google_trends",
+      "words": 127,
+      "duration_s": 38.46,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "earth_weather",
+      "language": "hinglish"
+    }
   }
 ]

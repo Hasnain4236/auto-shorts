@@ -2,14 +2,14 @@
   "arms": {
     "hook_type": {
       "stakes": {
-        "n": 110,
+        "n": 113,
         "mean": 0.543,
-        "avg_views": 134.9
+        "avg_views": 144.9
       },
       "counterintuitive": {
-        "n": 26,
-        "mean": 0.387,
-        "avg_views": 94.2
+        "n": 27,
+        "mean": 0.389,
+        "avg_views": 91.2
       },
       "question": {
         "n": 37,
@@ -25,7 +25,7 @@
       },
       "hi-IN-SwaraNeural": {
         "n": 36,
-        "mean": 0.534,
+        "mean": 0.533,
         "avg_views": 163.9
       },
       "hi-IN-MadhurNeural": {
@@ -34,9 +34,9 @@
         "avg_views": 170.4
       },
       "voxcpm:man": {
-        "n": 42,
-        "mean": 0.591,
-        "avg_views": 144.0
+        "n": 46,
+        "mean": 0.584,
+        "avg_views": 165.1
       }
     },
     "length": {
@@ -46,21 +46,21 @@
         "avg_views": 89.0
       },
       "short": {
-        "n": 103,
-        "mean": 0.556,
-        "avg_views": 155.4
+        "n": 107,
+        "mean": 0.553,
+        "avg_views": 164.0
       }
     },
     "category": {
       "food_chemistry": {
-        "n": 29,
-        "mean": 0.563,
-        "avg_views": 173.2
+        "n": 30,
+        "mean": 0.557,
+        "avg_views": 167.9
       },
       "ai_software": {
-        "n": 17,
-        "mean": 0.389,
-        "avg_views": 24.9
+        "n": 18,
+        "mean": 0.395,
+        "avg_views": 24.1
       },
       "games": {
         "n": 12,
@@ -69,18 +69,18 @@
       },
       "earth_weather": {
         "n": 15,
-        "mean": 0.431,
+        "mean": 0.43,
         "avg_views": 90.0
       },
       "sports": {
         "n": 35,
         "mean": 0.637,
-        "avg_views": 230.7
+        "avg_views": 243.3
       },
       "vehicles_machines": {
-        "n": 25,
-        "mean": 0.599,
-        "avg_views": 204.3
+        "n": 26,
+        "mean": 0.611,
+        "avg_views": 237.9
       },
       "everyday_objects": {
         "n": 13,
@@ -99,17 +99,17 @@
       },
       "animals_nature": {
         "n": 2,
-        "mean": 0.361,
+        "mean": 0.364,
         "avg_views": 13.0
       },
       "space": {
-        "n": 9,
-        "mean": 0.534,
-        "avg_views": 35.4
+        "n": 10,
+        "mean": 0.501,
+        "avg_views": 32.2
       },
       "history_inventions": {
         "n": 4,
-        "mean": 0.514,
+        "mean": 0.512,
         "avg_views": 277.5
       }
     },
@@ -120,49 +120,49 @@
         "avg_views": 63.1
       },
       "hinglish": {
-        "n": 118,
-        "mean": 0.545,
-        "avg_views": 159.0
+        "n": 122,
+        "mean": 0.544,
+        "avg_views": 166.5
       }
     },
     "ai_images": {
       "off": {
-        "n": 48,
-        "mean": 0.597,
-        "avg_views": 137.2
+        "n": 51,
+        "mean": 0.598,
+        "avg_views": 159.4
       },
       "on": {
-        "n": 18,
-        "mean": 0.409,
-        "avg_views": 23.8
+        "n": 19,
+        "mean": 0.397,
+        "avg_views": 22.7
       }
     }
   },
-  "updated": "2026-12-30T09:56:31+00:00",
-  "videos_analysed": 173,
+  "updated": "2026-12-31T09:54:35+00:00",
+  "videos_analysed": 177,
   "guidance": {
-    "summary": "Hinglish scripts under 40 seconds focusing on everyday physical mechanics (sports, vehicles, and food chemistry) consistently drive high 3-day views. In contrast, longer videos and abstract tech topics like software, game engines, and English narration heavily underperform.",
+    "summary": "Hinglish explainer Shorts under 40 seconds focused on real-world mechanics (sports physics and heavy machinery) consistently outview longer English videos on abstract tech or gaming topics. Videos using AI images or repeating overused topics (like onion tears) show severe view drops across the dataset.",
     "do": [
-      "Write scripts in Hinglish targeting a total video length of 34-38 seconds.",
-      "Focus topics on real-world physical mechanics (ball curves in sports, vehicle mechanics, everyday food reactions).",
-      "Use high-stakes or direct curiosity question hooks that deliver the main visual premise immediately.",
-      "Keep AI images turned off in favor of real footage or clear animations."
+      "Write scripts strictly in Hinglish targeting a 34-38 second total runtime.",
+      "Focus on tangible physical mechanics (cricket bat sweet spots, train wheels, cruise ship stabilizers) with clear visual explanations.",
+      "Use real footage or clear graphic animations with AI images turned off.",
+      "Use male/Hindi neural voices like 'voxcpm:man' or 'hi-IN-SwaraNeural' instead of English voices."
     ],
     "avoid": [
-      "Stop producing full English scripts, as they underperform Hinglish by over 60% in average views.",
-      "Avoid abstract software, AI architecture, gaming physics, and phone hardware topics.",
-      "Avoid scripts longer than 45 seconds, which show severe retention drops within the first 10-15% of the video."
+      "Stop making English-language scripts, which average less than half the views of Hinglish scripts.",
+      "Avoid abstract software, gaming engine physics, and developer/AI news topics (e.g., Minecraft seeds, PS5 Pro AI, GTA traffic).",
+      "Do not repeat the exact same topic angle multiple times (e.g., repeating 'why onions make you cry' 6+ times dropped views to near zero)."
     ],
     "hook_guidance": [
-      "Prioritize 'stakes' and direct 'question' hooks over abstract counterintuitive statements.",
-      "Ensure the core hook setup is completely stated within the first 3 seconds to mitigate early drop-offs."
+      "Lead with high-stakes curiosity or direct simple questions in Hindi text within the first 2 seconds (e.g., 'बैट की किस जगह से बॉल सबसे तेज़ निकलती है?').",
+      "State the exact physical mystery immediately instead of asking philosophical or open-ended questions."
     ],
     "pacing_guidance": [
-      "Keep duration strictly under 40 seconds (34s-38s sweet spot) to preserve average view percentage."
+      "Keep video length tightly between 34 and 39 seconds; top performing videos hit high hold rates in this window, while videos over 50 seconds lose drop-off momentum."
     ],
     "topic_guidance": [
-      "Double down on sports physics (cricket ball swing, soccer curve kicks), machine mechanics (trains, ships, hydraulic lifts), and everyday food chemistry.",
-      "Eliminate video game mechanics (GTA traffic, Minecraft generation), AI data software, and server/GPU hardware explainers."
+      "Double down on Sports Physics (cricket reverse swing, sweet spot, soccer ball Magnus effect) and Heavy Vehicles/Machines (train switching tracks, maglev, cruise ships).",
+      "Avoid gaming mechanics (Minecraft/GTA physics engines) and phone hardware topics which score lowest across all metrics."
     ],
     "confidence": "high"
   }
