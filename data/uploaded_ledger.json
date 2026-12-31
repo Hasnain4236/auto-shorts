@@ -4737,5 +4737,31 @@
       "category": "earth_weather",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-31T15:20:16+00:00",
+    "topic": "How do tapered steel wheels self-center to keep trains on tracks?",
+    "title": "Train Patari Pe Kaise Tiki Rehti Hai? Wheel Secret",
+    "run_id": "2026-12-31_how-do-tapered-steel-wheels-self-center-to-keep-tr",
+    "youtube_id": "ik_e6yBfsI8",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ट्रेन पटरी से उतरे बिना कैसे चलती है?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 182,
+      "duration_s": 54.5,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
