@@ -4789,5 +4789,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-31T21:08:03+00:00",
+    "topic": "How does physics keep you glued to your seat upside down without a safety belt?",
+    "title": "Loop Upar Bhi Seat Se Chipke Kyun Rehte Hain?",
+    "run_id": "2026-12-31_how-does-physics-keep-you-glued-to-your-seat-upsid",
+    "youtube_id": "Y6CjGAkslao",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "उल्टा लूप में भी सीट से चिपके रहते हैं",
+      "hook_type": "counterintuitive",
+      "trend_source": "evergreen",
+      "words": 141,
+      "duration_s": 48.97,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "standard",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
