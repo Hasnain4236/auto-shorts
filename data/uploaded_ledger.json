@@ -4815,5 +4815,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2026-12-31T22:29:04+00:00",
+    "topic": "What indestructible engineering protects flight data recorders from extreme heat and impact?",
+    "title": "Black Box Kaise Bachta Hai Crash Mein?",
+    "run_id": "2026-12-31_what-indestructible-engineering-protects-flight-da",
+    "youtube_id": "TbpwHz3Jsoo",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "अगर ये बॉक्स टूटा तो क्या होगा आज?",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 122,
+      "duration_s": 36.24,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
