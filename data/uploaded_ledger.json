@@ -4971,5 +4971,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2027-01-01T22:47:25+00:00",
+    "topic": "What extreme engineering protects flight recorders from crushing impact and fire?",
+    "title": "Black Box Orange Kyun? Data Kaise Survive Karta Hai",
+    "run_id": "2027-01-01_what-extreme-engineering-protects-flight-recorders",
+    "youtube_id": "FQ8oSflU2XQ",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "बिना इसके क्रैश का कारण पता लगाना मुश्किल होता है",
+      "hook_type": "stakes",
+      "trend_source": "evergreen",
+      "words": 122,
+      "duration_s": 37.68,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
