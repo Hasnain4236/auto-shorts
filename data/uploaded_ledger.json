@@ -4893,5 +4893,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2027-01-01T17:13:22+00:00",
+    "topic": "How does ethanol intoxication disrupt brain neurotransmitters to impair human balance and coordination?",
+    "title": "Nashe Mein Balance Bigadne Ka Raaz: Ataxia",
+    "run_id": "2027-01-01_how-does-ethanol-intoxication-disrupt-brain-neurot",
+    "youtube_id": "P_Eipp340SM",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "नशे में लड़खड़ाना दिमाग का इमरजेंसी ब्रेक है।",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 134,
+      "duration_s": 38.64,
+      "voice": "voxcpm:man",
+      "music": "inspired.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "human_body",
+      "language": "hinglish"
+    }
   }
 ]
