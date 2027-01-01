@@ -4841,5 +4841,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2027-01-01T10:35:59+00:00",
+    "topic": "How do car transport trailers mechanically secure heavy vehicles during transport?",
+    "title": "Car Trailer Cars Kaise Secure Karta Hai",
+    "run_id": "2027-01-01_how-do-car-transport-trailers-mechanically-secure",
+    "youtube_id": "SnDrgojKyjs",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "ट्रक में विंच नहीं, कार कैसे चढ़ती?",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 95,
+      "duration_s": 39.31,
+      "voice": "hi-IN-MadhurNeural",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "hi-IN-MadhurNeural",
+        "length": "short",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
