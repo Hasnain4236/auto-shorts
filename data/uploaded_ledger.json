@@ -4867,5 +4867,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2027-01-01T15:40:31+00:00",
+    "topic": "How do heavy road rollers crush and compact loose asphalt without sinking in?",
+    "title": "Road Roller Bina Dhanse Kaise Dabata Hai?",
+    "run_id": "2027-01-01_how-do-heavy-road-rollers-crush-and-compact-loose",
+    "youtube_id": "RBFagE-LLL8",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "कैसे भारी रोलर बिना धंसे दबाता है?",
+      "hook_type": "question",
+      "trend_source": "youtube",
+      "words": 131,
+      "duration_s": 38.0,
+      "voice": "voxcpm:man",
+      "music": "easy-lemon.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "question",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
