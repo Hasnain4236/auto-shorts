@@ -4945,5 +4945,31 @@
       "category": "space",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2027-01-01T21:36:09+00:00",
+    "topic": "How do high security bank vault doors operate mechanically?",
+    "title": "Vault Darwaza Bina Chabi Kaise Khulta Hai?",
+    "run_id": "2027-01-01_how-do-high-security-bank-vault-doors-operate-mech",
+    "youtube_id": "kiC0ct6cf18",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "वॉल्ट दरवाज़ा बिना चाबी खुलता है?",
+      "hook_type": "counterintuitive",
+      "trend_source": "youtube",
+      "words": 140,
+      "duration_s": 52.21,
+      "voice": "hi-IN-SwaraNeural",
+      "music": "wallpaper.mp3",
+      "experiment": {
+        "voice": "hi-IN-SwaraNeural",
+        "length": "standard",
+        "hook_type": "counterintuitive",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]
