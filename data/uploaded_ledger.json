@@ -5023,5 +5023,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2027-01-02T12:05:34+00:00",
+    "topic": "How does spin bowling generate unexpected mid-air drift before hitting pitch turf?",
+    "title": "Spin Bowling Hawa Mein Kyun Mudti Hai?",
+    "run_id": "2027-01-02_how-does-spin-bowling-generate-unexpected-mid-air",
+    "youtube_id": "wnrD8a7NyTw",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "हवा में गेंद अचानक किधर जाती है?",
+      "hook_type": "question",
+      "trend_source": "google_trends",
+      "words": 131,
+      "duration_s": 35.13,
+      "voice": "voxcpm:man",
+      "music": "investigations.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "short",
+        "hook_type": "question",
+        "ai_images": "off"
+      },
+      "category": "sports",
+      "language": "hinglish"
+    }
   }
 ]
