@@ -4997,5 +4997,31 @@
       "category": "vehicles_machines",
       "language": "hinglish"
     }
+  },
+  {
+    "ts": "2027-01-02T09:55:30+00:00",
+    "topic": "How does barrel rifling spin bullets to keep their flight path stable and straight?",
+    "title": "Gun Barrel Grooves Ka Raaz Kya Hai?",
+    "run_id": "2027-01-02_how-does-barrel-rifling-spin-bullets-to-keep-their",
+    "youtube_id": "h93Ui5MV8DI",
+    "instagram_id": null,
+    "publish_at": null,
+    "features": {
+      "hook": "आज आपकी गोली बिना स्पिन के भटक जाएगी बिल्कुल",
+      "hook_type": "stakes",
+      "trend_source": "youtube",
+      "words": 182,
+      "duration_s": 50.48,
+      "voice": "voxcpm:man",
+      "music": "floating-cities.mp3",
+      "experiment": {
+        "voice": "voxcpm:man",
+        "length": "standard",
+        "hook_type": "stakes",
+        "ai_images": "off"
+      },
+      "category": "vehicles_machines",
+      "language": "hinglish"
+    }
   }
 ]

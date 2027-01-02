@@ -2,167 +2,168 @@
   "arms": {
     "hook_type": {
       "stakes": {
-        "n": 117,
-        "mean": 0.541,
-        "avg_views": 140.6
+        "n": 121,
+        "mean": 0.54,
+        "avg_views": 140.0
       },
       "counterintuitive": {
         "n": 29,
-        "mean": 0.391,
+        "mean": 0.389,
         "avg_views": 85.4
       },
       "question": {
-        "n": 37,
-        "mean": 0.455,
-        "avg_views": 133.6
+        "n": 39,
+        "mean": 0.458,
+        "avg_views": 128.2
       }
     },
     "voice": {
       "en-IN-NeerjaNeural": {
         "n": 55,
-        "mean": 0.409,
+        "mean": 0.408,
         "avg_views": 63.1
       },
       "hi-IN-SwaraNeural": {
-        "n": 38,
-        "mean": 0.533,
-        "avg_views": 155.8
+        "n": 39,
+        "mean": 0.537,
+        "avg_views": 153.1
       },
       "hi-IN-MadhurNeural": {
-        "n": 41,
-        "mean": 0.507,
-        "avg_views": 166.4
+        "n": 42,
+        "mean": 0.502,
+        "avg_views": 162.7
       },
       "voxcpm:man": {
-        "n": 49,
-        "mean": 0.571,
-        "avg_views": 156.2
+        "n": 53,
+        "mean": 0.567,
+        "avg_views": 153.7
       }
     },
     "length": {
       "standard": {
-        "n": 71,
-        "mean": 0.42,
-        "avg_views": 87.7
+        "n": 72,
+        "mean": 0.418,
+        "avg_views": 86.6
       },
       "short": {
-        "n": 112,
+        "n": 117,
         "mean": 0.551,
-        "avg_views": 157.5
+        "avg_views": 155.4
       }
     },
     "category": {
       "food_chemistry": {
         "n": 30,
-        "mean": 0.562,
+        "mean": 0.56,
         "avg_views": 167.9
       },
       "ai_software": {
         "n": 19,
-        "mean": 0.398,
+        "mean": 0.396,
         "avg_views": 23.2
       },
       "games": {
         "n": 12,
-        "mean": 0.238,
+        "mean": 0.236,
         "avg_views": 17.8
       },
       "earth_weather": {
-        "n": 16,
-        "mean": 0.429,
-        "avg_views": 84.8
+        "n": 17,
+        "mean": 0.431,
+        "avg_views": 80.2
       },
       "sports": {
-        "n": 35,
-        "mean": 0.644,
-        "avg_views": 244.7
+        "n": 38,
+        "mean": 0.636,
+        "avg_views": 238.1
       },
       "vehicles_machines": {
-        "n": 27,
-        "mean": 0.613,
-        "avg_views": 229.3
+        "n": 28,
+        "mean": 0.616,
+        "avg_views": 223.0
       },
       "everyday_objects": {
         "n": 13,
-        "mean": 0.467,
+        "mean": 0.465,
         "avg_views": 37.3
       },
       "phones_gadgets": {
         "n": 10,
-        "mean": 0.315,
+        "mean": 0.313,
         "avg_views": 9.6
       },
       "human_body": {
         "n": 3,
-        "mean": 0.222,
-        "avg_views": 4.7
+        "mean": 0.223,
+        "avg_views": 5.0
       },
       "animals_nature": {
         "n": 2,
-        "mean": 0.371,
+        "mean": 0.369,
         "avg_views": 13.0
       },
       "space": {
-        "n": 12,
-        "mean": 0.464,
-        "avg_views": 27.5
+        "n": 13,
+        "mean": 0.457,
+        "avg_views": 25.9
       },
       "history_inventions": {
         "n": 4,
-        "mean": 0.519,
+        "mean": 0.517,
         "avg_views": 277.5
       }
     },
     "language": {
       "english": {
         "n": 55,
-        "mean": 0.409,
+        "mean": 0.408,
         "avg_views": 63.1
       },
       "hinglish": {
-        "n": 128,
-        "mean": 0.539,
-        "avg_views": 159.4
+        "n": 134,
+        "mean": 0.538,
+        "avg_views": 156.3
       }
     },
     "ai_images": {
       "off": {
-        "n": 57,
-        "mean": 0.577,
-        "avg_views": 144.1
+        "n": 63,
+        "mean": 0.572,
+        "avg_views": 139.1
       },
       "on": {
         "n": 19,
-        "mean": 0.401,
+        "mean": 0.399,
         "avg_views": 22.7
       }
     }
   },
-  "updated": "2027-01-01T10:18:18+00:00",
-  "videos_analysed": 183,
+  "updated": "2027-01-02T09:38:47+00:00",
+  "videos_analysed": 189,
   "guidance": {
-    "summary": "Top-performing Shorts are short (34–38 seconds) Hinglish explainers covering sports physics, vehicles/machinery, and daily food chemistry using stakes-driven hooks. English-language videos longer than 50 seconds covering gaming physics, AI/software, and smartphone specs consistently underperform.",
+    "summary": "Videos performing in the top third consistently use Hinglish voiceovers focused on tangible sports physics, vehicles/machinery, and food chemistry, keeping runtimes under 40 seconds. Conversely, low-performing videos skew heavily toward abstract gaming mechanics, AI software, English narration, and overly long runtimes exceeding 50 seconds.",
     "do": [
-      "Script videos exclusively in Hinglish to match audience preference (0.54 score / 159 avg views vs. 0.41 score in English).",
-      "Keep total duration between 34 and 38 seconds to maximize average view percentage and view velocity.",
-      "Focus topics on practical real-world physics, sports mechanics (cricket/soccer), heavy machinery, and everyday chemistry.",
-      "Frame hooks around immediate high stakes, consequences, or potential loss (stakes avg score 0.54 vs 0.39 for counterintuitive)."
+      "Write scripts in Hinglish focusing on real-world, visual physics (e.g., cricket bat sweet spots, train switching tracks, chocolate melting chemistry).",
+      "Target tight script durations between 33 and 38 seconds to maximize view percentage and retainment.",
+      "Use Hindi voiceover models (voxcpm:man, hi-IN-SwaraNeural, or hi-IN-MadhurNeural) over English voice profiles.",
+      "Focus visual assets on real-world mechanics and practical footage with AI images turned off."
     ],
     "avoid": [
-      "Avoid producing videos over 50 seconds, which suffer from early drop-offs around the 10-15% mark.",
-      "Stop publishing in English (en-IN voice), which yields less than half the average views of Hinglish content.",
-      "Avoid abstract, digital, or gaming topics like game engines, AI code, software algorithms, and phone specs."
+      "Stop creating content around abstract software topics, gaming engine physics (Minecraft, GTA, BeamNG), and server/phone specs.",
+      "Avoid making videos longer than 45 seconds, as view percentage drops sharply past the 40-second mark.",
+      "Stop uploading pure English-narrated videos, which average under half the views of Hinglish uploads."
     ],
     "hook_guidance": [
-      "Use high-stakes opening lines in Hindi/Hinglish that raise immediate tension or consequence (e.g., 'टाई होने पर मैच हार सकते हो?').",
-      "Deliver the primary visual mystery or stakes completely within the first 5% of video length to keep hold rates above 1.05."
+      "Open immediately with concrete stakes or a relatable question framed in Hindi script within the first 2 seconds (e.g., 'इतना भारी पहिया पटरी से उतरता क्यों नहीं?').",
+      "Ensure the opening hook specifies an immediate, observable physical outcome rather than an abstract theoretical mystery."
     ],
     "pacing_guidance": [
-      "Keep pacing tight with an ideal target duration of 35 seconds, avoiding filler that pushes early retention drops past 0.15."
+      "Keep total video length strictly under 40 seconds (ideally 34–38s) with rapid explanation delivery to prevent viewers from dropping off around the 0.15 mark."
     ],
     "topic_guidance": [
-      "Prioritize tangible physical phenomena: sports mechanics (ball swing, sweet spots), machinery (train switches, maglevs, cruise ship fins), and everyday chemical reactions (chocolate melting, onion tearing).",
-      "Phase out content on video game physics (GTA, Minecraft), software/AI algorithms, and human body/gadget trivia which consistently rank at the bottom."
+      "Prioritize sports physics (cricket mechanics, ball swing, soccer kick curves) and heavy machinery (maglev trains, cruise ship stabilizers, gun rifling).",
+      "Leverage everyday food chemistry explainers (popcorn pressure, chocolate crystallization, onion tears).",
+      "Completely phase out gaming mechanics, software/algorithm deep-dives, and abstract space or phone gadget topics."
     ],
     "confidence": "high"
   }
